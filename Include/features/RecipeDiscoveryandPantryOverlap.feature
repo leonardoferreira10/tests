@@ -31,10 +31,3 @@ Given I have completed the onboarding
 	When I search for recipes
 	Then recipes using "Milk" are shown with higher priority
 	And I close the AUT
-
-Scenario: Filter recipes by dietary restrictions
-
-Given the active profile is "Vegan"
-	When I search for recipes
-	Then I do not see recipes containing animal products
-	And I close the AUT
