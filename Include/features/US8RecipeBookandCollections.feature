@@ -29,3 +29,19 @@ Feature: Recipe Book
     When I remove the recipe from the collection
     Then I do not see "Fettuccine Alfredo" in "Italian Favorites"
     And I close the AUT
+
+  Scenario: Add a recipe to a collection when saving it
+    Given the collection "Italian Favorites" exists
+    And I am viewing the recipe "Fettuccine Alfredo"
+    When I save the recipe to the collection "Italian Favorites"
+    Then "Fettuccine Alfredo" appears in my recipe book
+    And "Fettuccine Alfredo" appears in "Italian Favorites"
+    And I close the AUT
+
+  Scenario: Create a collection when saving a recipe
+    Given I have completed the onboarding
+    And I am viewing the recipe "Fettuccine Alfredo"
+    When I save the recipe to a new collection named "Quick Dinners"
+    Then "Fettuccine Alfredo" appears in my recipe book
+    And "Fettuccine Alfredo" appears in "Quick Dinners"
+    And I close the AUT
