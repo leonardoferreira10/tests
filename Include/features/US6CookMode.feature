@@ -5,20 +5,20 @@ Feature: Cook Mode
 
   Scenario: Start Cook Mode
     Given I am viewing a recipe
-    When I tap the "Start Cooking" button
+    When I tap the Cook Mode button "Start Cooking"
     Then Cook Mode opens
     And I see the first cooking step
     And I close the AUT
 
   Scenario: Navigate to the next step
     Given Cook Mode is active on step 1
-    When I tap the "Next Step" button
+    When I tap the Cook Mode button "Next Step"
     Then I see step 2 of the recipe
     And I close the AUT
 
   Scenario: Return to the previous step
     Given Cook Mode is active on step 2
-    When I tap the "Previous Step" button
+    When I tap the Cook Mode button "Previous Step"
     Then I see step 1 of the recipe
     And I close the AUT
 
@@ -42,6 +42,6 @@ Feature: Cook Mode
 
   Scenario: Complete the recipe
     Given Cook Mode is active on the last step
-    When I tap the "Finish Cooking" button
-    Then I see the message "Recipe completed"
+    When I tap the Cook Mode button "Finish Cooking"
+    Then Cook Mode shows the message "Recipe completed"
     And I close the AUT
