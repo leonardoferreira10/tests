@@ -1,0 +1,30 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+test_suites,Chrome 158.0.8127.89,OnboardingProfileCreation and DashboardFoodTracking,,03-12-2026 23:25:58,03-12-2026 23:37:00,11m - 1.362s,FAILED
+,,,,,,,
+Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase,Chrome 158.0.8127.89,,,03-12-2026 23:25:58,03-12-2026 23:26:44,45.324s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:25:58,03-12-2026 23:25:58,0.036s,PASSED
+"runFeatureFile(""Include/features/OnboardingProfileCreationAndSwitching.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:25:58,03-12-2026 23:26:44,45.255s,PASSED
+,,,,,,,
+Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase,Chrome 158.0.8127.89,,,03-12-2026 23:26:44,03-12-2026 23:27:20,36.427s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:26:44,03-12-2026 23:26:44,0.002s,PASSED
+"runFeatureFile(""Include/features/DashboardFoodTrackingAndPantryItems.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:26:44,03-12-2026 23:27:20,36.407s,PASSED
+,,,,,,,
+Test Cases/ProductInsertionAndLookupFeatureCase,Chrome 158.0.8127.89,"Runs every scenario of the feature ""Product insertion and lookup"" (US-08): Include/features/ProcutInsertionAndLookup.feature",,03-12-2026 23:27:20,03-12-2026 23:28:34,1m - 14.047s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:27:20,03-12-2026 23:27:20,0.001s,PASSED
+"runFeatureFile(""Include/features/ProcutInsertionAndLookup.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:27:20,03-12-2026 23:28:34,1m - 14.029s,PASSED
+,,,,,,,
+Test Cases/GroceryShoppingListFeatureCase,Chrome 158.0.8127.89,"Runs every scenario of the feature ""Grocery shopping list"" (US-09): Include/features/GroceryShoppingList.feature",,03-12-2026 23:28:34,03-12-2026 23:30:13,1m - 38.960s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:28:34,03-12-2026 23:28:34,0.001s,PASSED
+"runFeatureFile(""Include/features/GroceryShoppingList.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:28:34,03-12-2026 23:30:13,1m - 38.942s,PASSED
+,,,,,,,
+Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase,Chrome 158.0.8127.89,,,03-12-2026 23:30:13,03-12-2026 23:31:11,57.543s,FAILED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:30:13,03-12-2026 23:30:13,0.004s,PASSED
+"runFeatureFile(""Include/features/RecipeDiscoveryandPantryOverlap.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:30:13,03-12-2026 23:31:11,57.495s,FAILED
+,,,,,,,
+Test Cases/US8RecipeBookAndCollectionsFeatureCase,Chrome 158.0.8127.89,,,03-12-2026 23:31:11,03-12-2026 23:32:48,1m - 37.230s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:31:11,03-12-2026 23:31:11,0.000s,PASSED
+"runFeatureFile(""Include/features/US8RecipeBookandCollections.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:31:11,03-12-2026 23:32:48,1m - 37.201s,PASSED
+,,,,,,,
+Test Cases/US6CookModeFeatureCase,Chrome 158.0.8127.89,Runs every scenario of the Cook Mode feature (US-32).,,03-12-2026 23:32:48,03-12-2026 23:37:00,4m - 11.697s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.89,,,03-12-2026 23:32:48,03-12-2026 23:32:48,0.001s,PASSED
+"runFeatureFile(""Include/features/US6CookMode.feature"")",Chrome 158.0.8127.89,,,03-12-2026 23:32:48,03-12-2026 23:37:00,4m - 11.678s,PASSED
