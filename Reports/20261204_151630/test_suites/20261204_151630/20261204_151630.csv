@@ -1,0 +1,30 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+test_suites,Chrome 158.0.8127.108,OnboardingProfileCreation and DashboardFoodTracking,,04-12-2026 15:16:33,04-12-2026 15:26:13,9m - 40.329s,FAILED
+,,,,,,,
+Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase,Chrome 158.0.8127.108,,,04-12-2026 15:16:33,04-12-2026 15:17:18,44.493s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:16:33,04-12-2026 15:16:33,0.026s,PASSED
+"runFeatureFile(""Include/features/OnboardingProfileCreationAndSwitching.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:16:33,04-12-2026 15:17:18,44.441s,PASSED
+,,,,,,,
+Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase,Chrome 158.0.8127.108,,,04-12-2026 15:17:18,04-12-2026 15:17:54,36.582s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:17:18,04-12-2026 15:17:18,0.001s,PASSED
+"runFeatureFile(""Include/features/DashboardFoodTrackingAndPantryItems.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:17:18,04-12-2026 15:17:54,36.563s,PASSED
+,,,,,,,
+Test Cases/ProductInsertionAndLookupFeatureCase,Chrome 158.0.8127.108,"Runs every scenario of the feature ""Product insertion and lookup"" (US-08): Include/features/ProcutInsertionAndLookup.feature",,04-12-2026 15:17:54,04-12-2026 15:18:58,1m - 4.065s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:17:54,04-12-2026 15:17:54,0.001s,PASSED
+"runFeatureFile(""Include/features/ProcutInsertionAndLookup.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:17:54,04-12-2026 15:18:58,1m - 4.048s,PASSED
+,,,,,,,
+Test Cases/GroceryShoppingListFeatureCase,Chrome 158.0.8127.108,"Runs every scenario of the feature ""Grocery shopping list"" (US-09): Include/features/GroceryShoppingList.feature",,04-12-2026 15:18:58,04-12-2026 15:20:38,1m - 40.008s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:18:58,04-12-2026 15:18:58,0.001s,PASSED
+"runFeatureFile(""Include/features/GroceryShoppingList.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:18:58,04-12-2026 15:20:38,1m - 39.989s,PASSED
+,,,,,,,
+Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase,Chrome 158.0.8127.108,,,04-12-2026 15:20:38,04-12-2026 15:21:35,57.067s,FAILED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:20:38,04-12-2026 15:20:38,0.001s,PASSED
+"runFeatureFile(""Include/features/RecipeDiscoveryandPantryOverlap.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:20:38,04-12-2026 15:21:35,57.020s,FAILED
+,,,,,,,
+Test Cases/US8RecipeBookAndCollectionsFeatureCase,Chrome 158.0.8127.108,,,04-12-2026 15:21:35,04-12-2026 15:23:15,1m - 39.308s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:21:35,04-12-2026 15:21:35,0.001s,PASSED
+"runFeatureFile(""Include/features/US8RecipeBookandCollections.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:21:35,04-12-2026 15:23:15,1m - 39.265s,PASSED
+,,,,,,,
+Test Cases/US7MealCompletionandPantryDepletionFeatureCase,Chrome 158.0.8127.108,Runs every scenario of the Meal Completion and Pantry Depletion feature (US-40).,,04-12-2026 15:23:15,04-12-2026 15:26:13,2m - 58.693s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,04-12-2026 15:23:15,04-12-2026 15:23:15,0.001s,PASSED
+"runFeatureFile(""Include/features/US7MealCompletionandPantryDepletion.feature"")",Chrome 158.0.8127.108,,,04-12-2026 15:23:15,04-12-2026 15:26:13,2m - 58.675s,PASSED

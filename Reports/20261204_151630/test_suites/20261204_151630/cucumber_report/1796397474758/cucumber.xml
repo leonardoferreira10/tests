@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="64.02" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-04T15:17:54.765904Z">
+<testcase classname="Product insertion and lookup" name="Auto-fill the item form from a scanned barcode" time="10.016">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And camera access is allowed................................................passed
+When I tap the "+ Add item" button..........................................passed
+And I tap the "Scan barcode" button.........................................passed
+And I scan the barcode "3017620422003"......................................passed
+Then I see "Nutella" in the "Item name" field...............................passed
+And I see "400" in the "Quantity" field.....................................passed
+And I see "g" in the "Unit" field...........................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Product insertion and lookup" name="Adjust the auto-filled data before saving the item" time="12.131">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And camera access is allowed................................................passed
+When I tap the "+ Add item" button..........................................passed
+And I tap the "Scan barcode" button.........................................passed
+And I scan the barcode "3017620422003"......................................passed
+And I insert "Chocolate spread" in the "Item name" field....................passed
+And I select the "Sweets" category..........................................passed
+And I set the expiration date to "30/11/2026"...............................passed
+And I tap the "Save item" button............................................passed
+Then I see "Chocolate spread" in the pantry.................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Product insertion and lookup" name="Offer the fallback options when camera access is denied" time="8.877">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And camera access is denied.................................................passed
+When I tap the "+ Add item" button..........................................passed
+And I tap the "Scan barcode" button.........................................passed
+Then I see the message "Camera access is not available".....................passed
+And I see the "Upload image" button.........................................passed
+And I see the "Enter manually" button.......................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Product insertion and lookup" name="Offer the fallback options when the barcode is not listed" time="9.828">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And camera access is allowed................................................passed
+When I tap the "+ Add item" button..........................................passed
+And I tap the "Scan barcode" button.........................................passed
+And I scan the barcode "0000000000000"......................................passed
+Then I see the message "Product not found"..................................passed
+And I see the "Upload image" button.........................................passed
+And I see the "Enter manually" button.......................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Product insertion and lookup" name="Auto-fill the item form from an uploaded barcode image" time="10.156">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+When I tap the "+ Add item" button..........................................passed
+And I tap the "Scan barcode" button.........................................passed
+And I tap the "Upload image" button.........................................passed
+And I upload the image "nutella-barcode.jpg"................................passed
+Then I see "Nutella" in the "Item name" field...............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Product insertion and lookup" name="Enter the item manually after the fallback" time="12.981">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And camera access is denied.................................................passed
+When I tap the "+ Add item" button..........................................passed
+And I tap the "Scan barcode" button.........................................passed
+And I tap the "Enter manually" button.......................................passed
+And I insert "Homemade jam" in the "Item name" field........................passed
+And I select the "Sweets" category..........................................passed
+And I insert "1" in the "Quantity" field....................................passed
+And I select the "Units" unit...............................................passed
+And I set the expiration date to "30/11/2026"...............................passed
+And I tap the "Save item" button............................................passed
+Then I see "Homemade jam" in the pantry.....................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

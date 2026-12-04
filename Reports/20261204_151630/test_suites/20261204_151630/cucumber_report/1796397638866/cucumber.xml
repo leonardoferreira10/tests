@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="56.976" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-12-04T15:20:38.884805Z">
+<testcase classname="Recipe Discovery" name="Search recipes using pantry ingredients" time="18.077">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And the pantry contains "Fettuccine" and "Parmesan".........................passed
+When I open the recipe discovery page.......................................passed
+And I tap the search recipes button.........................................passed
+Then I see a list of matching recipes.......................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Recipe Discovery" name="Show missing ingredients and pantry overlap" time="15.861">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And the pantry contains "Fettuccine"........................................passed
+When I search for recipes...................................................passed
+And I open the recipe "Fettuccine Alfredo"..................................passed
+Then I see the available ingredients........................................passed
+And I see the missing ingredients...........................................passed
+And I see the ingredient overlap percentage.................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Recipe Discovery" name="Prioritize recipes that use expiring ingredients" time="13.244">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And the pantry contains "Milk" expiring within 48 hours.....................passed
+When I search for recipes...................................................passed
+Then recipes using "Milk" are shown with higher priority....................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Recipe Discovery" name="Filter recipes by dietary restrictions" time="9.76">
+<failure type="java.lang.AssertionError" message="Recipes with animal products are shown: [Acaraje black-eyed pea fritters with shrimp filling, Adana kebab, Air Fryer Egg Rolls, Ají de Aguacate Recipe (Colombian Spicy Avocado Sauce), Alfajores, Algerian Kefta (Meatballs)]. Expression: notVegan.isEmpty()">
+<![CDATA[java.lang.AssertionError: Recipes with animal products are shown: [Acaraje black-eyed pea fritters with shrimp filling, Adana kebab, Air Fryer Egg Rolls, Ají de Aguacate Recipe (Colombian Spicy Avocado Sauce), Alfajores, Algerian Kefta (Meatballs)]. Expression: notVegan.isEmpty()
+	at stepDefinitions.RecipeDiscoveryandPantryOverlapStepDefinition.verifyNoAnimalProducts(RecipeDiscoveryandPantryOverlapStepDefinition.groovy:144)
+	at ✽.I do not see recipes containing animal products(file:///Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/features/RecipeDiscoveryandPantryOverlap.feature:39)
+]]>
+</failure>
+<system-out><![CDATA[
+Given the active profile is "Vegan".........................................passed
+When I search for recipes...................................................passed
+Then I do not see recipes containing animal products........................failed
+And I close the AUT.........................................................skipped
+]]></system-out>
+</testcase>
+</testsuite>
