@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Contador de preparações no detalhe da receita.</description>
+   <description>Contador "Cooked N time(s)" no ecrã de conclusão do Cook Mode.</description>
    <name>span_Recipe cooking counter</name>
    <tag></tag>
    <elementGuidId>713fbb36-3e50-429f-a301-ac08f0f71fda</elementGuidId>

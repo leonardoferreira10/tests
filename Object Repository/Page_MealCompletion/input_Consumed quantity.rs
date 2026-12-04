@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Campo da quantidade efetivamente consumida na linha do ingrediente.</description>
+   <description>Proposta da v7 para o campo da quantidade usada na janela "Adjust amounts".</description>
    <name>input_Consumed quantity</name>
    <tag></tag>
    <elementGuidId>de802034-ca6b-4b15-84f2-18a1674dbd03</elementGuidId>

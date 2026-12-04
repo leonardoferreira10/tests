@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="178.648" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-04T15:23:15.223307Z">
+<testcase classname="Meal Completion and Pantry Depletion" name="Complete a recipe and update stock" time="35.651">
+<system-out><![CDATA[
+Given the pantry contains "Eggs" with quantity "12".........................passed
+And Cook Mode is active on the last step of a recipe that uses "2" "Eggs"...passed
+When I finish cooking the recipe............................................passed
+Then the pantry item "Eggs" has quantity "10"...............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Meal Completion and Pantry Depletion" name="Remove depleted ingredients from the pantry" time="36.647">
+<system-out><![CDATA[
+Given the pantry contains "Milk" with quantity "250 ml".....................passed
+And Cook Mode is active on the last step of a recipe that uses "250 ml" of "Milk".passed
+When I finish cooking the recipe............................................passed
+Then "Milk" is no longer displayed in the pantry............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Meal Completion and Pantry Depletion" name="Update stock for multiple ingredients" time="36.419">
+<system-out><![CDATA[
+Given the pantry contains "Eggs" with quantity "12".........................passed
+And the pantry contains "Butter" with quantity "200 g"......................passed
+And Cook Mode is active on the last step of a recipe that uses "2" "Eggs" and "50 g" of "Butter".passed
+When I finish cooking the recipe............................................passed
+Then the pantry item "Eggs" has quantity "10"...............................passed
+And the pantry item "Butter" has quantity "150 g"...........................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Meal Completion and Pantry Depletion" name="Show options for an ingredient missing from the pantry" time="13.601">
+<system-out><![CDATA[
+Given the pantry does not contain "Garlic"..................................passed
+And Cook Mode is active on the last step of a recipe that uses "2" "Garlic".passed
+When I finish cooking the recipe............................................passed
+Then I see that "Garlic" is missing from the pantry.........................passed
+And I see the "Add to Shopping List" option.................................passed
+And I see the "Back to recipe" option.......................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Meal Completion and Pantry Depletion" name="Add a missing ingredient to the shopping list" time="19.44">
+<system-out><![CDATA[
+Given the pantry does not contain "Garlic"..................................passed
+And Cook Mode is active on the last step of a recipe that uses "2" "Garlic".passed
+When I finish cooking the recipe............................................passed
+And I tap the "Add to Shopping List" option.................................passed
+Then "Garlic" is displayed in the shopping list.............................passed
+And "Garlic" is not displayed in the pantry.................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Meal Completion and Pantry Depletion" name="Leave without adding the missing ingredient" time="18.83">
+<system-out><![CDATA[
+Given the pantry does not contain "Garlic"..................................passed
+And Cook Mode is active on the last step of a recipe that uses "2" "Garlic".passed
+When I finish cooking the recipe............................................passed
+And I tap the "Back to recipe" option.......................................passed
+Then "Garlic" is not displayed in the shopping list.........................passed
+And "Garlic" is not displayed in the pantry.................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Meal Completion and Pantry Depletion" name="Add all missing ingredients to the shopping list" time="18.033">
+<system-out><![CDATA[
+Given the pantry does not contain "Garlic"..................................passed
+And the pantry does not contain "Chives"....................................passed
+And Cook Mode is active on the last step of a recipe that uses "2" "Garlic" and "1 bunch" of "Chives".passed
+When I finish cooking the recipe............................................passed
+And I tap the "Add all" option..............................................passed
+Then "Garlic" is displayed in the shopping list.............................passed
+And "Chives" is displayed in the shopping list..............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

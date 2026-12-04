@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Janela de confirmação dos ingredientes consumidos ao concluir a preparação.</description>
+   <description>Proposta da v7 para a janela "Adjust amounts", que permite corrigir as quantidades usadas.</description>
    <name>section_Confirmation dialog</name>
    <tag></tag>
    <elementGuidId>1aa3464e-b07c-409d-bf96-197627deb4b3</elementGuidId>

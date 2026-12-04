@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Opção "Continue" para prosseguir sem adicionar o ingrediente em falta. Data-testid proposto.</description>
+   <description>Botão "Back to recipe" no ecrã de conclusão. Regressa ao detalhe da receita sem adicionar outros ingredientes à lista de compras.</description>
    <name>button_Continue</name>
    <tag></tag>
    <elementGuidId>0d04327e-740a-4103-9baf-fe4446cb5e3a</elementGuidId>

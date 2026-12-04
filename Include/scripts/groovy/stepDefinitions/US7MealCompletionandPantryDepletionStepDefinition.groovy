@@ -1,130 +1,247 @@
 package stepDefinitions
-import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
-import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
-import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 
-import com.kms.katalon.core.annotation.Keyword
-import com.kms.katalon.core.checkpoint.Checkpoint
-import com.kms.katalon.core.checkpoint.CheckpointFactory
-import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
-import com.kms.katalon.core.model.FailureHandling
-import com.kms.katalon.core.testcase.TestCase
-import com.kms.katalon.core.testcase.TestCaseFactory
-import com.kms.katalon.core.testdata.TestData
-import com.kms.katalon.core.testdata.TestDataFactory
-import com.kms.katalon.core.testobject.ObjectRepository
+import java.time.LocalDate
+
+import org.openqa.selenium.By
+import org.openqa.selenium.WebElement
+
 import com.kms.katalon.core.testobject.TestObject
-import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.common.WebUiCommonHelper
+import com.kms.katalon.core.webui.driver.DriverFactory
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 
-import internal.GlobalVariable
-
-import org.openqa.selenium.WebElement
-import org.openqa.selenium.WebDriver
-import org.openqa.selenium.By
-
-import com.kms.katalon.core.mobile.keyword.internal.MobileDriverFactory
-import com.kms.katalon.core.webui.driver.DriverFactory
-
-import com.kms.katalon.core.testobject.RequestObject
-import com.kms.katalon.core.testobject.ResponseObject
-import com.kms.katalon.core.testobject.ConditionType
-import com.kms.katalon.core.testobject.TestObjectProperty
-
-import com.kms.katalon.core.mobile.helper.MobileElementCommonHelper
-import com.kms.katalon.core.util.KeywordUtil
-
-import com.kms.katalon.core.webui.exception.WebElementNotFoundException
-
-import io.cucumber.java.en.And
 import io.cucumber.java.en.Given
 import io.cucumber.java.en.Then
 import io.cucumber.java.en.When
 
-
-
 class US7MealCompletionandPantryDepletionStepDefinition {
- /**
-* The step definitions below match with Katalon sample Gherkin steps
-*/
-@Given("the pantry contains {string} with quantity {string}")
-public void the_pantry_contains_with_quantity(String string, String string2) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
 
-@Given("Cook Mode is active on the last step of a recipe that uses {string} {string}")
-public void cook_mode_is_active_on_the_last_step_of_a_recipe_that_uses(String string, String string2) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	private static final int TIMEOUT = 10
+	private static final String RECIPE_NAME = 'US7 Test Recipe'
+	private static final List<String> COOKING_STEPS = ['Prepare the ingredients.', 'Cook and serve.']
+	private static final Map<String, String> PANTRY_UNITS = [g: 'g', kg: 'kg', ml: 'mL', l: 'L', unit: 'units', units: 'units']
+	private static final String BACK_TO_RECIPE = 'Back to recipe'
 
-@Then("the pantry item {string} has quantity {string}")
-public void verifyPantryQuantity(String itemName, String expectedQuantity) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	private final RecipeDiscoveryandPantryOverlapStepDefinition recipes = new RecipeDiscoveryandPantryOverlapStepDefinition()
+	private final GroceryShoppingListStepDefinition shopping = new GroceryShoppingListStepDefinition()
+	private final Set<String> missingIngredients = new LinkedHashSet<>()
+	private boolean pantryStarted
 
-@Given("Cook Mode is active on the last step of a recipe that uses {string} of {string}")
-public void cook_mode_is_active_on_the_last_step_of_a_recipe_that_uses_of(String string, String string2) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Given('the pantry contains {string} with quantity {string}')
+	def stockPantry(String itemName, String quantity) {
+		startPantry()
+		def (amount, unit) = quantity.trim().split(/\s+/, 2).toList()
+		recipes.addPantryItem(itemName, LocalDate.now().plusDays(30), amount, pantryUnit(unit ?: 'units'), 'Dairy')
+	}
 
-@Then("{string} is no longer displayed in the pantry")
-public void is_no_longer_displayed_in_the_pantry(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Given('the pantry does not contain {string}')
+	def pantryDoesNotContain(String ingredientName) {
+		startPantry()
+		WebUI.verifyElementNotPresent(pantryItem(ingredientName), TIMEOUT)
+		missingIngredients.add(ingredientName)
+	}
 
-@Given("Cook Mode is active on the last step of a recipe that uses {string} {string} and {string} of {string}")
-public void cook_mode_is_active_on_the_last_step_of_a_recipe_that_uses_and_of(String string, String string2, String string3, String string4) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Given('Cook Mode is active on the last step of a recipe that uses {string} {string}')
+	def startRecipeWithIngredient(String measure, String ingredient) {
+		startOnLastStep([(ingredient): measure])
+	}
 
-@Given("the pantry does not contain {string}")
-public void the_pantry_does_not_contain(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Given('Cook Mode is active on the last step of a recipe that uses {string} of {string}')
+	def startRecipeWithMeasuredIngredient(String measure, String ingredient) {
+		startOnLastStep([(ingredient): measure])
+	}
 
-@Then("I see that {string} is missing from the pantry")
-public void i_see_that_is_missing_from_the_pantry(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Given('Cook Mode is active on the last step of a recipe that uses {string} {string} and {string} of {string}')
+	def startRecipeWithTwoIngredients(String firstMeasure, String firstIngredient, String secondMeasure, String secondIngredient) {
+		startOnLastStep([(firstIngredient): firstMeasure, (secondIngredient): secondMeasure])
+	}
 
-@Then("I see the {string} option")
-public void i_see_the_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@When('I finish cooking the recipe')
+	def finishCooking() {
+		click(findTestObject('Page_CookMode/button_Finish cooking'))
+		TestObject completionMessage = findTestObject('Page_CookMode/p_Recipe completed')
+		assert WebUI.waitForElementVisible(completionMessage, TIMEOUT) : 'The recipe completion screen did not open'
+		WebUI.verifyEqual(WebUI.getText(completionMessage), 'Recipe completed')
+	}
 
-@When("I tap the {string} option")
-public void i_tap_the_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@When('I tap the {string} option')
+	def tapOption(String optionName) {
+		click(mealCompletionOption(optionName))
+		if (optionName == BACK_TO_RECIPE) {
+			assert WebUI.waitForElementNotPresent(findTestObject('Page_CookMode/section_Cook mode'), TIMEOUT) : 'Cook Mode did not close'
+		}
+	}
 
-@Then("{string} is displayed in the shopping list")
-public void is_displayed_in_the_shopping_list(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Then('the pantry item {string} has quantity {string}')
+	def verifyPantryQuantity(String itemName, String quantity) {
+		openPantry()
+		def (amount, unit) = quantity.trim().split(/\s+/, 2).toList()
+		TestObject quantityText = findTestObject('Page_SmartPantry/span_Pantry item quantity', [itemName: itemName])
+		WebUI.verifyEqual(WebUI.getText(quantityText), amount)
+		if (unit) {
+			String expectedUnit = pantryUnit(unit)
+			if (expectedUnit == 'units' && amount == '1') {
+				expectedUnit = 'unit'
+			}
+			WebElement measurement = WebUI.findWebElement(quantityText, TIMEOUT).findElement(By.xpath('..'))
+			WebUI.verifyEqual(measurement.getText().replaceAll(/\s+/, ' ').trim(), "${amount} ${expectedUnit}".toString())
+		}
+	}
 
-@Then("{string} is not displayed in the pantry")
-public void is_not_displayed_in_the_pantry(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Then('{string} is no longer displayed in the pantry')
+	def verifyDepletedIngredientIsRemoved(String itemName) {
+		verifyIngredientNotInPantry(itemName)
+	}
 
-@Then("{string} is not displayed in the shopping list")
-public void is_not_displayed_in_the_shopping_list(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
+	@Then('{string} is not displayed in the pantry')
+	def verifyIngredientNotInPantry(String itemName) {
+		openPantry()
+		WebUI.verifyElementNotPresent(pantryItem(itemName), TIMEOUT)
+	}
 
- 
+	@Then('I see that {string} is missing from the pantry')
+	def verifyMissingIngredient(String ingredientName) {
+		TestObject name = findTestObject('Page_MealCompletion/span_Missing ingredient name', [ingredientName: ingredientName])
+		WebUI.verifyElementVisible(name)
+		WebUI.verifyEqual(WebUI.getText(name), ingredientName)
+	}
+
+	@Then('I see the {string} option')
+	def verifyOption(String optionName) {
+		WebUI.verifyElementVisible(mealCompletionOption(optionName))
+	}
+
+	@Then('{string} is displayed in the shopping list')
+	def verifyIngredientInShoppingList(String itemName) {
+		openShoppingList()
+		shopping.verifyItemInShoppingList(itemName)
+	}
+
+	@Then('{string} is not displayed in the shopping list')
+	def verifyIngredientNotInShoppingList(String itemName) {
+		openShoppingList()
+		shopping.verifyItemNotInShoppingList(itemName)
+	}
+
+	private void startPantry() {
+		if (!pantryStarted) {
+			new DashboardFoodTrackingAndPantryItemsStepDefinition().completeOnboarding()
+			pantryStarted = true
+		}
+	}
+
+	private void startOnLastStep(Map<String, String> ingredients) {
+		startPantry()
+		recipes.openRecipeDiscoveryPage()
+		stubRecipeCatalogue(ingredients)
+		clickRecipeSetupControl(findTestObject('Page_RecipeDiscovery/button_Search recipes'))
+		clickRecipeSetupControl(findTestObject('Page_RecipeDiscovery/button_Recipe card title', [itemName: RECIPE_NAME]))
+		click(findTestObject('Page_CookMode/button_Start cooking'))
+		if (ingredients.keySet().any { missingIngredients.contains(it) }) {
+			click(findTestObject('Page_CookMode/button_Continue anyway'))
+		}
+
+		TestObject currentStep = findTestObject('Page_CookMode/div_Current step')
+		assert WebUI.waitForElementVisible(currentStep, TIMEOUT) : 'Cook Mode did not open'
+		TestObject nextStep = findTestObject('Page_CookMode/button_Next step')
+		(COOKING_STEPS.size() - 1).times { click(nextStep) }
+		WebUI.verifyMatch(WebUI.getText(currentStep), /(?s)^\s*${COOKING_STEPS.size()}(?:\s|$).*/, true)
+	}
+
+	private void openShoppingList() {
+		leaveRecipeDetails()
+		if (!isVisible(findTestObject('Page_GroceryShoppingList/section_Shopping list'))) {
+			shopping.openShoppingList()
+		}
+	}
+
+	private void openPantry() {
+		if (isVisible(findTestObject('Page_GroceryShoppingList/section_Shopping list'))) {
+			shopping.closeShoppingList()
+		}
+		leaveRecipeDetails()
+		TestObject pantryNav = findTestObject('Page_RecipeBook/a_Nav pantry')
+		WebElement link = WebUI.findWebElements(pantryNav, TIMEOUT).find { it.isDisplayed() }
+		assert link != null : 'The Pantry navigation link is not visible'
+		WebUI.executeJavaScript('arguments[0].click()', [link])
+		new OnboardingProfileCreationAndSwitchingStepDefinition().verifyDashboard()
+	}
+
+	private void leaveRecipeDetails() {
+		if (isVisible(findTestObject('Page_CookMode/p_Recipe completed'))) {
+			tapOption(BACK_TO_RECIPE)
+		}
+		TestObject closeDetails = findTestObject('Page_RecipeDiscovery/button_Close recipe details')
+		if (isVisible(closeDetails)) {
+			click(closeDetails)
+			assert WebUI.waitForElementNotPresent(closeDetails, TIMEOUT) : 'The recipe details did not close'
+		}
+	}
+
+	private TestObject mealCompletionOption(String optionName) {
+		switch (optionName) {
+			case 'Add to Shopping List':
+				assert missingIngredients.size() == 1 : 'The single-item action requires exactly one missing ingredient'
+				return findTestObject('Page_MealCompletion/button_Add to shopping list', [ingredientName: missingIngredients.first()])
+			case 'Add all':
+				return findTestObject('Page_MealCompletion/button_Add all')
+			case BACK_TO_RECIPE:
+				return findTestObject('Page_MealCompletion/button_Continue')
+			default:
+				throw new IllegalArgumentException("Unknown meal completion option: '${optionName}'")
+		}
+	}
+
+	private static String pantryUnit(String label) {
+		String unit = PANTRY_UNITS[label.toLowerCase(Locale.ROOT)]
+		assert unit : "Unknown pantry unit: '${label}'"
+		return unit
+	}
+
+	private static TestObject pantryItem(String itemName) {
+		return findTestObject('Page_GroceryShoppingList/button_Pantry item', [itemName: itemName])
+	}
+
+	private static boolean isVisible(TestObject object) {
+		return DriverFactory.getWebDriver().findElements(WebUiCommonHelper.buildLocator(object)).any { it.isDisplayed() }
+	}
+
+	private static void click(TestObject object) {
+		assert WebUI.waitForElementClickable(object, TIMEOUT) : "${object.objectId} is not clickable"
+		WebUI.click(object)
+	}
+
+	private static void clickRecipeSetupControl(TestObject object) {
+		assert WebUI.waitForElementClickable(object, TIMEOUT) : "${object.objectId} is not clickable"
+		// The results can still be scrolling into view when the recipe card appears.
+		WebUI.executeJavaScript('arguments[0].click()', [WebUI.findWebElement(object, TIMEOUT)])
+	}
+
+	// Supply only the scenario recipe at the catalogue boundary. The UI still handles cooking and stock updates.
+	private static void stubRecipeCatalogue(Map<String, String> ingredients) {
+		Map<String, String> meal = [
+			idMeal: 'us7-meal-completion', strMeal: RECIPE_NAME, strCategory: 'Miscellaneous',
+			strInstructions: COOKING_STEPS.join('\n'),
+		]
+		int index = 1
+		ingredients.each { String name, String measure ->
+			meal["strIngredient${index}".toString()] = name
+			meal["strMeasure${index}".toString()] = measure
+			index++
+		}
+		WebUI.executeJavaScript('''
+			const meal = arguments[0]
+			const fetch = window.fetch.bind(window)
+			window.fetch = (input, options) => {
+				const url = new URL(input instanceof Request ? input.url : input, location.href)
+				if (url.origin === 'https://www.themealdb.com' && url.pathname === '/api/json/v1/1/search.php') {
+					const meals = url.searchParams.get('f') === meal.strMeal[0].toLowerCase() ? [meal] : []
+					return Promise.resolve(new Response(JSON.stringify({ meals })))
+				}
+				return fetch(input, options)
+			}
+		''', [meal])
+	}
 }

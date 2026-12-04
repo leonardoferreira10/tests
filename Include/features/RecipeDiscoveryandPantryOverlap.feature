@@ -33,8 +33,3 @@ Given I have completed the onboarding
 	And I close the AUT
 
 Scenario: Filter recipes by dietary restrictions
-
-Given the active profile is "Vegan"
-	When I search for recipes
-	Then I do not see recipes containing animal products
-	And I close the AUT

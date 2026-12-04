@@ -55,4 +55,11 @@
       <testCaseId>Test Cases/US8RecipeBookAndCollectionsFeatureCase</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
+   <testCaseLink>
+      <guid>a3b6520a-f5aa-4541-950d-9c5aa9192f1b</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/US7MealCompletionandPantryDepletionFeatureCase</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
 </TestSuiteEntity>

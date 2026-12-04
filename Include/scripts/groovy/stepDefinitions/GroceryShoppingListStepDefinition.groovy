@@ -139,7 +139,7 @@ class GroceryShoppingListStepDefinition {
 		closeShoppingList()
 	}
 
-	private void closeShoppingList() {
+	void closeShoppingList() {
 		WebUI.click(object('button_Close shopping list'))
 		WebUI.waitForElementNotPresent(object('section_Shopping list'), TIMEOUT)
 	}
