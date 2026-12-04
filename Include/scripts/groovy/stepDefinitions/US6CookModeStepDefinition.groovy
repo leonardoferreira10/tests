@@ -28,16 +28,21 @@ class US6CookModeStepDefinition {
 		'Garlic'    : '2 cloves',
 		'Parmesan'  : '50 g',
 	]
+	// Steps 1 and 3 have a time, so Cook Mode offers a timer there. A timer is named after the first
+	// ingredient of its step, so step 3 does not mention the fettuccine: its timer is "Parmesan".
 	private static final List<String> INSTRUCTIONS = [
-		'Cook the fettuccine.',
+		'Cook the fettuccine for 10 minutes.',
 		'Melt the butter and stir in the garlic.',
-		'Toss the fettuccine with the parmesan.',
+		'Stir in the parmesan and let it rest for 1 minute.',
 	]
 	private static final Map<String, String> BUTTONS = [
 		'Start Cooking' : 'button_Start cooking',
 		'Previous Step' : 'button_Previous step',
 		'Next Step'     : 'button_Next step',
 		'Finish Cooking': 'button_Finish cooking',
+		'Start Timer'   : 'button_Start timer',
+		'Pause Timer'   : 'button_Pause timer',
+		'Stop Timer'    : 'button_Stop timer',
 	]
 
 	private final RecipeDiscoveryandPantryOverlapStepDefinition recipes = new RecipeDiscoveryandPantryOverlapStepDefinition()
@@ -217,70 +222,111 @@ class US6CookModeStepDefinition {
 			}
 		''', [meal])
 	}
-	
-	@Given("step {int} has a cooking time of {int} minutes")
-	public void step_has_a_cooking_time_of_minutes(Integer int1, Integer int2) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	// Timers --------------------------------------------------------------------
+
+	@Given('step {int} has a cooking time of {int} minute(s)')
+	def verifyCookingTime(int stepNumber, int minutes) {
+		String instruction = INSTRUCTIONS[stepNumber - 1]
+		assert instruction.contains("${minutes} minute") :
+			"Step ${stepNumber} of the test recipe does not take ${minutes} minute(s)"
 	}
-	
-	@Then("a {int} minute timer is running on step {int}")
-	public void a_minute_timer_is_running_on_step(Integer int1, Integer int2) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Given('step {int} has no cooking time')
+	def verifyNoCookingTime(int stepNumber) {
+		assert cookingMinutes(stepNumber) == 0 : "Step ${stepNumber} of the test recipe has a cooking time"
 	}
-	
-	@Then("the {string} timer is paused")
-	public void the_timer_is_paused(String string) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Given('the timer of step {int} is running')
+	def startTimerOnStep(int stepNumber) {
+		navigateToStep(stepNumber)
+		tapCookModeButton('Start Timer')
+		verifyTimerRunning(cookingMinutes(stepNumber), stepNumber)
 	}
-	
-	@Then("the {string} timer is not displayed")
-	public void the_timer_is_not_displayed(String string) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@When('I tap the {string} timer')
+	def tapTimer(String name) {
+		TestObject chip = timerChip(name)
+		assert WebUI.waitForElementClickable(chip, TIMEOUT) : "The ${name} timer is not clickable"
+		WebUI.click(chip)
 	}
-	
-	@Given("step {int} has no cooking time")
-	public void step_has_no_cooking_time(Integer int1) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	// Waiting for the real minutes would make the test slow, so the browser clock jumps ahead instead.
+	// Cook Mode reads the time with Date.now() and checks its timers every 250 ms.
+	@When('the {string} timer reaches zero')
+	def finishTimer(String name) {
+		verifyTimerState(name, 'running')
+		int secondsLeft = clockSeconds(WebUI.getText(timerChip(name)))
+		WebUI.executeJavaScript('''
+			const shift = arguments[0]
+			const now = Date.now.bind(Date)
+			Date.now = () => now() + shift
+		''', [(secondsLeft + 1) * 1000])
+		assert WebUI.waitForElementAttributeValue(timerChip(name), 'data-state', 'done', TIMEOUT) :
+			"The ${name} timer did not reach zero"
 	}
-	
-	@Given("step {int} has a cooking time of {int} minute")
-	public void step_has_a_cooking_time_of_minute(Integer int1, Integer int2) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Then('a {int} minute timer is running on step {int}')
+	def verifyTimerRunning(int minutes, int stepNumber) {
+		verifyStep(stepNumber)
+		TestObject timer = object('div_Step timer')
+		assert WebUI.waitForElementVisible(timer, TIMEOUT) : "No timer is shown on step ${stepNumber}"
+		assert WebUI.waitForElementAttributeValue(timer, 'data-state', 'running', TIMEOUT) :
+			"The timer of step ${stepNumber} is not running"
+		// The timer started a moment ago, so a few seconds may already have gone.
+		int secondsLeft = clockSeconds(WebUI.getText(object('p_Timer remaining')))
+		assert secondsLeft <= minutes * 60 && secondsLeft >= minutes * 60 - 10 :
+			"The timer of step ${stepNumber} has ${secondsLeft} seconds left instead of ${minutes} minute(s)"
 	}
-	
-	@Given("the timer of step {int} is running")
-	public void the_timer_of_step_is_running(Integer int1) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Then('the {string} timer is paused')
+	def verifyTimerPaused(String name) {
+		verifyTimerState(name, 'paused')
 	}
-	
-	@Then("I see the {string} and {string} timers running")
-	public void i_see_the_and_timers_running(String string, String string2) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Then('the {string} timer is not displayed')
+	def verifyTimerHidden(String name) {
+		assert WebUI.waitForElementNotPresent(timerChip(name), TIMEOUT) : "The ${name} timer is still displayed"
 	}
-	
-	@When("I tap the {string} timer")
-	public void i_tap_the_timer(String string) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Then('I see the {string} and {string} timers running')
+	def verifyTimersRunning(String first, String second) {
+		[first, second].each { String name -> verifyTimerState(name, 'running') }
 	}
-	
-	@When("the {string} timer reaches zero")
-	public void the_timer_reaches_zero(String string) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	@Then('the {string} timer shows {string}')
+	def verifyTimerText(String name, String expectedText) {
+		TestObject chip = timerChip(name)
+		assert WebUI.waitForElementVisible(chip, TIMEOUT) : "The ${name} timer is not displayed"
+		WebUI.verifyEqual(WebUI.getText(chip), "${name} ${expectedText}".toString())
 	}
-	
-	@Then("the {string} timer shows {string}")
-	public void the_timer_shows(String string, String string2) {
-		// Write code here that turns the phrase above into concrete actions
-		throw new io.cucumber.java.PendingException();
+
+	// The chip of a timer is named after the first ingredient of its step, so the name gives the step.
+	private static TestObject timerChip(String name) {
+		Integer stepNumber = (1..INSTRUCTIONS.size()).find { int step ->
+			cookingMinutes(step) > 0 && INSTRUCTIONS[step - 1].toLowerCase(Locale.ROOT).contains(name.toLowerCase(Locale.ROOT))
+		}
+		assert stepNumber : "No step of the test recipe has a timer for ${name}"
+		return findTestObject('Page_CookMode/button_Timer chip of step', [('stepNumber'): stepNumber])
+	}
+
+	private static void verifyTimerState(String name, String state) {
+		TestObject chip = timerChip(name)
+		assert WebUI.waitForElementVisible(chip, TIMEOUT) : "The ${name} timer is not displayed"
+		assert WebUI.getText(chip).startsWith(name) : "The timer is not named ${name}"
+		assert WebUI.waitForElementAttributeValue(chip, 'data-state', state, TIMEOUT) : "The ${name} timer is not ${state}"
+	}
+
+	// Minutes in a step of the test recipe ("for 10 minutes" gives 10), or 0 when it has no time.
+	private static int cookingMinutes(int stepNumber) {
+		def time = INSTRUCTIONS[stepNumber - 1] =~ /(\d+) minutes?/
+		return time.find() ? time.group(1).toInteger() : 0
+	}
+
+	// Seconds of the time at the end of a text: "9:58" and "Parmesan 0:58" give 598 and 58.
+	private static int clockSeconds(String text) {
+		def clock = text =~ /(\d+(?::\d{2})+)\s*$/
+		assert clock.find() : "No time is shown in '${text}'"
+		return clock.group(1).split(':').inject(0) { int total, String part -> total * 60 + part.toInteger() }
 	}
 }
