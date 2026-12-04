@@ -3,6 +3,7 @@ package stepDefinitions
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 
 import java.time.Duration
+import java.time.LocalDate
 
 import org.openqa.selenium.WebElement
 import org.openqa.selenium.support.ui.ExpectedConditions
@@ -43,10 +44,9 @@ class US6CookModeStepDefinition {
 
 	@Given('I am viewing a recipe')
 	def viewRecipe() {
-		new DashboardFoodTrackingAndPantryItemsStepDefinition().completeOnboarding()
-		RECIPE_INGREDIENTS.keySet().each { String ingredient -> recipes.pantryContains(ingredient) }
+		openRecipesWithFullPantry()
 		stubRecipeCatalogue()
-		recipes.searchForRecipes()
+		recipes.tapSearchRecipes()
 		recipes.openRecipe(RECIPE_NAME)
 	}
 
@@ -161,6 +161,34 @@ class US6CookModeStepDefinition {
 		return stepNumber.group(1).toInteger()
 	}
 
+	// Onboarding and adding items have their own features, so here the profile and the pantry are written
+	// straight to the app's storage. Every recipe ingredient is in the pantry, so Start Cooking opens
+	// Cook Mode without the missing-ingredients warning.
+	private void openRecipesWithFullPantry() {
+		new OnboardingProfileCreationAndSwitchingStepDefinition().startApplicationForTheFirstTime()
+		Map<String, Object> profile = [
+			id                 : 'us6-profile',
+			name               : 'Family',
+			servings           : 2,
+			lifestyles         : [],
+			allergies          : [],
+			excludedIngredients: [],
+		]
+		String expirationDate = LocalDate.now().plusDays(30).toString()
+		List<Map<String, Object>> items = RECIPE_INGREDIENTS.keySet().collect { String name ->
+			[id: 'us6-' + name.toLowerCase(Locale.ROOT), name: name, category: 'Vegetables', quantity: 1, unit: 'units', expirationDate: expirationDate]
+		}
+		WebUI.executeJavaScript('''
+			const [profile, items] = arguments
+			const save = (key, value) => localStorage.setItem('smartpantry:' + key, JSON.stringify(value))
+			save('profiles', { profiles: [profile], activeProfileId: profile.id })
+			save('pantry', { categories: [], items })
+		''', [profile, items])
+		WebUI.navigateToUrl(URI.create(WebUI.getUrl()).resolve('/recipes').toString())
+		assert WebUI.waitForElementVisible(findTestObject('Page_RecipeDiscovery/div_Recipe discovery'), TIMEOUT) :
+			'The recipes page did not open with the saved profile'
+	}
+
 	// Supply a fixed recipe at the catalogue boundary so the steps are independent of TheMealDB.
 	private void stubRecipeCatalogue() {
 		Map<String, String> meal = [
@@ -188,5 +216,71 @@ class US6CookModeStepDefinition {
 				return fetch(input, options)
 			}
 		''', [meal])
+	}
+	
+	@Given("step {int} has a cooking time of {int} minutes")
+	public void step_has_a_cooking_time_of_minutes(Integer int1, Integer int2) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Then("a {int} minute timer is running on step {int}")
+	public void a_minute_timer_is_running_on_step(Integer int1, Integer int2) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Then("the {string} timer is paused")
+	public void the_timer_is_paused(String string) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Then("the {string} timer is not displayed")
+	public void the_timer_is_not_displayed(String string) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Given("step {int} has no cooking time")
+	public void step_has_no_cooking_time(Integer int1) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Given("step {int} has a cooking time of {int} minute")
+	public void step_has_a_cooking_time_of_minute(Integer int1, Integer int2) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Given("the timer of step {int} is running")
+	public void the_timer_of_step_is_running(Integer int1) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Then("I see the {string} and {string} timers running")
+	public void i_see_the_and_timers_running(String string, String string2) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@When("I tap the {string} timer")
+	public void i_tap_the_timer(String string) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@When("the {string} timer reaches zero")
+	public void the_timer_reaches_zero(String string) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
+	}
+	
+	@Then("the {string} timer shows {string}")
+	public void the_timer_shows(String string, String string2) {
+		// Write code here that turns the phrase above into concrete actions
+		throw new io.cucumber.java.PendingException();
 	}
 }
