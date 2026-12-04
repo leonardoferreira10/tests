@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Runs every scenario of the Cook Mode feature (US-32).</description>
+   <name>US6CookModeFeatureCase</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8468ca0c-40a3-401b-a641-4f4b0b8a4ac9</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="251.648" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-03T23:32:48.367246Z">
+<testcase classname="Cook Mode" name="Start Cook Mode" time="35.753">
+<system-out><![CDATA[
+Given I am viewing a recipe.................................................passed
+When I tap the Cook Mode button "Start Cooking".............................passed
+Then Cook Mode opens........................................................passed
+And I see the first cooking step............................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Navigate to the next step" time="35.698">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+When I tap the Cook Mode button "Next Step".................................passed
+Then I see step 2 of the recipe.............................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Return to the previous step" time="35.392">
+<system-out><![CDATA[
+Given Cook Mode is active on step 2.........................................passed
+When I tap the Cook Mode button "Previous Step".............................passed
+Then I see step 1 of the recipe.............................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Previous Step is not displayed on the first step" time="36.687">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+Then the "Previous Step" button is not displayed............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Display only the ingredients relevant to the current step" time="36.655">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+And step 2 requires "Butter" and "Garlic"...................................passed
+When I navigate to step 2...................................................passed
+Then only "Butter" and "Garlic" are highlighted.............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Finish Cooking is displayed on the last step" time="36.49">
+<system-out><![CDATA[
+Given Cook Mode is active on the last step..................................passed
+Then the "Next Step" button is not displayed................................passed
+And the "Finish Cooking" button is displayed................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Complete the recipe" time="34.948">
+<system-out><![CDATA[
+Given Cook Mode is active on the last step..................................passed
+When I tap the Cook Mode button "Finish Cooking"............................passed
+Then Cook Mode shows the message "Recipe completed".........................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

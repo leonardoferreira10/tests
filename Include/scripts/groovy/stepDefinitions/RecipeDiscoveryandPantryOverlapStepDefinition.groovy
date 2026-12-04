@@ -176,5 +176,6 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 		WebUI.setText(byTestId('expiration-date-input'), expirationDate.format(DateTimeFormatter.ofPattern('ddMMyyyy')))
 		WebUI.click(byTestId('save-item-button'))
 		WebUI.waitForElementVisible(byTestId('pantry-item-' + name), TIMEOUT)
+		assert WebUI.waitForElementNotPresent(byTestId('pantry-item-form'), TIMEOUT) : 'The pantry item form did not close'
 	}
 }
