@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Botão que confirma a eliminação do perfil na janela de confirmação. Identificadores propostos.</description>
+   <description>Botão que confirma a eliminação do perfil na janela de confirmação.</description>
    <name>button_Confirm deletion</name>
    <tag></tag>
    <elementGuidId>efc93216-0ca8-44fc-af90-a163407b76ab</elementGuidId>

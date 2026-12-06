@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Campo de ficheiro para carregar o backup JSON. Identificador proposto.</description>
+   <description>Campo de ficheiro para carregar o backup JSON.</description>
    <name>input_Backup file</name>
    <tag></tag>
    <elementGuidId>b781f14c-e291-468f-b9e2-ecfe133ee2f7</elementGuidId>

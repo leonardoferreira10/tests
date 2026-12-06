@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Editor das preferências do perfil. Identificador proposto.</description>
+   <description>Editor das preferências do perfil.</description>
    <name>section_Profile editor</name>
    <tag></tag>
    <elementGuidId>a452fcef-e2f9-417b-b29c-f03d311ca4ac</elementGuidId>

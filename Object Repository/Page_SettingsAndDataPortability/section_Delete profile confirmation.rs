@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Janela de confirmação da eliminação do perfil. Identificador proposto.</description>
+   <description>Janela de confirmação da eliminação do perfil.</description>
    <name>section_Delete profile confirmation</name>
    <tag></tag>
    <elementGuidId>5eae82c2-e5bc-4f2e-ac27-68886e6a6ead</elementGuidId>

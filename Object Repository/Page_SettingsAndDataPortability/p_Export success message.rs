@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Mensagem Data exported successfully. Identificador proposto.</description>
+   <description>Mensagem Data exported successfully.</description>
    <name>p_Export success message</name>
    <tag></tag>
    <elementGuidId>6ded90eb-7025-4fb3-a711-55ff43133920</elementGuidId>

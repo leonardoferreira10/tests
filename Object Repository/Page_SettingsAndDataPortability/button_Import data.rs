@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Botão Import Data no ecrã de Settings. Identificadores propostos.</description>
+   <description>Botão Import Data no ecrã de Settings.</description>
    <name>button_Import data</name>
    <tag></tag>
    <elementGuidId>412b8afc-2fc3-4f16-a545-6c1d6fc4ef4c</elementGuidId>

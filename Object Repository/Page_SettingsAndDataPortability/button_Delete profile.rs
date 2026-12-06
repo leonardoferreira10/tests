@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Botão Delete Profile do editor de perfil. Identificadores propostos.</description>
+   <description>Botão Delete Profile do editor de perfil.</description>
    <name>button_Delete profile</name>
    <tag></tag>
    <elementGuidId>ede3be1a-7afb-4d25-a555-b02464fca916</elementGuidId>

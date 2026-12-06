@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Botão Export Data no ecrã de Settings. Identificadores propostos.</description>
+   <description>Botão Export Data no ecrã de Settings.</description>
    <name>button_Export data</name>
    <tag></tag>
    <elementGuidId>6df3f125-ed41-4927-9308-d56d03eec5f2</elementGuidId>

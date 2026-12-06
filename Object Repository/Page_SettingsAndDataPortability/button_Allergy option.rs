@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Opção de alergia no editor. Parâmetro allergyId, por exemplo eggs ou milk. O editor tem um identificador proposto.</description>
+   <description>Opção de alergia no editor. Parâmetro allergyId, por exemplo eggs ou milk.</description>
    <name>button_Allergy option</name>
    <tag></tag>
    <elementGuidId>a9e4c23d-0128-41ce-a2b9-1dc8b0c2ef53</elementGuidId>

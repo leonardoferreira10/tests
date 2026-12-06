@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Opção Overwrite na janela de importação quando já existem dados. Identificadores propostos.</description>
+   <description>Opção Overwrite na janela de importação quando já existem dados.</description>
    <name>button_Overwrite</name>
    <tag></tag>
    <elementGuidId>a2325985-f70c-4206-97ba-d6dd4e5a284e</elementGuidId>

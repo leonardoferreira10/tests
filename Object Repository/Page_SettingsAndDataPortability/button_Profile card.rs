@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Perfil apresentado em Settings. Parâmetro profileName, por exemplo Maria ou João. Identificadores propostos.</description>
+   <description>Perfil apresentado em Settings. Parâmetro profileName, por exemplo Maria ou João.</description>
    <name>button_Profile card</name>
    <tag></tag>
    <elementGuidId>b06c66f1-d2cc-4894-8b13-112f049a2d3f</elementGuidId>

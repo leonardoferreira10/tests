@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Opção de dieta no editor. Parâmetro dietId, por exemplo vegetarian ou vegan. O editor tem um identificador proposto.</description>
+   <description>Opção de dieta no editor. Parâmetro dietId, por exemplo vegetarian ou vegan.</description>
    <name>button_Diet option</name>
    <tag></tag>
    <elementGuidId>21bb2d17-0c0b-48e7-a6f1-865930454241</elementGuidId>

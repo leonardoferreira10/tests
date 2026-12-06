@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Botão Save do editor de perfil. Identificadores propostos.</description>
+   <description>Botão Save do editor de perfil.</description>
    <name>button_Save</name>
    <tag></tag>
    <elementGuidId>2b4a16db-1477-4ec1-9304-32e89bde0d0b</elementGuidId>

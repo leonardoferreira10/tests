@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Ecrã de Settings. Identificador proposto.</description>
+   <description>Ecrã de Settings.</description>
    <name>section_Settings</name>
    <tag></tag>
    <elementGuidId>6094b26f-b980-4623-8a2b-31ee9a8eb390</elementGuidId>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Janela que apresenta as opções quando já existem dados. Identificador proposto.</description>
+   <description>Janela que apresenta as opções quando já existem dados.</description>
    <name>section_Import conflict</name>
    <tag></tag>
    <elementGuidId>cf74b87e-e723-41f9-afe8-674111bb5bc3</elementGuidId>

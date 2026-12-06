@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Entrada Settings da navegação principal quando a rota estiver ativa.</description>
+   <description>Entrada Settings na navegação principal, em desktop e mobile.</description>
    <name>a_Nav settings</name>
    <tag></tag>
    <elementGuidId>454e8fa9-b768-4508-83f3-e760c8dd963b</elementGuidId>

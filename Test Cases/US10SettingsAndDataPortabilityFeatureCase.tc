@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US10 / US-56 - Settings &amp; Data Portability</description>
+   <name>US10SettingsAndDataPortabilityFeatureCase</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>95658505-b519-43ed-a8a0-a29f7a43fd83</testCaseGuid>
+</TestCaseEntity>

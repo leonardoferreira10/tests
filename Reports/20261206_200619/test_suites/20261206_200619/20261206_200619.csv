@@ -1,0 +1,22 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+test_suites,Chrome 158.0.8127.108,OnboardingProfileCreation and DashboardFoodTracking,,06-12-2026 20:06:22,06-12-2026 20:12:55,6m - 32.048s,PASSED
+,,,,,,,
+Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase,Chrome 158.0.8127.108,,,06-12-2026 20:06:23,06-12-2026 20:07:09,46.298s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,06-12-2026 20:06:23,06-12-2026 20:06:23,0.033s,PASSED
+"runFeatureFile(""Include/features/OnboardingProfileCreationAndSwitching.feature"")",Chrome 158.0.8127.108,,,06-12-2026 20:06:23,06-12-2026 20:07:09,46.233s,PASSED
+,,,,,,,
+Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase,Chrome 158.0.8127.108,,,06-12-2026 20:07:09,06-12-2026 20:07:46,37.266s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,06-12-2026 20:07:09,06-12-2026 20:07:09,0.001s,PASSED
+"runFeatureFile(""Include/features/DashboardFoodTrackingAndPantryItems.feature"")",Chrome 158.0.8127.108,,,06-12-2026 20:07:09,06-12-2026 20:07:46,37.248s,PASSED
+,,,,,,,
+Test Cases/ProductInsertionAndLookupFeatureCase,Chrome 158.0.8127.108,"Runs every scenario of the feature ""Product insertion and lookup"" (US-08): Include/features/ProcutInsertionAndLookup.feature",,06-12-2026 20:07:46,06-12-2026 20:08:52,1m - 6.275s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,06-12-2026 20:07:46,06-12-2026 20:07:46,0.001s,PASSED
+"runFeatureFile(""Include/features/ProcutInsertionAndLookup.feature"")",Chrome 158.0.8127.108,,,06-12-2026 20:07:46,06-12-2026 20:08:52,1m - 6.260s,PASSED
+,,,,,,,
+Test Cases/GroceryShoppingListFeatureCase,Chrome 158.0.8127.108,"Runs every scenario of the feature ""Grocery shopping list"" (US-09): Include/features/GroceryShoppingList.feature",,06-12-2026 20:08:52,06-12-2026 20:11:24,2m - 31.957s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,06-12-2026 20:08:52,06-12-2026 20:08:52,0.000s,PASSED
+"runFeatureFile(""Include/features/GroceryShoppingList.feature"")",Chrome 158.0.8127.108,,,06-12-2026 20:08:52,06-12-2026 20:11:24,2m - 31.942s,PASSED
+,,,,,,,
+Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase,Chrome 158.0.8127.108,,,06-12-2026 20:11:24,06-12-2026 20:12:55,1m - 30.152s,PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,06-12-2026 20:11:24,06-12-2026 20:11:24,0.001s,PASSED
+"runFeatureFile(""Include/features/RecipeDiscoveryandPantryOverlap.feature"")",Chrome 158.0.8127.108,,,06-12-2026 20:11:24,06-12-2026 20:12:54,1m - 30.009s,PASSED
