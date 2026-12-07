@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="102.351" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-07T02:58:41.961794700Z">
+<testcase classname="Settings &amp; Data Portability" name="Change the diet preference of a profile" time="13.0">
+<system-out><![CDATA[
+Given I have set up the profile "Maria" with the diet "Vegetarian"..........passed
+When I open the settings page...............................................passed
+And I open the profile "Maria"..............................................passed
+And I select the diet "Vegan"...............................................passed
+And I save the profile changes..............................................passed
+Then the profile "Maria" has the diet "Vegan" instead of "Vegetarian".......passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Change the allergies of a profile" time="12.989">
+<system-out><![CDATA[
+Given I have set up the profile "Maria" with the allergy "Eggs".............passed
+When I open the settings page...............................................passed
+And I open the profile "Maria"..............................................passed
+And I select the allergy "Milk".............................................passed
+And I save the profile changes..............................................passed
+Then the profile "Maria" has the allergies "Eggs" and "Milk"................passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Delete a profile" time="12.057">
+<system-out><![CDATA[
+Given I have completed the onboarding with the profile "Maria"..............passed
+And the additional profile "João" exists....................................passed
+When I open the settings page...............................................passed
+And I open the profile "João"...............................................passed
+And I request deletion of the open profile..................................passed
+And I confirm the deletion..................................................passed
+Then the profile "João" is not displayed....................................passed
+And the profile "Maria" is displayed........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Delete the only profile resets the application" time="11.749">
+<system-out><![CDATA[
+Given I have completed the onboarding with the profile "Maria"..............passed
+And I have pantry items and recipes stored..................................passed
+When I open the settings page...............................................passed
+And I open the profile "Maria"..............................................passed
+And I request deletion of the open profile..................................passed
+And I confirm the deletion..................................................passed
+Then I see the initial welcome screen.......................................passed
+And all application data is deleted.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Export all application data" time="9.621">
+<system-out><![CDATA[
+Given I have completed the onboarding with the profile "Maria"..............passed
+And I have pantry items and recipes stored..................................passed
+When I open the settings page...............................................passed
+And I export the application data...........................................passed
+Then I see the export confirmation "Data exported successfully".............passed
+And a JSON export file contains the stored pantry items, recipes and profiles.passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Import a valid backup file" time="10.497">
+<system-out><![CDATA[
+Given I have completed the onboarding with the profile "Maria"..............passed
+And I have a valid backup with "Milk", "Fettuccine Alfredo" and the profile "Sofia".passed
+When I open the settings page...............................................passed
+And I import the backup file................................................passed
+Then "Milk" is displayed in the pantry without an import conflict...........passed
+And "Fettuccine Alfredo" is displayed in the recipe book....................passed
+And "Sofia" is displayed in Settings........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Overwrite existing data during import" time="15.67">
+<system-out><![CDATA[
+Given I have completed the onboarding.......................................passed
+And the pantry contains "Eggs"..............................................passed
+And I have a valid JSON backup file whose pantry contains only "Milk".......passed
+When I open the settings page...............................................passed
+And I import the backup file................................................passed
+And I choose to overwrite the existing data.................................passed
+Then "Milk" is displayed in the pantry......................................passed
+And "Eggs" is not displayed in the pantry...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Settings &amp; Data Portability" name="Merge a backup with existing data during import" time="16.73">
+<system-out><![CDATA[
+Given I have completed the onboarding with the profile "Maria"..............passed
+And I have "Milk" and "Eggs" in the pantry and a backup with matching Milk and a different Eggs expiration date.passed
+When I open the settings page...............................................passed
+And I import the backup file................................................passed
+And I choose to merge the backup with the existing data.....................passed
+Then I see the import summary with "Milk" marked as "combined" and "Eggs" marked as "separate".passed
+When I close the import summary.............................................passed
+Then "Milk" is displayed in the pantry with the quantity "2"................passed
+And two "Eggs" batches are displayed with their respective expiration dates.passed
+]]></system-out>
+</testcase>
+</testsuite>

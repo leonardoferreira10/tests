@@ -103,6 +103,8 @@ class US8RecipeBookAndCollectionsStepDefinition {
 		WebUI.click(object('button_Add to collection'))
 		WebUI.waitForElementVisible(object('ul_Collection picker'), TIMEOUT)
 		WebUI.click(object('button_Collection option'))
+		// The choice is only saved when Done is tapped; Done also closes the picker.
+		WebUI.click(object('button_Collection picker done'))
 		WebUI.waitForElementNotPresent(object('ul_Collection picker'), TIMEOUT)
 	}
 

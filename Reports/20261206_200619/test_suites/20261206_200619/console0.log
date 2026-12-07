@@ -1,0 +1,1859 @@
+2026-12-06 20:06:22.159 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Applications/Katalon Studio.app/Contents/Eclipse/configuration/org.eclipse.osgi/164/0/.cp/resources/logback/logback-execution.xml
+2026-12-06 20:06:22.162 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/config/log.properties
+2026-12-06 20:06:22.915 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/test_suites
+2026-12-06 20:06:22.981 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Leonardo Ferreira
+2026-12-06 20:06:22.982 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = PantryTests
+2026-12-06 20:06:22.982 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = leonardoferreira - localhost
+2026-12-06 20:06:22.983 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-12-06 20:06:22.983 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 127.0.0.1
+2026-12-06 20:06:22.983 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.6.0
+2026-12-06 20:06:23.051 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:06:23.052 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase
+2026-12-06 20:06:23.116 DEBUG ngProfileCreationAndSwitchingFeatureCase - 1: runFeatureFile("Include/features/OnboardingProfileCreationAndSwitching.feature")
+2026-12-06 20:06:23.168 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/OnboardingProfileCreationAndSwitching.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587583160'...
+2026-12-06 20:06:23.781 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:06:23.782 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Set up the default profile on first launch
+2026-12-06 20:06:23.784 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I start the application for the first time
+2026-12-06 20:06:23.930 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:06:23.935 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:06:23.964 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:06:26.046 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d0e3784f676c8beddd4fcd680491f1f3
+2026-12-06 20:06:26.047 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:06:26.047 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:06:26.048 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:06:26.052 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:06:26.862 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I start the application for the first time
+2026-12-06 20:06:26.877 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Get started" button
+2026-12-06 20:06:27.654 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Get started" button
+2026-12-06 20:06:27.657 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Family" in the "Profile name" field
+2026-12-06 20:06:29.025 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Family" in the "Profile name" field
+2026-12-06 20:06:29.027 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the typical servings to 4
+2026-12-06 20:06:32.862 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the typical servings to 4
+2026-12-06 20:06:32.864 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Next" button
+2026-12-06 20:06:33.397 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Next" button
+2026-12-06 20:06:33.399 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Vegetarian" dietary lifestyle
+2026-12-06 20:06:34.376 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Vegetarian" dietary lifestyle
+2026-12-06 20:06:34.377 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Next" button
+2026-12-06 20:06:34.911 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Next" button
+2026-12-06 20:06:34.912 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Peanuts" allergy
+2026-12-06 20:06:35.880 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Peanuts" allergy
+2026-12-06 20:06:35.888 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I add "Mushrooms" to the excluded ingredients
+2026-12-06 20:06:37.702 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I add "Mushrooms" to the excluded ingredients
+2026-12-06 20:06:37.703 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Finish setup" button
+2026-12-06 20:06:38.227 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Finish setup" button
+2026-12-06 20:06:38.228 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the dashboard
+2026-12-06 20:06:38.990 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the dashboard
+2026-12-06 20:06:38.992 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Family" as the active profile
+2026-12-06 20:06:39.442 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Family" as the active profile
+2026-12-06 20:06:39.443 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:06:39.908 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:06:39.910 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Set up the default profile on first launch
+2026-12-06 20:06:39.911 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Set up the default profile on first launch
+2026-12-06 20:06:39.913 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:06:39.913 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Create a new profile from the dashboard
+2026-12-06 20:06:39.913 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding with the profile "Family"
+2026-12-06 20:06:39.914 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:06:39.914 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:06:39.915 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:06:40.971 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 24ce09e73d8ba5dc4087083e6c4b50d7
+2026-12-06 20:06:40.971 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:06:40.972 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:06:40.972 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:06:40.972 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:06:46.510 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding with the profile "Family"
+2026-12-06 20:06:46.513 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the profile switcher in the header
+2026-12-06 20:06:47.473 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the profile switcher in the header
+2026-12-06 20:06:47.475 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add new profile" button
+2026-12-06 20:06:48.013 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add new profile" button
+2026-12-06 20:06:48.014 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I complete the setup for the profile "Ana"
+2026-12-06 20:06:51.668 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I complete the setup for the profile "Ana"
+2026-12-06 20:06:51.669 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the profile switcher in the header
+2026-12-06 20:06:52.619 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the profile switcher in the header
+2026-12-06 20:06:52.620 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Ana" in the list of profiles
+2026-12-06 20:06:52.847 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Ana" in the list of profiles
+2026-12-06 20:06:52.848 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:06:53.031 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:06:53.032 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Create a new profile from the dashboard
+2026-12-06 20:06:53.033 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Create a new profile from the dashboard
+2026-12-06 20:06:53.034 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:06:53.034 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Switch the active profile from the header
+2026-12-06 20:06:53.035 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have the profiles "Family" and "Ana"
+2026-12-06 20:06:53.036 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:06:53.036 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:06:53.037 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:06:54.084 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3c04a8e3e3ca2a320a6472c3fbb35b70
+2026-12-06 20:06:54.084 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:06:54.084 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:06:54.085 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:06:54.085 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:07:04.584 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have the profiles "Family" and "Ana"
+2026-12-06 20:07:04.586 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have the profile "Family" active
+2026-12-06 20:07:06.701 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have the profile "Family" active
+2026-12-06 20:07:06.702 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the profile switcher in the header
+2026-12-06 20:07:07.637 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the profile switcher in the header
+2026-12-06 20:07:07.638 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I choose the profile "Ana"
+2026-12-06 20:07:08.148 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I choose the profile "Ana"
+2026-12-06 20:07:08.149 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Ana" as the active profile
+2026-12-06 20:07:08.797 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Ana" as the active profile
+2026-12-06 20:07:08.798 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:07:09.275 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:07:09.276 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Switch the active profile from the header
+2026-12-06 20:07:09.277 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Switch the active profile from the header
+
+3 scenarios ([32m3 passed[39m)
+26 steps ([32m26 passed[39m)
+0m 45.673s
+2026-12-06 20:07:09.350 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase
+2026-12-06 20:07:09.356 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:07:09.356 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase
+2026-12-06 20:07:09.374 DEBUG ardFoodTrackingAndPantryItemsFeatureCase - 1: runFeatureFile("Include/features/DashboardFoodTrackingAndPantryItems.feature")
+2026-12-06 20:07:09.375 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/DashboardFoodTrackingAndPantryItems.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587629375'...
+2026-12-06 20:07:09.409 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:07:09.409 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Add an item to the pantry
+2026-12-06 20:07:09.410 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:07:09.414 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:07:09.414 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:07:09.415 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:07:10.441 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 616c1c890a71c0d30dfaf444aaef253b
+2026-12-06 20:07:10.441 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:07:10.442 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:07:10.442 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:07:10.442 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:07:15.805 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:07:15.806 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry is empty
+2026-12-06 20:07:16.031 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry is empty
+2026-12-06 20:07:16.032 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:07:16.551 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:07:16.552 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Milk" in the "Item name" field
+2026-12-06 20:07:17.554 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Milk" in the "Item name" field
+2026-12-06 20:07:17.556 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Dairy" category
+2026-12-06 20:07:18.118 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Dairy" category
+2026-12-06 20:07:18.119 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "2" in the "Quantity" field
+2026-12-06 20:07:18.927 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "2" in the "Quantity" field
+2026-12-06 20:07:18.928 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "L" unit
+2026-12-06 20:07:19.472 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "L" unit
+2026-12-06 20:07:19.473 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the expiration date to "30/11/2026"
+2026-12-06 20:07:20.057 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the expiration date to "30/11/2026"
+2026-12-06 20:07:20.058 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save item" button
+2026-12-06 20:07:20.595 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save item" button
+2026-12-06 20:07:20.596 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Milk" in the pantry
+2026-12-06 20:07:21.337 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Milk" in the pantry
+2026-12-06 20:07:21.338 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:07:21.537 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:07:21.538 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Add an item to the pantry
+2026-12-06 20:07:21.538 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Add an item to the pantry
+2026-12-06 20:07:21.540 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:07:21.540 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Show items expiring within 48 hours in the alert tray
+2026-12-06 20:07:21.540 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:07:21.541 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:07:21.541 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:07:21.541 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:07:22.649 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 71878e95776c12fcf802d9b45b7e03fd
+2026-12-06 20:07:22.649 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:07:22.650 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:07:22.650 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:07:22.650 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:07:28.121 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:07:28.122 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry is empty
+2026-12-06 20:07:28.351 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry is empty
+2026-12-06 20:07:28.352 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I add the item "Spinach" expiring tomorrow
+2026-12-06 20:07:31.913 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I add the item "Spinach" expiring tomorrow
+2026-12-06 20:07:31.914 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Spinach" in the expiry alert tray
+2026-12-06 20:07:32.650 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Spinach" in the expiry alert tray
+2026-12-06 20:07:32.651 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Spinach" highlighted in the pantry
+2026-12-06 20:07:32.890 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Spinach" highlighted in the pantry
+2026-12-06 20:07:32.891 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:07:33.068 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:07:33.069 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Show items expiring within 48 hours in the alert tray
+2026-12-06 20:07:33.070 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Show items expiring within 48 hours in the alert tray
+2026-12-06 20:07:33.071 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:07:33.071 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Edit the quantity of a pantry item
+2026-12-06 20:07:33.071 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:07:33.072 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:07:33.072 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:07:33.073 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:07:34.135 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 51bf581c2f130bba8faf0ebc6b9cc28a
+2026-12-06 20:07:34.135 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:07:34.135 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:07:34.135 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:07:34.135 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:07:39.558 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:07:39.559 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains the item "Milk" with the quantity "2"
+2026-12-06 20:07:43.819 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains the item "Milk" with the quantity "2"
+2026-12-06 20:07:43.823 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the item "Milk"
+2026-12-06 20:07:44.108 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the item "Milk"
+2026-12-06 20:07:44.109 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "1" in the "Quantity" field
+2026-12-06 20:07:45.092 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "1" in the "Quantity" field
+2026-12-06 20:07:45.094 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save changes" button
+2026-12-06 20:07:45.618 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save changes" button
+2026-12-06 20:07:45.620 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Milk" with the quantity "1" in the pantry
+2026-12-06 20:07:46.359 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Milk" with the quantity "1" in the pantry
+2026-12-06 20:07:46.360 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:07:46.599 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:07:46.600 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Edit the quantity of a pantry item
+2026-12-06 20:07:46.601 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Edit the quantity of a pantry item
+
+3 scenarios ([32m3 passed[39m)
+24 steps ([32m24 passed[39m)
+0m 37.219s
+2026-12-06 20:07:46.622 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase
+2026-12-06 20:07:46.624 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:07:46.625 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/ProductInsertionAndLookupFeatureCase
+2026-12-06 20:07:46.640 DEBUG t.ProductInsertionAndLookupFeatureCase   - 1: runFeatureFile("Include/features/ProcutInsertionAndLookup.feature")
+2026-12-06 20:07:46.641 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/ProcutInsertionAndLookup.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587666641'...
+2026-12-06 20:07:46.670 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:07:46.670 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Auto-fill the item form from a scanned barcode
+2026-12-06 20:07:46.671 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:07:46.672 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:07:46.672 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:07:46.673 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:07:47.683 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a8a9aaba1a7bb571744b12629d27b1db
+2026-12-06 20:07:47.684 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:07:47.684 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:07:47.684 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:07:47.684 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:07:52.980 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:07:52.982 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-06 20:07:52.998 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-06 20:07:52.999 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:07:53.621 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:07:53.623 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-06 20:07:54.374 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-06 20:07:54.378 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-06 20:07:55.287 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-06 20:07:55.288 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Nutella" in the "Item name" field
+2026-12-06 20:07:55.831 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the "Item name" field
+2026-12-06 20:07:55.832 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "400" in the "Quantity" field
+2026-12-06 20:07:56.064 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "400" in the "Quantity" field
+2026-12-06 20:07:56.065 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "g" in the "Unit" field
+2026-12-06 20:07:56.302 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "g" in the "Unit" field
+2026-12-06 20:07:56.303 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:07:56.537 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:07:56.538 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Auto-fill the item form from a scanned barcode
+2026-12-06 20:07:56.538 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Auto-fill the item form from a scanned barcode
+2026-12-06 20:07:56.540 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:07:56.540 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Adjust the auto-filled data before saving the item
+2026-12-06 20:07:56.540 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:07:56.541 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:07:56.541 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:07:56.542 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:07:57.536 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 481e520976bf6c8bda18c4b20a756130
+2026-12-06 20:07:57.537 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:07:57.537 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:07:57.537 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:07:57.537 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:08:02.845 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:08:02.846 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-06 20:08:02.852 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-06 20:08:02.854 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:08:03.371 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:08:03.373 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-06 20:08:04.093 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-06 20:08:04.094 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-06 20:08:04.973 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-06 20:08:04.975 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Chocolate spread" in the "Item name" field
+2026-12-06 20:08:06.592 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Chocolate spread" in the "Item name" field
+2026-12-06 20:08:06.593 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Sweets" category
+2026-12-06 20:08:07.086 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Sweets" category
+2026-12-06 20:08:07.087 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the expiration date to "30/11/2026"
+2026-12-06 20:08:07.612 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the expiration date to "30/11/2026"
+2026-12-06 20:08:07.613 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save item" button
+2026-12-06 20:08:08.119 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save item" button
+2026-12-06 20:08:08.121 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Chocolate spread" in the pantry
+2026-12-06 20:08:08.853 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Chocolate spread" in the pantry
+2026-12-06 20:08:08.854 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:08:09.107 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:08:09.108 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Adjust the auto-filled data before saving the item
+2026-12-06 20:08:09.109 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Adjust the auto-filled data before saving the item
+2026-12-06 20:08:09.110 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:08:09.110 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Offer the fallback options when camera access is denied
+2026-12-06 20:08:09.110 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:08:09.111 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:08:09.111 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:08:09.112 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:08:10.403 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = be1c712435ac728dfde9b95a75562f79
+2026-12-06 20:08:10.403 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:08:10.403 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:08:10.403 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:08:10.404 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:08:15.668 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:08:15.668 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is denied
+2026-12-06 20:08:15.674 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is denied
+2026-12-06 20:08:15.674 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:08:16.202 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:08:16.203 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-06 20:08:16.932 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-06 20:08:16.934 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the message "Camera access is not available"
+2026-12-06 20:08:17.912 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the message "Camera access is not available"
+2026-12-06 20:08:17.913 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Upload image" button
+2026-12-06 20:08:18.145 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Upload image" button
+2026-12-06 20:08:18.146 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Enter manually" button
+2026-12-06 20:08:18.374 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Enter manually" button
+2026-12-06 20:08:18.375 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:08:18.662 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:08:18.663 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Offer the fallback options when camera access is denied
+2026-12-06 20:08:18.663 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Offer the fallback options when camera access is denied
+2026-12-06 20:08:18.665 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:08:18.665 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Offer the fallback options when the barcode is not listed
+2026-12-06 20:08:18.665 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:08:18.665 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:08:18.666 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:08:18.666 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:08:19.679 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f7e587c57c10701a33b282b73091fdf6
+2026-12-06 20:08:19.679 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:08:19.679 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:08:19.679 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:08:19.679 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:08:25.010 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:08:25.011 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-06 20:08:25.017 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-06 20:08:25.018 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:08:25.543 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:08:25.544 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-06 20:08:26.281 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-06 20:08:26.282 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "0000000000000"
+2026-12-06 20:08:26.948 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "0000000000000"
+2026-12-06 20:08:26.949 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the message "Product not found"
+2026-12-06 20:08:28.656 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the message "Product not found"
+2026-12-06 20:08:28.657 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Upload image" button
+2026-12-06 20:08:28.889 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Upload image" button
+2026-12-06 20:08:28.889 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Enter manually" button
+2026-12-06 20:08:29.119 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Enter manually" button
+2026-12-06 20:08:29.120 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:08:29.280 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:08:29.281 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Offer the fallback options when the barcode is not listed
+2026-12-06 20:08:29.282 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Offer the fallback options when the barcode is not listed
+2026-12-06 20:08:29.283 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:08:29.283 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Auto-fill the item form from an uploaded barcode image
+2026-12-06 20:08:29.283 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:08:29.284 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:08:29.284 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:08:29.285 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:08:30.261 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d79051b5dfc43f69d39c08ca893cfa40
+2026-12-06 20:08:30.262 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:08:30.262 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:08:30.262 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:08:30.262 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:08:35.547 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:08:35.548 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:08:36.083 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:08:36.084 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-06 20:08:36.825 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-06 20:08:36.845 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Upload image" button
+2026-12-06 20:08:38.153 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Upload image" button
+2026-12-06 20:08:38.154 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I upload the image "nutella-barcode.jpg"
+2026-12-06 20:08:38.618 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I upload the image "nutella-barcode.jpg"
+2026-12-06 20:08:38.619 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Nutella" in the "Item name" field
+2026-12-06 20:08:39.152 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the "Item name" field
+2026-12-06 20:08:39.153 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:08:39.449 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:08:39.450 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Auto-fill the item form from an uploaded barcode image
+2026-12-06 20:08:39.450 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Auto-fill the item form from an uploaded barcode image
+2026-12-06 20:08:39.452 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:08:39.452 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Enter the item manually after the fallback
+2026-12-06 20:08:39.452 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:08:39.452 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:08:39.453 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:08:39.453 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:08:40.538 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4e637c138133045f156f0d4726d42437
+2026-12-06 20:08:40.539 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:08:40.539 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:08:40.539 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:08:40.539 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:08:45.846 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:08:45.847 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is denied
+2026-12-06 20:08:45.852 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is denied
+2026-12-06 20:08:45.853 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-06 20:08:46.383 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-06 20:08:46.383 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-06 20:08:47.123 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-06 20:08:47.124 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Enter manually" button
+2026-12-06 20:08:48.051 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Enter manually" button
+2026-12-06 20:08:48.052 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Homemade jam" in the "Item name" field
+2026-12-06 20:08:49.031 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Homemade jam" in the "Item name" field
+2026-12-06 20:08:49.033 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Sweets" category
+2026-12-06 20:08:49.541 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Sweets" category
+2026-12-06 20:08:49.542 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "1" in the "Quantity" field
+2026-12-06 20:08:50.309 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "1" in the "Quantity" field
+2026-12-06 20:08:50.311 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Units" unit
+2026-12-06 20:08:50.809 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Units" unit
+2026-12-06 20:08:50.811 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the expiration date to "30/11/2026"
+2026-12-06 20:08:51.359 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the expiration date to "30/11/2026"
+2026-12-06 20:08:51.359 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save item" button
+2026-12-06 20:08:51.887 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save item" button
+2026-12-06 20:08:51.888 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Homemade jam" in the pantry
+2026-12-06 20:08:52.623 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Homemade jam" in the pantry
+2026-12-06 20:08:52.624 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:08:52.877 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:08:52.878 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Enter the item manually after the fallback
+2026-12-06 20:08:52.879 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Enter the item manually after the fallback
+
+6 scenarios ([32m6 passed[39m)
+57 steps ([32m57 passed[39m)
+1m 6.231s
+2026-12-06 20:08:52.900 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/ProductInsertionAndLookupFeatureCase
+2026-12-06 20:08:52.902 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:08:52.902 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/GroceryShoppingListFeatureCase
+2026-12-06 20:08:52.918 DEBUG t.GroceryShoppingListFeatureCase         - 1: runFeatureFile("Include/features/GroceryShoppingList.feature")
+2026-12-06 20:08:52.919 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/GroceryShoppingList.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587732919'...
+2026-12-06 20:08:52.947 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:08:52.947 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Open the shopping list from the header
+2026-12-06 20:08:52.947 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:08:52.948 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:08:52.948 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:08:52.949 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:08:53.888 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 00ea9788da6f36a7ed04d9b60710430a
+2026-12-06 20:08:53.889 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:08:53.889 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:08:53.889 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:08:53.890 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:08:59.196 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:08:59.197 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-06 20:08:59.935 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-06 20:08:59.935 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the shopping list
+2026-12-06 20:09:00.161 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the shopping list
+2026-12-06 20:09:00.162 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:09:00.301 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:09:00.302 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Open the shopping list from the header
+2026-12-06 20:09:00.303 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Open the shopping list from the header
+2026-12-06 20:09:00.303 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:09:00.303 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Add an item to the shopping list manually
+2026-12-06 20:09:00.304 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:09:00.304 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:09:00.304 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:09:00.305 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:09:01.464 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4e6e13414d10eb0dbecea273e4fad89d
+2026-12-06 20:09:01.465 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:09:01.465 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:09:01.465 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:09:01.465 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:09:06.698 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:09:06.699 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list is empty
+2026-12-06 20:09:08.389 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list is empty
+2026-12-06 20:09:08.390 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-06 20:09:09.103 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-06 20:09:09.104 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Eggs" in the "Item name" field
+2026-12-06 20:09:09.871 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Eggs" in the "Item name" field
+2026-12-06 20:09:09.873 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Add" button
+2026-12-06 20:09:10.411 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Add" button
+2026-12-06 20:09:10.412 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the shopping list
+2026-12-06 20:09:10.858 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the shopping list
+2026-12-06 20:09:10.858 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:09:11.027 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:09:11.028 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Add an item to the shopping list manually
+2026-12-06 20:09:11.029 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Add an item to the shopping list manually
+2026-12-06 20:09:11.030 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:09:11.030 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Scan a product from the shopping list
+2026-12-06 20:09:11.030 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:09:11.030 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:09:11.030 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:09:11.031 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:09:11.956 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d6227f49a21e0ea078f32e03fb4b44ae
+2026-12-06 20:09:11.956 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:09:11.957 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:09:11.957 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:09:11.957 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:09:17.223 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:09:17.224 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-06 20:09:17.230 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-06 20:09:17.231 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the item "Nutella"
+2026-12-06 20:09:19.936 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the item "Nutella"
+2026-12-06 20:09:19.937 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-06 20:09:20.641 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-06 20:09:20.642 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the scan button of the item "Nutella"
+2026-12-06 20:09:21.670 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the scan button of the item "Nutella"
+2026-12-06 20:09:21.671 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-06 20:09:21.910 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-06 20:09:21.911 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the scan notification "Nutella scanned"
+2026-12-06 20:09:22.893 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the scan notification "Nutella scanned"
+2026-12-06 20:09:22.894 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the item "Nutella" checked
+2026-12-06 20:09:23.164 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the item "Nutella" checked
+2026-12-06 20:09:23.165 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:09:23.337 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:09:23.338 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Scan a product from the shopping list
+2026-12-06 20:09:23.339 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Scan a product from the shopping list
+2026-12-06 20:09:23.341 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:09:23.341 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Move scanned and checked items to the pantry
+2026-12-06 20:09:23.341 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:09:23.343 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:09:23.343 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:09:23.344 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:09:24.334 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 37f7802189d0f3ae028cd884634aa07b
+2026-12-06 20:09:24.334 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:09:24.334 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:09:24.334 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:09:24.334 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:09:29.674 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:09:29.676 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-06 20:09:29.683 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-06 20:09:29.684 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the items "Eggs" and "Nutella"
+2026-12-06 20:09:33.651 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the items "Eggs" and "Nutella"
+2026-12-06 20:09:33.652 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-06 20:09:34.353 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-06 20:09:34.353 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the scan button of the item "Nutella"
+2026-12-06 20:09:35.293 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the scan button of the item "Nutella"
+2026-12-06 20:09:35.294 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-06 20:09:35.533 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-06 20:09:35.534 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Eggs"
+2026-12-06 20:09:36.452 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Eggs"
+2026-12-06 20:09:36.453 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Move to pantry" button
+2026-12-06 20:09:37.187 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Move to pantry" button
+2026-12-06 20:09:37.188 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the quantity "400" "g" filled in for "Nutella"
+2026-12-06 20:09:38.823 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the quantity "400" "g" filled in for "Nutella"
+2026-12-06 20:09:38.824 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I create the category "Spreads" for "Nutella"
+2026-12-06 20:09:41.622 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I create the category "Spreads" for "Nutella"
+2026-12-06 20:09:41.623 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Nutella" to the expiration date "31/12/2026"
+2026-12-06 20:09:42.374 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Nutella" to the expiration date "31/12/2026"
+2026-12-06 20:09:42.375 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-06 20:09:44.450 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-06 20:09:44.452 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Confirm" button
+2026-12-06 20:09:44.994 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Confirm" button
+2026-12-06 20:09:44.994 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Nutella" in the pantry
+2026-12-06 20:09:45.425 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the pantry
+2026-12-06 20:09:45.426 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+2026-12-06 20:09:45.656 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-06 20:09:45.657 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Spreads" category in the pantry filters
+2026-12-06 20:09:45.928 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Spreads" category in the pantry filters
+2026-12-06 20:09:45.928 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Nutella" in the shopping list
+2026-12-06 20:09:46.162 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Nutella" in the shopping list
+2026-12-06 20:09:46.163 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Eggs" in the shopping list
+2026-12-06 20:09:46.386 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Eggs" in the shopping list
+2026-12-06 20:09:46.387 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:09:58.114 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:09:58.115 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Move scanned and checked items to the pantry
+2026-12-06 20:09:58.116 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Move scanned and checked items to the pantry
+2026-12-06 20:09:58.118 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:09:58.118 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Transfer the checked items to the pantry
+2026-12-06 20:09:58.118 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:09:58.119 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:09:58.119 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:09:58.119 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:09:59.079 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 62f05a82a4c8116d3b70f7b65a51704b
+2026-12-06 20:09:59.079 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:09:59.079 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:09:59.079 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:09:59.079 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:10:04.403 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:10:04.404 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the items "Eggs" and "Butter"
+2026-12-06 20:10:08.351 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the items "Eggs" and "Butter"
+2026-12-06 20:10:08.352 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-06 20:10:09.053 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-06 20:10:09.054 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Eggs"
+2026-12-06 20:10:09.336 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Eggs"
+2026-12-06 20:10:09.337 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Butter"
+2026-12-06 20:10:09.819 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Butter"
+2026-12-06 20:10:09.820 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Move to pantry" button
+2026-12-06 20:10:10.563 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Move to pantry" button
+2026-12-06 20:10:10.564 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-06 20:10:12.833 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-06 20:10:12.835 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026"
+2026-12-06 20:10:15.108 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026"
+2026-12-06 20:10:15.109 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Confirm" button
+2026-12-06 20:10:15.653 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Confirm" button
+2026-12-06 20:10:15.654 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+2026-12-06 20:10:16.086 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-06 20:10:16.087 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Butter" in the pantry
+2026-12-06 20:10:16.312 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Butter" in the pantry
+2026-12-06 20:10:16.313 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Eggs" in the shopping list
+2026-12-06 20:10:16.536 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Eggs" in the shopping list
+2026-12-06 20:10:16.536 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Butter" in the shopping list
+2026-12-06 20:10:16.759 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Butter" in the shopping list
+2026-12-06 20:10:16.760 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:10:17.100 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:10:17.101 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Transfer the checked items to the pantry
+2026-12-06 20:10:17.101 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Transfer the checked items to the pantry
+2026-12-06 20:10:17.102 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:10:17.102 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Keep the unchecked items in the shopping list after the transfer
+2026-12-06 20:10:17.103 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:10:17.103 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:10:17.103 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:10:17.104 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:10:18.051 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 951e02bc72694307dc4998aaba429d7f
+2026-12-06 20:10:18.051 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:10:18.052 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:10:18.052 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:10:18.052 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:10:23.325 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:10:23.326 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the items "Eggs" and "Butter"
+2026-12-06 20:10:27.261 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the items "Eggs" and "Butter"
+2026-12-06 20:10:27.262 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-06 20:10:27.966 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-06 20:10:27.967 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Eggs"
+2026-12-06 20:10:28.244 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Eggs"
+2026-12-06 20:10:28.245 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Move to pantry" button
+2026-12-06 20:10:28.972 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Move to pantry" button
+2026-12-06 20:10:28.973 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-06 20:10:31.242 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-06 20:10:31.243 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Confirm" button
+2026-12-06 20:10:31.766 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Confirm" button
+2026-12-06 20:10:31.767 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Butter" in the shopping list
+2026-12-06 20:10:32.194 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Butter" in the shopping list
+2026-12-06 20:10:32.195 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+java.util.logging.ErrorManager: 2
+java.io.IOException: No space left on device
+	at java.base/java.io.FileOutputStream.writeBytes(Native Method)
+	at java.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:125)
+	at java.base/java.io.BufferedOutputStream.implFlush(BufferedOutputStream.java:252)
+	at java.base/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:240)
+	at java.logging/java.util.logging.FileHandler$MeteredStream.flush(FileHandler.java:201)
+	at java.base/sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:412)
+	at java.base/sun.nio.cs.StreamEncoder.lockedFlush(StreamEncoder.java:214)
+	at java.base/sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:201)
+	at java.base/java.io.OutputStreamWriter.flush(OutputStreamWriter.java:262)
+	at java.logging/java.util.logging.StreamHandler.flush0(StreamHandler.java:301)
+	at java.logging/java.util.logging.StreamHandler.flush(StreamHandler.java:288)
+	at java.logging/java.util.logging.FileHandler.publish0(FileHandler.java:798)
+	at java.logging/java.util.logging.FileHandler.publish(FileHandler.java:781)
+	at java.logging/java.util.logging.Logger.log(Logger.java:983)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logMessage(XmlKeywordLogger.java:527)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logPassed(XmlKeywordLogger.java:458)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:393)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword$_verifyElementVisible_closure1.doCall(VerifyElementVisibleKeyword.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at org.codehaus.groovy.runtime.ConvertedClosure.invokeCustom(ConvertedClosure.java:50)
+	at org.codehaus.groovy.runtime.ConversionHandler.invoke(ConversionHandler.java:112)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.verifyElementVisible(VerifyElementVisibleKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.execute(VerifyElementVisibleKeyword.groovy:37)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementVisible(WebUiBuiltInKeywords.groovy:453)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at stepDefinitions.DashboardFoodTrackingAndPantryItemsStepDefinition.verifyItemInPantry(DashboardFoodTrackingAndPantryItemsStepDefinition.groovy:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:110)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:76)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:87)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$6(Runtime.java:108)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$7(Runtime.java:108)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at io.cucumber.core.runtime.Runtime$SameThreadExecutorService.execute(Runtime.java:281)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+	at io.cucumber.core.runtime.Runtime.lambda$runFeatures$3(Runtime.java:90)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.SliceOps$1$1.accept(SliceOps.java:200)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1685)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at io.cucumber.core.runtime.Runtime.runFeatures(Runtime.java:91)
+	at io.cucumber.core.runtime.Runtime.lambda$run$0(Runtime.java:79)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.core.runtime.Runtime.run(Runtime.java:79)
+	at io.cucumber.core.cli.Main.run(Main.java:87)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:362)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.callCurrent(PogoMetaClassSite.java:61)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at groovy.lang.Closure.call(Closure.java:406)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at Script1795118629961.run(Script1795118629961.groovy:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at S1206_1.run(S1206_1.groovy:41)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:254)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:360)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:349)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:652)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:398)
+	at groovy.ui.GroovyMain.access$1400(GroovyMain.java:68)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:322)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:142)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:115)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.tools.GroovyStarter.rootLoader(GroovyStarter.java:117)
+	at org.codehaus.groovy.tools.GroovyStarter.main(GroovyStarter.java:39)
+2026-12-06 20:10:32.933 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+java.util.logging.ErrorManager: 2
+java.io.IOException: No space left on device
+	at java.base/java.io.FileOutputStream.writeBytes(Native Method)
+	at java.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:125)
+	at java.base/java.io.BufferedOutputStream.implFlush(BufferedOutputStream.java:252)
+	at java.base/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:240)
+	at java.logging/java.util.logging.FileHandler$MeteredStream.flush(FileHandler.java:201)
+	at java.base/sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:412)
+	at java.base/sun.nio.cs.StreamEncoder.lockedFlush(StreamEncoder.java:214)
+	at java.base/sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:201)
+	at java.base/java.io.OutputStreamWriter.flush(OutputStreamWriter.java:262)
+	at java.logging/java.util.logging.StreamHandler.flush0(StreamHandler.java:301)
+	at java.logging/java.util.logging.StreamHandler.flush(StreamHandler.java:288)
+	at java.logging/java.util.logging.FileHandler.publish0(FileHandler.java:798)
+	at java.logging/java.util.logging.FileHandler.publish(FileHandler.java:781)
+	at java.logging/java.util.logging.Logger.log(Logger.java:983)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logMessage(XmlKeywordLogger.java:527)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logPassed(XmlKeywordLogger.java:458)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:393)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword$_verifyElementVisible_closure1.doCall(VerifyElementVisibleKeyword.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at org.codehaus.groovy.runtime.ConvertedClosure.invokeCustom(ConvertedClosure.java:50)
+	at org.codehaus.groovy.runtime.ConversionHandler.invoke(ConversionHandler.java:112)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.verifyElementVisible(VerifyElementVisibleKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.execute(VerifyElementVisibleKeyword.groovy:37)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementVisible(WebUiBuiltInKeywords.groovy:453)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at stepDefinitions.DashboardFoodTrackingAndPantryItemsStepDefinition.verifyItemInPantry(DashboardFoodTrackingAndPantryItemsStepDefinition.groovy:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:110)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:76)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:87)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$6(Runtime.java:108)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$7(Runtime.java:108)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at io.cucumber.core.runtime.Runtime$SameThreadExecutorService.execute(Runtime.java:281)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+	at io.cucumber.core.runtime.Runtime.lambda$runFeatures$3(Runtime.java:90)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.SliceOps$1$1.accept(SliceOps.java:200)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1685)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at io.cucumber.core.runtime.Runtime.runFeatures(Runtime.java:91)
+	at io.cucumber.core.runtime.Runtime.lambda$run$0(Runtime.java:79)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.core.runtime.Runtime.run(Runtime.java:79)
+	at io.cucumber.core.cli.Main.run(Main.java:87)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:362)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.callCurrent(PogoMetaClassSite.java:61)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at groovy.lang.Closure.call(Closure.java:406)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at Script1795118629961.run(Script1795118629961.groovy:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at S1206_1.run(S1206_1.groovy:41)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:254)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:360)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:349)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:652)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:398)
+	at groovy.ui.GroovyMain.access$1400(GroovyMain.java:68)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:322)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:142)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:115)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.tools.GroovyStarter.rootLoader(GroovyStarter.java:117)
+	at org.codehaus.groovy.tools.GroovyStarter.main(GroovyStarter.java:39)
+2026-12-06 20:10:32.933 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-06 20:10:33.449 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+java.util.logging.ErrorManager: 2
+java.io.IOException: No space left on device
+	at java.base/java.io.FileOutputStream.writeBytes(Native Method)
+	at java.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:125)
+	at java.base/java.io.BufferedOutputStream.implFlush(BufferedOutputStream.java:252)
+	at java.base/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:240)
+	at java.logging/java.util.logging.FileHandler$MeteredStream.flush(FileHandler.java:201)
+	at java.base/sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:412)
+	at java.base/sun.nio.cs.StreamEncoder.lockedFlush(StreamEncoder.java:214)
+	at java.base/sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:201)
+	at java.base/java.io.OutputStreamWriter.flush(OutputStreamWriter.java:262)
+	at java.logging/java.util.logging.StreamHandler.flush0(StreamHandler.java:301)
+	at java.logging/java.util.logging.StreamHandler.flush(StreamHandler.java:288)
+	at java.logging/java.util.logging.FileHandler.publish0(FileHandler.java:798)
+	at java.logging/java.util.logging.FileHandler.publish(FileHandler.java:781)
+	at java.logging/java.util.logging.Logger.log(Logger.java:983)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logMessage(XmlKeywordLogger.java:527)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logPassed(XmlKeywordLogger.java:458)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:393)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword$_verifyElementVisible_closure1.doCall(VerifyElementVisibleKeyword.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at org.codehaus.groovy.runtime.ConvertedClosure.invokeCustom(ConvertedClosure.java:50)
+	at org.codehaus.groovy.runtime.ConversionHandler.invoke(ConversionHandler.java:112)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.verifyElementVisible(VerifyElementVisibleKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.execute(VerifyElementVisibleKeyword.groovy:37)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementVisible(WebUiBuiltInKeywords.groovy:453)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at stepDefinitions.DashboardFoodTrackingAndPantryItemsStepDefinition.verifyItemInPantry(DashboardFoodTrackingAndPantryItemsStepDefinition.groovy:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:110)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:76)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:87)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$6(Runtime.java:108)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$7(Runtime.java:108)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at io.cucumber.core.runtime.Runtime$SameThreadExecutorService.execute(Runtime.java:281)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+	at io.cucumber.core.runtime.Runtime.lambda$runFeatures$3(Runtime.java:90)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.SliceOps$1$1.accept(SliceOps.java:200)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1685)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at io.cucumber.core.runtime.Runtime.runFeatures(Runtime.java:91)
+	at io.cucumber.core.runtime.Runtime.lambda$run$0(Runtime.java:79)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.core.runtime.Runtime.run(Runtime.java:79)
+	at io.cucumber.core.cli.Main.run(Main.java:87)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:362)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.callCurrent(PogoMetaClassSite.java:61)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at groovy.lang.Closure.call(Closure.java:406)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at Script1795118629961.run(Script1795118629961.groovy:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at S1206_1.run(S1206_1.groovy:41)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:254)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:360)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:349)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:652)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:398)
+	at groovy.ui.GroovyMain.access$1400(GroovyMain.java:68)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:322)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:142)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:115)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.tools.GroovyStarter.rootLoader(GroovyStarter.java:117)
+	at org.codehaus.groovy.tools.GroovyStarter.main(GroovyStarter.java:39)
+2026-12-06 20:10:32.933 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-06 20:10:33.449 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:11:24.255 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+java.util.logging.ErrorManager: 2
+java.io.IOException: No space left on device
+	at java.base/java.io.FileOutputStream.writeBytes(Native Method)
+	at java.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:125)
+	at java.base/java.io.BufferedOutputStream.implFlush(BufferedOutputStream.java:252)
+	at java.base/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:240)
+	at java.logging/java.util.logging.FileHandler$MeteredStream.flush(FileHandler.java:201)
+	at java.base/sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:412)
+	at java.base/sun.nio.cs.StreamEncoder.lockedFlush(StreamEncoder.java:214)
+	at java.base/sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:201)
+	at java.base/java.io.OutputStreamWriter.flush(OutputStreamWriter.java:262)
+	at java.logging/java.util.logging.StreamHandler.flush0(StreamHandler.java:301)
+	at java.logging/java.util.logging.StreamHandler.flush(StreamHandler.java:288)
+	at java.logging/java.util.logging.FileHandler.publish0(FileHandler.java:798)
+	at java.logging/java.util.logging.FileHandler.publish(FileHandler.java:781)
+	at java.logging/java.util.logging.Logger.log(Logger.java:983)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logMessage(XmlKeywordLogger.java:527)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logPassed(XmlKeywordLogger.java:458)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:393)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword$_verifyElementVisible_closure1.doCall(VerifyElementVisibleKeyword.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at org.codehaus.groovy.runtime.ConvertedClosure.invokeCustom(ConvertedClosure.java:50)
+	at org.codehaus.groovy.runtime.ConversionHandler.invoke(ConversionHandler.java:112)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.verifyElementVisible(VerifyElementVisibleKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.execute(VerifyElementVisibleKeyword.groovy:37)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementVisible(WebUiBuiltInKeywords.groovy:453)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at stepDefinitions.DashboardFoodTrackingAndPantryItemsStepDefinition.verifyItemInPantry(DashboardFoodTrackingAndPantryItemsStepDefinition.groovy:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:110)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:76)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:87)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$6(Runtime.java:108)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$7(Runtime.java:108)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at io.cucumber.core.runtime.Runtime$SameThreadExecutorService.execute(Runtime.java:281)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+	at io.cucumber.core.runtime.Runtime.lambda$runFeatures$3(Runtime.java:90)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.SliceOps$1$1.accept(SliceOps.java:200)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1685)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at io.cucumber.core.runtime.Runtime.runFeatures(Runtime.java:91)
+	at io.cucumber.core.runtime.Runtime.lambda$run$0(Runtime.java:79)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.core.runtime.Runtime.run(Runtime.java:79)
+	at io.cucumber.core.cli.Main.run(Main.java:87)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:362)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.callCurrent(PogoMetaClassSite.java:61)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at groovy.lang.Closure.call(Closure.java:406)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at Script1795118629961.run(Script1795118629961.groovy:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at S1206_1.run(S1206_1.groovy:41)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:254)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:360)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:349)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:652)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:398)
+	at groovy.ui.GroovyMain.access$1400(GroovyMain.java:68)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:322)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:142)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:115)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.tools.GroovyStarter.rootLoader(GroovyStarter.java:117)
+	at org.codehaus.groovy.tools.GroovyStarter.main(GroovyStarter.java:39)
+2026-12-06 20:10:32.933 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-06 20:10:33.449 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:11:24.255 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:11:24.274 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Keep the unchecked items in the shopping list after the transfer
+java.util.logging.ErrorManager: 2
+java.io.IOException: No space left on device
+	at java.base/java.io.FileOutputStream.writeBytes(Native Method)
+	at java.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:125)
+	at java.base/java.io.BufferedOutputStream.implFlush(BufferedOutputStream.java:252)
+	at java.base/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:240)
+	at java.logging/java.util.logging.FileHandler$MeteredStream.flush(FileHandler.java:201)
+	at java.base/sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:412)
+	at java.base/sun.nio.cs.StreamEncoder.lockedFlush(StreamEncoder.java:214)
+	at java.base/sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:201)
+	at java.base/java.io.OutputStreamWriter.flush(OutputStreamWriter.java:262)
+	at java.logging/java.util.logging.StreamHandler.flush0(StreamHandler.java:301)
+	at java.logging/java.util.logging.StreamHandler.flush(StreamHandler.java:288)
+	at java.logging/java.util.logging.FileHandler.publish0(FileHandler.java:798)
+	at java.logging/java.util.logging.FileHandler.publish(FileHandler.java:781)
+	at java.logging/java.util.logging.Logger.log(Logger.java:983)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logMessage(XmlKeywordLogger.java:527)
+	at com.kms.katalon.core.logging.XmlKeywordLogger.logPassed(XmlKeywordLogger.java:458)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:393)
+	at com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword$_verifyElementVisible_closure1.doCall(VerifyElementVisibleKeyword.groovy:55)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at org.codehaus.groovy.runtime.ConvertedClosure.invokeCustom(ConvertedClosure.java:50)
+	at org.codehaus.groovy.runtime.ConversionHandler.invoke(ConversionHandler.java:112)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.verifyElementVisible(VerifyElementVisibleKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementVisibleKeyword.execute(VerifyElementVisibleKeyword.groovy:37)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementVisible(WebUiBuiltInKeywords.groovy:453)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at stepDefinitions.DashboardFoodTrackingAndPantryItemsStepDefinition.verifyItemInPantry(DashboardFoodTrackingAndPantryItemsStepDefinition.groovy:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:110)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:76)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:87)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$6(Runtime.java:108)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$7(Runtime.java:108)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at io.cucumber.core.runtime.Runtime$SameThreadExecutorService.execute(Runtime.java:281)
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+	at io.cucumber.core.runtime.Runtime.lambda$runFeatures$3(Runtime.java:90)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.SliceOps$1$1.accept(SliceOps.java:200)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1685)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:129)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:527)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:513)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at io.cucumber.core.runtime.Runtime.runFeatures(Runtime.java:91)
+	at io.cucumber.core.runtime.Runtime.lambda$run$0(Runtime.java:79)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.core.runtime.Runtime.run(Runtime.java:79)
+	at io.cucumber.core.cli.Main.run(Main.java:87)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:362)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.callCurrent(PogoMetaClassSite.java:61)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:107)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:323)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:274)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1030)
+	at groovy.lang.Closure.call(Closure.java:427)
+	at groovy.lang.Closure.call(Closure.java:406)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at Script1795118629961.run(Script1795118629961.groovy:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:318)
+	at S1206_1.run(S1206_1.groovy:41)
+	at groovy.lang.GroovyShell.runScriptOrMainOrTestOrRunnable(GroovyShell.java:254)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:360)
+	at groovy.lang.GroovyShell.run(GroovyShell.java:349)
+	at groovy.ui.GroovyMain.processOnce(GroovyMain.java:652)
+	at groovy.ui.GroovyMain.run(GroovyMain.java:398)
+	at groovy.ui.GroovyMain.access$1400(GroovyMain.java:68)
+	at groovy.ui.GroovyMain$GroovyCommand.process(GroovyMain.java:322)
+	at groovy.ui.GroovyMain.processArgs(GroovyMain.java:142)
+	at groovy.ui.GroovyMain.main(GroovyMain.java:115)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.tools.GroovyStarter.rootLoader(GroovyStarter.java:117)
+	at org.codehaus.groovy.tools.GroovyStarter.main(GroovyStarter.java:39)
+2026-12-06 20:10:32.933 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-06 20:10:33.449 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:11:24.255 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:11:24.274 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Keep the unchecked items in the shopping list after the transfer
+2026-12-06 20:11:24.275 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Keep the unchecked items in the shopping list after the transfer
+
+6 scenarios ([32m6 passed[39m)
+63 steps ([32m63 passed[39m)
+2m 31.350s
+2026-12-06 20:11:24.860 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/GroceryShoppingListFeatureCase
+2026-12-06 20:11:24.862 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:11:24.862 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase
+2026-12-06 20:11:24.983 DEBUG cipeDiscoveryandPantryOverlapFeatureCase - 1: runFeatureFile("Include/features/RecipeDiscoveryandPantryOverlap.feature")
+2026-12-06 20:11:24.985 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/RecipeDiscoveryandPantryOverlap.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587884984'...
+2026-12-06 20:11:25.016 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:11:25.016 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Search recipes using pantry ingredients
+2026-12-06 20:11:25.016 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:11:25.017 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:11:25.017 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:11:25.018 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:11:26.033 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a7650728e2b7cbf445a990cc434c0ec5
+2026-12-06 20:11:26.033 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:11:26.033 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:11:26.033 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:11:26.033 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:11:31.673 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:11:31.674 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains "Fettuccine" and "Parmesan"
+2026-12-06 20:11:40.936 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains "Fettuccine" and "Parmesan"
+2026-12-06 20:11:40.938 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I open the recipe discovery page
+2026-12-06 20:11:41.723 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I open the recipe discovery page
+2026-12-06 20:11:41.724 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the search recipes button
+2026-12-06 20:11:43.371 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the search recipes button
+2026-12-06 20:11:43.468 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see a list of matching recipes
+2026-12-06 20:11:43.959 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see a list of matching recipes
+2026-12-06 20:11:43.960 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:11:44.285 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:11:44.286 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Search recipes using pantry ingredients
+2026-12-06 20:11:44.287 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Search recipes using pantry ingredients
+2026-12-06 20:11:44.287 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:11:44.287 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Show missing ingredients and pantry overlap
+2026-12-06 20:11:44.288 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:11:44.288 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:11:44.288 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:11:44.289 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:11:45.348 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 62231955684a21dce96c63b3a3713c32
+2026-12-06 20:11:45.348 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:11:45.348 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:11:45.348 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:11:45.348 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:11:54.512 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:11:54.513 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains "Fettuccine"
+2026-12-06 20:11:59.033 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains "Fettuccine"
+2026-12-06 20:11:59.062 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I search for recipes
+2026-12-06 20:12:01.425 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I search for recipes
+2026-12-06 20:12:01.559 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I open the recipe "Fettuccine Alfredo"
+2026-12-06 20:12:02.700 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I open the recipe "Fettuccine Alfredo"
+2026-12-06 20:12:02.701 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the available ingredients
+2026-12-06 20:12:03.382 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the available ingredients
+2026-12-06 20:12:03.383 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the missing ingredients
+2026-12-06 20:12:04.048 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the missing ingredients
+2026-12-06 20:12:04.049 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the ingredient overlap percentage
+2026-12-06 20:12:04.500 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the ingredient overlap percentage
+2026-12-06 20:12:04.500 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:12:18.692 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:12:18.693 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Show missing ingredients and pantry overlap
+2026-12-06 20:12:18.694 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Show missing ingredients and pantry overlap
+2026-12-06 20:12:18.695 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:12:18.695 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Prioritize recipes that use expiring ingredients
+2026-12-06 20:12:18.695 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:12:18.695 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:12:18.696 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:12:18.696 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:12:19.787 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 62176e843fbbe5ead066567c9863cf78
+2026-12-06 20:12:19.787 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:12:19.787 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:12:19.787 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:12:19.788 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:12:30.047 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:12:30.048 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains "Milk" expiring within 48 hours
+2026-12-06 20:12:34.844 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains "Milk" expiring within 48 hours
+2026-12-06 20:12:34.994 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I search for recipes
+2026-12-06 20:12:38.808 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I search for recipes
+2026-12-06 20:12:38.810 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP recipes using "Milk" are shown with higher priority
+2026-12-06 20:12:39.178 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ recipes using "Milk" are shown with higher priority
+2026-12-06 20:12:39.180 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:12:54.991 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:12:54.992 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Prioritize recipes that use expiring ingredients
+2026-12-06 20:12:54.992 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Prioritize recipes that use expiring ingredients
+2026-12-06 20:12:54.993 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:12:54.993 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Filter recipes by dietary restrictions
+2026-12-06 20:12:54.993 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Filter recipes by dietary restrictions
+2026-12-06 20:12:54.993 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Filter recipes by dietary restrictions
+
+4 scenarios ([32m4 passed[39m)
+19 steps ([32m19 passed[39m)
+1m 30.1s
+2026-12-06 20:12:55.015 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase
+2026-12-06 20:12:55.016 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:12:55.017 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/US8RecipeBookAndCollectionsFeatureCase
+2026-12-06 20:12:55.057 DEBUG t.US8RecipeBookAndCollectionsFeatureCase - 1: runFeatureFile("Include/features/US8RecipeBookandCollections.feature")
+2026-12-06 20:12:55.058 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/US8RecipeBookandCollections.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587975057'...
+2026-12-06 20:12:55.081 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:12:55.081 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Save a recipe to the recipe book
+2026-12-06 20:12:55.081 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:12:55.082 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:12:55.082 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:12:55.082 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:12:56.066 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a4fa3992132ea3c9e84f41c63a68ffca
+2026-12-06 20:12:56.066 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:12:56.066 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:12:56.067 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:12:56.067 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:13:04.026 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:13:04.028 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I am viewing the recipe "Fettuccine Alfredo"
+2026-12-06 20:13:17.273 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I am viewing the recipe "Fettuccine Alfredo"
+2026-12-06 20:13:17.423 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save Recipe" button
+2026-12-06 20:13:18.232 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save Recipe" button
+2026-12-06 20:13:18.407 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP "Fettuccine Alfredo" appears in my recipe book
+2026-12-06 20:13:21.987 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ "Fettuccine Alfredo" appears in my recipe book
+2026-12-06 20:13:22.027 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:13:31.250 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:13:31.251 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Save a recipe to the recipe book
+2026-12-06 20:13:31.251 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Save a recipe to the recipe book
+2026-12-06 20:13:31.252 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:13:31.252 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Create a collection
+2026-12-06 20:13:31.252 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-06 20:13:31.253 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:13:31.253 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:13:31.254 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:13:44.083 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3511679c75a79430cb6fe552acf7888c
+2026-12-06 20:13:44.083 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:13:44.083 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:13:44.083 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:13:44.083 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:13:49.857 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-06 20:13:49.858 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I open the recipe book
+2026-12-06 20:13:51.270 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I open the recipe book
+2026-12-06 20:13:51.271 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I create a collection named "Italian Favorites"
+2026-12-06 20:13:53.294 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I create a collection named "Italian Favorites"
+2026-12-06 20:13:53.295 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the collection "Italian Favorites"
+2026-12-06 20:13:53.758 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the collection "Italian Favorites"
+2026-12-06 20:13:53.759 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-06 20:14:07.662 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-06 20:14:07.663 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Create a collection
+2026-12-06 20:14:07.664 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Create a collection
+2026-12-06 20:14:07.665 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-06 20:14:07.665 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Add a recipe to a collection
+2026-12-06 20:14:07.665 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the collection "Italian Favorites" exists
+2026-12-06 20:14:07.666 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-06 20:14:07.666 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-06 20:14:07.667 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-06 20:14:08.738 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 22a873207615b10a2065b056623f9a37
+2026-12-06 20:14:08.738 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-06 20:14:08.738 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-06 20:14:08.738 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-06 20:14:08.738 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-06 20:14:17.884 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the collection "Italian Favorites" exists
+2026-12-06 20:14:17.885 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the recipe "Fettuccine Alfredo" is saved
+2026-12-06 20:14:28.351 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the recipe "Fettuccine Alfredo" is saved
+2026-12-06 20:14:28.353 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I add the recipe to the collection
+2026-12-06 20:14:29.456 WARN  k.k.c.w.k.b.WaitForElementPresentKeyword - Object 'Object Repository/Page_RecipeBook/section_Recipe detail' is not present after 1 second(s)
+2026-12-06 20:14:41.583 WARN  .c.w.k.b.WaitForElementNotPresentKeyword - Web element with id: 'Object Repository/Page_RecipeBook/ul_Collection picker' located by 'By.cssSelector: [data-testid='recipe-book-collection-picker']' is present after '10' second(s)
+2026-12-06 20:14:41.584 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I add the recipe to the collection
+2026-12-06 20:14:41.585 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP "Fettuccine Alfredo" appears in "Italian Favorites"
+2026-12-06 20:14:51.595 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2026-12-06 20:14:52.917 WARN  c.k.k.c.w.h.s.WebUIScreenCaptor          - Cannot take screenshot
+rs: true}
+Element: [[CChromeDriver: chrome on mac (22a873207615b10a2065b056623f9a37)] -> css selector: [data-testid='recipe-book-collection-card'][data-collection-name='Italian Favorites']]
+Session ID: 22a873207615b10a2065b056623f9a37
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$NPSzvD5R.click(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at stepDefinitions.US8RecipeBookAndCollectionsStepDefinition.openCollection(US8RecipeBookAndCollectionsStepDefinition.groovy:144)
+	at stepDefinitions.US8RecipeBookAndCollectionsStepDefinition.verifyRecipeInCollection(US8RecipeBookAndCollectionsStepDefinition.groovy:131)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:110)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:76)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:87)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$6(Runtime.java:108)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.Runtime.lambda$executePickle$7(Runtime.java:108)
+	at io.cucumber.core.runtime.Runtime$SameThreadExecutorService.execute(Runtime.java:281)
+	at io.cucumber.core.runtime.Runtime.lambda$runFeatures$3(Runtime.java:90)
+	at io.cucumber.core.runtime.Runtime.runFeatures(Runtime.java:91)
+	at io.cucumber.core.runtime.Runtime.lambda$run$0(Runtime.java:79)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:147)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.core.runtime.Runtime.run(Runtime.java:79)
+	at io.cucumber.core.cli.Main.run(Main.java:87)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at Script1795624395325.run(Script1795624395325.groovy:21)
+	... 13 more
+)
+2026-12-06 20:14:52.960 ERROR i.cucumber.core.plugin.CucumberReporter  - ❌ "Fettuccine Alfredo" appears in "Italian Favorites" FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_RecipeBook/button_Collection card'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:106)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at stepDefinitions.US8RecipeBookAndCollectionsStepDefinition.openCollection(US8RecipeBookAndCollectionsStepDefinition.groovy:144)
+	at stepDefinitions.US8RecipeBookAndCollectionsStepDefinition.verifyRecipeInCollection(US8RecipeBookAndCollectionsStepDefinition.groovy:131)
+	at ✽."Fettuccine Alfredo" appears in "Italian Favorites"(file:///Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/features/US8RecipeBookandCollections.feature:24)
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="button" data-testid="recipe-book-collection-card" data-collection-name="Italian Favorites" aria-pressed="false" class="pressable flex h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm card bg-surface text-ink-soft hover:text-ink">...</button> is not clickable at point (510, 360). Other element would receive the click: <p id="collection-picker-label" class="text-xs font-medium text-ink-soft">...</p>
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '14.7.6', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [22a873207615b10a2065b056623f9a37, clickElement {id=f.AD2EE9B747B2634295E7F29F80FC2CEC.d.65972A036E2C770610B72FCDFEA763EB.e.411}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /var/folders/52/8fcl5nqd2z5...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56187}, goog:processID: 39763, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:56187/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Macintosh; Int..., webSocketUrl: ws://localhost:32689/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[CChromeDriver: chrome on mac (22a873207615b10a2065b056623f9a37)] -> css selector: [data-testid='recipe-book-collection-card'][data-collection-name='Italian Favorites']]
+Session ID: 22a873207615b10a2065b056623f9a37
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$NPSzvD5R.click(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy61.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 8 more
+
+.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:309)
+	at java.base/sun.nio.cs.StreamEncoder.implWrite(StreamEncoder.java:381)
+	at java.base/sun.nio.cs.StreamEncoder.implWrite(StreamEncoder.java:357)
+	at java.base/sun.nio.cs.StreamEncoder.lockedWrite(StreamEncoder.java:158)
+	at java.base/sun.nio.cs.StreamEncoder.write(StreamEncoder.java:139)
+	at java.base/java.io.OutputStreamWriter.write(OutputStreamWriter.java:219)
+	at io.cucumber.htmlformatter.JsonInHtmlWriter.write(JsonInHtmlWriter.java:46)
+	at io.cucumber.core.internal.com.fasterxml.jackson.core.json.WriterBasedJsonGenerator._writeSegment(WriterBasedJsonGenerator.java:1205)
+	at io.cucumber.core.internal.com.fasterxml.jackson.core.json.WriterBasedJsonGenerator._writeLongString(WriterBasedJsonGenerator.java:1162)
+	at io.cucumber.core.internal.com.fasterxml.jackson.core.json.WriterBasedJsonGenerator._writeString(WriterBasedJsonGenerator.java:1083)
+	at io.cucumber.core.internal.com.fasterxml.jackson.core.json.WriterBasedJsonGenerator.writeString(WriterBasedJsonGenerator.java:435)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.std.StringSerializer.serialize(StringSerializer.java:40)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.std.ReferenceTypeSerializer.serialize(ReferenceTypeSerializer.java:390)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:760)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:183)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:760)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:183)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.std.ReferenceTypeSerializer.serialize(ReferenceTypeSerializer.java:390)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:760)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:183)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.DefaultSerializerProvider._serialize(DefaultSerializerProvider.java:503)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ser.DefaultSerializerProvider.serializeValue(DefaultSerializerProvider.java:342)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ObjectMapper._writeValueAndClose(ObjectMapper.java:4926)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ObjectMapper.writeValue(ObjectMapper.java:4129)
+	at io.cucumber.htmlformatter.MessagesToHtmlWriter.write(MessagesToHtmlWriter.java:153)
+	at io.cucumber.core.plugin.KHtmlFormatter.write(KHtmlFormatter.java:29)
+	... 90 common frames omitted
+at java.base/sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:405)
+	at java.base/sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:410)
+	at java.base/sun.nio.cs.StreamEncoder.lockedFlush(StreamEncoder.java:214)
+	at java.base/sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:201)
+	at java.base/java.io.OutputStreamWriter.flush(OutputStreamWriter.java:262)
+	at io.cucumber.htmlformatter.JsonInHtmlWriter.flush(JsonInHtmlWriter.java:60)
+	at io.cucumber.core.internal.com.fasterxml.jackson.core.json.WriterBasedJsonGenerator.close(WriterBasedJsonGenerator.java:1036)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ObjectMapper._writeValueAndClose(ObjectMapper.java:4931)
+	at io.cucumber.core.internal.com.fasterxml.jackson.databind.ObjectMapper.writeValue(ObjectMapper.java:4129)
+	at io.cucumber.htmlformatter.MessagesToHtmlWriter.write(MessagesToHtmlWriter.java:153)
+	at io.cucumber.core.plugin.KHtmlFormatter.write(KHtmlFormatter.java:29)
+	... 88 common frames omitted
+	at org.codehaus.groovy.tools.GroovyStarter.main(GroovyStarter.java:39)
+)
+2026-12-06 20:14:52.987 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/US8RecipeBookAndCollectionsFeatureCase
+2026-12-06 20:14:52.989 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-06 20:14:52.989 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/US10SettingsAndDataPortabilityFeatureCase
+2026-12-06 20:14:53.008 DEBUG S10SettingsAndDataPortabilityFeatureCase - 1: runFeatureFile("Include/features/US10SettingsAndDataPortability.feature")
+2026-12-06 20:14:53.010 WARN  c.k.k.c.c.k.CucumberBuiltinKeywords      - Unable to create Cucumber report directory: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796588093009'. Falling back to report folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619'.
+2026-12-06 20:14:53.011 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/US10SettingsAndDataPortability.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619'...
+2026-12-06 20:14:53.013 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Keyword runFeatureFile was failed (Root cause: java.lang.IllegalArgumentException: Couldn't create a file output stream for '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber.html'.
+Make sure the the file isn't a directory.
+
+Note: This usually happens when plugins write to colliding paths.
+For example: 'json:target/cucumber/report.json, html:target/cucumber'
+You can fix this by making the paths do no collide.
+For example: 'json:target/cucumber/report.json, html:target/cucumber/report.html'
+The details are in the stack trace below:
+	at io.cucumber.core.plugin.PluginFactory.createFileOutputStream(PluginFactory.java:240)
+	at io.cucumber.core.plugin.PluginFactory.openStream(PluginFactory.java:199)
+	at io.cucumber.core.plugin.PluginFactory.convert(PluginFactory.java:166)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:99)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:63)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.core.runtime.Runtime$Builder.createPlugins(Runtime.java:251)
+	at io.cucumber.core.runtime.Runtime$Builder.createPluginsAndExitStatus(Runtime.java:183)
+	at io.cucumber.core.runtime.Runtime$Builder.build(Runtime.java:171)
+	at io.cucumber.core.cli.Main.run(Main.java:85)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at US10SettingsAndDataPortabilityFeatureCase.run(US10SettingsAndDataPortabilityFeatureCase:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1206_1.run(S1206_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: java.io.FileNotFoundException: /Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber.html (No space left on device)
+	at io.cucumber.core.plugin.PluginFactory.createFileOutputStream(PluginFactory.java:237)
+	at io.cucumber.core.plugin.PluginFactory.openStream(PluginFactory.java:199)
+	at io.cucumber.core.plugin.PluginFactory.convert(PluginFactory.java:166)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:99)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:63)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.core.runtime.Runtime$Builder.createPlugins(Runtime.java:251)
+	at io.cucumber.core.runtime.Runtime$Builder.createPluginsAndExitStatus(Runtime.java:183)
+	at io.cucumber.core.runtime.Runtime$Builder.build(Runtime.java:171)
+	at io.cucumber.core.cli.Main.run(Main.java:85)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at Script1796587200000.run(Script1796587200000.groovy:3)
+	... 13 more
+)
+2026-12-06 20:14:53.016 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/US10SettingsAndDataPortabilityFeatureCase FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Keyword runFeatureFile was failed (Root cause: java.lang.IllegalArgumentException: Couldn't create a file output stream for '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber.html'.
+Make sure the the file isn't a directory.
+
+Note: This usually happens when plugins write to colliding paths.
+For example: 'json:target/cucumber/report.json, html:target/cucumber'
+You can fix this by making the paths do no collide.
+For example: 'json:target/cucumber/report.json, html:target/cucumber/report.html'
+The details are in the stack trace below:
+	at io.cucumber.core.plugin.PluginFactory.createFileOutputStream(PluginFactory.java:240)
+	at io.cucumber.core.plugin.PluginFactory.openStream(PluginFactory.java:199)
+	at io.cucumber.core.plugin.PluginFactory.convert(PluginFactory.java:166)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:99)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:63)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.core.runtime.Runtime$Builder.createPlugins(Runtime.java:251)
+	at io.cucumber.core.runtime.Runtime$Builder.createPluginsAndExitStatus(Runtime.java:183)
+	at io.cucumber.core.runtime.Runtime$Builder.build(Runtime.java:171)
+	at io.cucumber.core.cli.Main.run(Main.java:85)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at US10SettingsAndDataPortabilityFeatureCase.run(US10SettingsAndDataPortabilityFeatureCase:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1206_1.run(S1206_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: java.io.FileNotFoundException: /Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber.html (No space left on device)
+	at io.cucumber.core.plugin.PluginFactory.createFileOutputStream(PluginFactory.java:237)
+	at io.cucumber.core.plugin.PluginFactory.openStream(PluginFactory.java:199)
+	at io.cucumber.core.plugin.PluginFactory.convert(PluginFactory.java:166)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:99)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:63)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.core.runtime.Runtime$Builder.createPlugins(Runtime.java:251)
+	at io.cucumber.core.runtime.Runtime$Builder.createPluginsAndExitStatus(Runtime.java:183)
+	at io.cucumber.core.runtime.Runtime$Builder.build(Runtime.java:171)
+	at io.cucumber.core.cli.Main.run(Main.java:85)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at Script1796587200000.run(Script1796587200000.groovy:3)
+	... 13 more
+)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:77)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at US10SettingsAndDataPortabilityFeatureCase.run(US10SettingsAndDataPortabilityFeatureCase:3)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1206_1.run(S1206_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: java.lang.IllegalArgumentException: Couldn't create a file output stream for '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber.html'.
+Make sure the the file isn't a directory.
+
+Note: This usually happens when plugins write to colliding paths.
+For example: 'json:target/cucumber/report.json, html:target/cucumber'
+You can fix this by making the paths do no collide.
+For example: 'json:target/cucumber/report.json, html:target/cucumber/report.html'
+The details are in the stack trace below:
+	at io.cucumber.core.plugin.PluginFactory.createFileOutputStream(PluginFactory.java:240)
+	at io.cucumber.core.plugin.PluginFactory.openStream(PluginFactory.java:199)
+	at io.cucumber.core.plugin.PluginFactory.convert(PluginFactory.java:166)
+	at io.cucumber.core.plugin.PluginFactory.instantiate(PluginFactory.java:99)
+	at io.cucumber.core.plugin.PluginFactory.create(PluginFactory.java:63)
+	at io.cucumber.core.plugin.Plugins.createPlugins(Plugins.java:32)
+	at io.cucumber.core.plugin.Plugins.<init>(Plugins.java:25)
+	at io.cucumber.core.runtime.Runtime$Builder.createPlugins(Runtime.java:251)
+	at io.cucumber.core.runtime.Runtime$Builder.createPluginsAndExitStatus(Runtime.java:183)
+	at io.cucumber.core.runtime.Runtime$Builder.build(Runtime.java:171)
+	at io.cucumber.core.cli.Main.run(Main.java:85)
+	at io.cucumber.core.cli.Main$run.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumberCLI(CucumberBuiltinKeywords.groovy:159)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	... 21 more
+Caused by: java.io.FileNotFoundException: /Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber.html (No space left on device)
+	at io.cucumber.core.plugin.PluginFactory.createFileOutputStream(PluginFactory.java:237)
+	... 39 more
+
+2026-12-06 20:14:53.020 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/US10SettingsAndDataPortabilityFeatureCase
+2026-12-06 20:14:56.811 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-06 20:14:56.811 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/test_suites
+2026-12-06 20:14:56.811 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

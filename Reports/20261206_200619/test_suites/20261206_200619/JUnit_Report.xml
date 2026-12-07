@@ -1,0 +1,2607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="test_suites" time="392.047" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="test_suites" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0" time="392.047" timestamp="2026-12-06T20:06:22.967Z" hostname="leonardoferreira - localhost" id="Test Suites/test_suites" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619"/>
+         <property name="logFiles" value="/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/execution0.log, /Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="leonardoferreira - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="11.6.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Leonardo Ferreira"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="sessionId" value="22a873207615b10a2065b056623f9a37"/>
+         <property name="projectName" value="PantryTests"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase" time="46.298" classname="Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase" status="PASSED">
+         <system-out><![CDATA[06-12-2026T20:06:23 - [TEST_CASE][PASSED] - Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase: Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase
+
+06-12-2026T20:06:23 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+06-12-2026T20:06:23 - [TEST_STEP][PASSED] - GLUE = ["stepDefinitions"]: null
+
+06-12-2026T20:06:23 - [TEST_STEP][PASSED] - setWebDriverPreferencesProperty("args", ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"]): null
+
+06-12-2026T20:06:23 - [TEST_STEP][PASSED] - runFeatureFile("Include/features/OnboardingProfileCreationAndSwitching.feature"): Feature file: 'Include/features/OnboardingProfileCreationAndSwitching.feature' was passed
+
+06-12-2026T20:06:23 - [MESSAGE][INFO] - Starting run keyword runFeatureFile: 'Include/features/OnboardingProfileCreationAndSwitching.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587583160'...
+
+06-12-2026T20:06:23 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Set up the default profile on first launch: SCENARIO Set up the default profile on first launch
+
+06-12-2026T20:06:23 - [TEST_STEP][PASSED] - I start the application for the first time: I start the application for the first time
+
+06-12-2026T20:06:23 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:06:23 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:06:23 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:06:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:06:26 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:06:26 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:06:26 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:06:26 - [MESSAGE][PASSED] - I start the application for the first time
+
+06-12-2026T20:06:26 - [TEST_STEP][PASSED] - I tap the "Get started" button: I tap the "Get started" button
+
+06-12-2026T20:06:27 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:06:27 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:06:27 - [MESSAGE][PASSED] - I tap the "Get started" button
+
+06-12-2026T20:06:27 - [TEST_STEP][PASSED] - I insert "Family" in the "Profile name" field: I insert "Family" in the "Profile name" field
+
+06-12-2026T20:06:28 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:06:29 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:06:29 - [MESSAGE][PASSED] - I insert "Family" in the "Profile name" field
+
+06-12-2026T20:06:29 - [TEST_STEP][PASSED] - I set the typical servings to 4: I set the typical servings to 4
+
+06-12-2026T20:06:29 - [MESSAGE][PASSED] - Object 'servings-value' is visible
+
+06-12-2026T20:06:29 - [MESSAGE][PASSED] - Text of object 'servings-value' is: '2'
+
+06-12-2026T20:06:29 - [MESSAGE][PASSED] - Object 'servings-increase' is clickable
+
+06-12-2026T20:06:30 - [MESSAGE][PASSED] - Object: 'servings-increase' is clicked on
+
+06-12-2026T20:06:30 - [MESSAGE][PASSED] - Object 'servings-value' is visible
+
+06-12-2026T20:06:30 - [MESSAGE][PASSED] - Text of object 'servings-value' is: '3'
+
+06-12-2026T20:06:30 - [MESSAGE][PASSED] - Object 'servings-increase' is clickable
+
+06-12-2026T20:06:31 - [MESSAGE][PASSED] - Object: 'servings-increase' is clicked on
+
+06-12-2026T20:06:31 - [MESSAGE][PASSED] - Object 'servings-value' is visible
+
+06-12-2026T20:06:31 - [MESSAGE][PASSED] - Text of object 'servings-value' is: '4'
+
+06-12-2026T20:06:32 - [MESSAGE][PASSED] - Object 'servings-value' is visible
+
+06-12-2026T20:06:32 - [MESSAGE][PASSED] - Text of object 'servings-value' is: '4'
+
+06-12-2026T20:06:32 - [MESSAGE][PASSED] - Object 'servings-value' is visible
+
+06-12-2026T20:06:32 - [MESSAGE][PASSED] - Text of object 'servings-value' is: '4'
+
+06-12-2026T20:06:32 - [MESSAGE][PASSED] - Actual object '4' and expected object '4' are equal
+
+06-12-2026T20:06:32 - [MESSAGE][PASSED] - I set the typical servings to 4
+
+06-12-2026T20:06:32 - [TEST_STEP][PASSED] - I tap the "Next" button: I tap the "Next" button
+
+06-12-2026T20:06:33 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:33 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:33 - [MESSAGE][PASSED] - I tap the "Next" button
+
+06-12-2026T20:06:33 - [TEST_STEP][PASSED] - I select the "Vegetarian" dietary lifestyle: I select the "Vegetarian" dietary lifestyle
+
+06-12-2026T20:06:33 - [MESSAGE][PASSED] - Object 'lifestyle-vegetarian' is clickable
+
+06-12-2026T20:06:34 - [MESSAGE][PASSED] - Object: 'lifestyle-vegetarian' is clicked on
+
+06-12-2026T20:06:34 - [MESSAGE][PASSED] - Object 'lifestyle-vegetarian' has attribute 'aria-pressed' with value 'true'
+
+06-12-2026T20:06:34 - [MESSAGE][PASSED] - I select the "Vegetarian" dietary lifestyle
+
+06-12-2026T20:06:34 - [TEST_STEP][PASSED] - I tap the "Next" button: I tap the "Next" button
+
+06-12-2026T20:06:34 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:34 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:34 - [MESSAGE][PASSED] - I tap the "Next" button
+
+06-12-2026T20:06:34 - [TEST_STEP][PASSED] - I select the "Peanuts" allergy: I select the "Peanuts" allergy
+
+06-12-2026T20:06:35 - [MESSAGE][PASSED] - Object 'allergy-peanuts' is clickable
+
+06-12-2026T20:06:35 - [MESSAGE][PASSED] - Object: 'allergy-peanuts' is clicked on
+
+06-12-2026T20:06:35 - [MESSAGE][PASSED] - Object 'allergy-peanuts' has attribute 'aria-pressed' with value 'true'
+
+06-12-2026T20:06:35 - [MESSAGE][PASSED] - I select the "Peanuts" allergy
+
+06-12-2026T20:06:35 - [TEST_STEP][PASSED] - I add "Mushrooms" to the excluded ingredients: I add "Mushrooms" to the excluded ingredients
+
+06-12-2026T20:06:36 - [MESSAGE][PASSED] - Object 'excluded-ingredient-input' is visible
+
+06-12-2026T20:06:36 - [MESSAGE][PASSED] - Text 'Mushrooms' is set on object 'excluded-ingredient-input'
+
+06-12-2026T20:06:36 - [MESSAGE][PASSED] - Object 'excluded-ingredient-add' is clickable
+
+06-12-2026T20:06:37 - [MESSAGE][PASSED] - Object: 'excluded-ingredient-add' is clicked on
+
+06-12-2026T20:06:37 - [MESSAGE][PASSED] - Object 'excluded-Mushrooms' is visible
+
+06-12-2026T20:06:37 - [MESSAGE][PASSED] - I add "Mushrooms" to the excluded ingredients
+
+06-12-2026T20:06:37 - [TEST_STEP][PASSED] - I tap the "Finish setup" button: I tap the "Finish setup" button
+
+06-12-2026T20:06:37 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:06:38 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:06:38 - [MESSAGE][PASSED] - I tap the "Finish setup" button
+
+06-12-2026T20:06:38 - [TEST_STEP][PASSED] - I see the dashboard: I see the dashboard
+
+06-12-2026T20:06:38 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:06:38 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:06:38 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:06:38 - [MESSAGE][PASSED] - I see the dashboard
+
+06-12-2026T20:06:38 - [TEST_STEP][PASSED] - I see "Family" as the active profile: I see "Family" as the active profile
+
+06-12-2026T20:06:39 - [MESSAGE][PASSED] - Object 'active-profile-name' is visible
+
+06-12-2026T20:06:39 - [MESSAGE][PASSED] - Text of object 'active-profile-name' is: 'Family'
+
+06-12-2026T20:06:39 - [MESSAGE][PASSED] - Actual object 'Family' and expected object 'Family' are equal
+
+06-12-2026T20:06:39 - [MESSAGE][PASSED] - I see "Family" as the active profile
+
+06-12-2026T20:06:39 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:06:39 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:06:39 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:06:39 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Create a new profile from the dashboard: SCENARIO Create a new profile from the dashboard
+
+06-12-2026T20:06:39 - [TEST_STEP][PASSED] - I have completed the onboarding with the profile "Family": I have completed the onboarding with the profile "Family"
+
+06-12-2026T20:06:39 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:06:39 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:06:39 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:06:40 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:06:41 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:06:41 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:06:41 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:06:42 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:06:42 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:06:42 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:06:43 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:06:43 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:44 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:44 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:45 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:45 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:06:45 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:06:46 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:06:46 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:06:46 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:06:46 - [MESSAGE][PASSED] - I have completed the onboarding with the profile "Family"
+
+06-12-2026T20:06:46 - [TEST_STEP][PASSED] - I tap the profile switcher in the header: I tap the profile switcher in the header
+
+06-12-2026T20:06:46 - [MESSAGE][PASSED] - Object 'profile-switcher-toggle' is clickable
+
+06-12-2026T20:06:47 - [MESSAGE][PASSED] - Object: 'profile-switcher-toggle' is clicked on
+
+06-12-2026T20:06:47 - [MESSAGE][PASSED] - Object 'profile-switcher-menu' is visible
+
+06-12-2026T20:06:47 - [MESSAGE][PASSED] - I tap the profile switcher in the header
+
+06-12-2026T20:06:47 - [TEST_STEP][PASSED] - I tap the "+ Add new profile" button: I tap the "+ Add new profile" button
+
+06-12-2026T20:06:47 - [MESSAGE][PASSED] - Object 'add-new-profile-button' is clickable
+
+06-12-2026T20:06:48 - [MESSAGE][PASSED] - Object: 'add-new-profile-button' is clicked on
+
+06-12-2026T20:06:48 - [MESSAGE][PASSED] - I tap the "+ Add new profile" button
+
+06-12-2026T20:06:48 - [TEST_STEP][PASSED] - I complete the setup for the profile "Ana": I complete the setup for the profile "Ana"
+
+06-12-2026T20:06:48 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:06:49 - [MESSAGE][PASSED] - Text 'Ana' is set on object 'profile-name-input'
+
+06-12-2026T20:06:49 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:49 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:50 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:50 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:50 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:06:51 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:06:51 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:06:51 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:06:51 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:06:51 - [MESSAGE][PASSED] - I complete the setup for the profile "Ana"
+
+06-12-2026T20:06:51 - [TEST_STEP][PASSED] - I tap the profile switcher in the header: I tap the profile switcher in the header
+
+06-12-2026T20:06:51 - [MESSAGE][PASSED] - Object 'profile-switcher-toggle' is clickable
+
+06-12-2026T20:06:52 - [MESSAGE][PASSED] - Object: 'profile-switcher-toggle' is clicked on
+
+06-12-2026T20:06:52 - [MESSAGE][PASSED] - Object 'profile-switcher-menu' is visible
+
+06-12-2026T20:06:52 - [MESSAGE][PASSED] - I tap the profile switcher in the header
+
+06-12-2026T20:06:52 - [TEST_STEP][PASSED] - I see "Ana" in the list of profiles: I see "Ana" in the list of profiles
+
+06-12-2026T20:06:52 - [MESSAGE][PASSED] - Object 'profile-option-Ana' is visible
+
+06-12-2026T20:06:52 - [MESSAGE][PASSED] - I see "Ana" in the list of profiles
+
+06-12-2026T20:06:52 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:06:53 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:06:53 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:06:53 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Switch the active profile from the header: SCENARIO Switch the active profile from the header
+
+06-12-2026T20:06:53 - [TEST_STEP][PASSED] - I have the profiles "Family" and "Ana": I have the profiles "Family" and "Ana"
+
+06-12-2026T20:06:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:06:53 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:06:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:06:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:06:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:06:54 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:06:54 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:06:55 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:06:55 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:06:55 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:06:56 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:06:56 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:57 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:57 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:06:57 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:06:58 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:06:58 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:06:59 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:06:59 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:06:59 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:06:59 - [MESSAGE][PASSED] - Object 'profile-switcher-toggle' is clickable
+
+06-12-2026T20:06:59 - [MESSAGE][PASSED] - Object: 'profile-switcher-toggle' is clicked on
+
+06-12-2026T20:07:00 - [MESSAGE][PASSED] - Object 'profile-switcher-menu' is visible
+
+06-12-2026T20:07:00 - [MESSAGE][PASSED] - Object 'add-new-profile-button' is clickable
+
+06-12-2026T20:07:00 - [MESSAGE][PASSED] - Object: 'add-new-profile-button' is clicked on
+
+06-12-2026T20:07:01 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:07:01 - [MESSAGE][PASSED] - Text 'Ana' is set on object 'profile-name-input'
+
+06-12-2026T20:07:02 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:02 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:02 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:03 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:03 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:07:03 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:07:04 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:07:04 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:07:04 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:07:04 - [MESSAGE][PASSED] - I have the profiles "Family" and "Ana"
+
+06-12-2026T20:07:04 - [TEST_STEP][PASSED] - I have the profile "Family" active: I have the profile "Family" active
+
+06-12-2026T20:07:04 - [MESSAGE][PASSED] - Object 'profile-switcher-toggle' is clickable
+
+06-12-2026T20:07:05 - [MESSAGE][PASSED] - Object: 'profile-switcher-toggle' is clicked on
+
+06-12-2026T20:07:05 - [MESSAGE][PASSED] - Object 'profile-switcher-menu' is visible
+
+06-12-2026T20:07:05 - [MESSAGE][PASSED] - Object 'profile-option-Family' is clickable
+
+06-12-2026T20:07:06 - [MESSAGE][PASSED] - Object: 'profile-option-Family' is clicked on
+
+06-12-2026T20:07:06 - [MESSAGE][PASSED] - Object 'active-profile-name' is visible
+
+06-12-2026T20:07:06 - [MESSAGE][PASSED] - Text of object 'active-profile-name' is: 'Family'
+
+06-12-2026T20:07:06 - [MESSAGE][PASSED] - Actual object 'Family' and expected object 'Family' are equal
+
+06-12-2026T20:07:06 - [MESSAGE][PASSED] - I have the profile "Family" active
+
+06-12-2026T20:07:06 - [TEST_STEP][PASSED] - I tap the profile switcher in the header: I tap the profile switcher in the header
+
+06-12-2026T20:07:06 - [MESSAGE][PASSED] - Object 'profile-switcher-toggle' is clickable
+
+06-12-2026T20:07:07 - [MESSAGE][PASSED] - Object: 'profile-switcher-toggle' is clicked on
+
+06-12-2026T20:07:07 - [MESSAGE][PASSED] - Object 'profile-switcher-menu' is visible
+
+06-12-2026T20:07:07 - [MESSAGE][PASSED] - I tap the profile switcher in the header
+
+06-12-2026T20:07:07 - [TEST_STEP][PASSED] - I choose the profile "Ana": I choose the profile "Ana"
+
+06-12-2026T20:07:07 - [MESSAGE][PASSED] - Object 'profile-option-Ana' is clickable
+
+06-12-2026T20:07:08 - [MESSAGE][PASSED] - Object: 'profile-option-Ana' is clicked on
+
+06-12-2026T20:07:08 - [MESSAGE][PASSED] - I choose the profile "Ana"
+
+06-12-2026T20:07:08 - [TEST_STEP][PASSED] - I see "Ana" as the active profile: I see "Ana" as the active profile
+
+06-12-2026T20:07:08 - [MESSAGE][PASSED] - Object 'active-profile-name' is visible
+
+06-12-2026T20:07:08 - [MESSAGE][PASSED] - Text of object 'active-profile-name' is: 'Ana'
+
+06-12-2026T20:07:08 - [MESSAGE][PASSED] - Actual object 'Ana' and expected object 'Ana' are equal
+
+06-12-2026T20:07:08 - [MESSAGE][PASSED] - I see "Ana" as the active profile
+
+06-12-2026T20:07:08 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:07:09 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:07:09 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:07:09 - [MESSAGE][PASSED] - Feature file: 'Include/features/OnboardingProfileCreationAndSwitching.feature' was passed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase" time="37.266" classname="Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase" status="PASSED">
+         <system-out><![CDATA[06-12-2026T20:07:09 - [TEST_CASE][PASSED] - Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase: Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase
+
+06-12-2026T20:07:09 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+06-12-2026T20:07:09 - [TEST_STEP][PASSED] - GLUE = ["stepDefinitions"]: null
+
+06-12-2026T20:07:09 - [TEST_STEP][PASSED] - setWebDriverPreferencesProperty("args", ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"]): null
+
+06-12-2026T20:07:09 - [TEST_STEP][PASSED] - runFeatureFile("Include/features/DashboardFoodTrackingAndPantryItems.feature"): Feature file: 'Include/features/DashboardFoodTrackingAndPantryItems.feature' was passed
+
+06-12-2026T20:07:09 - [MESSAGE][INFO] - Starting run keyword runFeatureFile: 'Include/features/DashboardFoodTrackingAndPantryItems.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587629375'...
+
+06-12-2026T20:07:09 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Add an item to the pantry: SCENARIO Add an item to the pantry
+
+06-12-2026T20:07:09 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:07:09 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:07:09 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:07:09 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:07:10 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:07:10 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:07:10 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:07:11 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:07:11 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:07:11 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:07:12 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:07:13 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:07:13 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:13 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:14 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:14 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:14 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:07:15 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:07:15 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:07:15 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:07:15 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:07:15 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:07:15 - [TEST_STEP][PASSED] - the pantry is empty: the pantry is empty
+
+06-12-2026T20:07:16 - [MESSAGE][PASSED] - Object 'pantry-empty' is visible
+
+06-12-2026T20:07:16 - [MESSAGE][PASSED] - the pantry is empty
+
+06-12-2026T20:07:16 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:07:16 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:07:16 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:07:16 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:07:16 - [TEST_STEP][PASSED] - I insert "Milk" in the "Item name" field: I insert "Milk" in the "Item name" field
+
+06-12-2026T20:07:16 - [MESSAGE][PASSED] - Object 'item-name-input' is visible
+
+06-12-2026T20:07:17 - [MESSAGE][PASSED] - Text 'Milk' is set on object 'item-name-input'
+
+06-12-2026T20:07:17 - [MESSAGE][PASSED] - I insert "Milk" in the "Item name" field
+
+06-12-2026T20:07:17 - [TEST_STEP][PASSED] - I select the "Dairy" category: I select the "Dairy" category
+
+06-12-2026T20:07:18 - [MESSAGE][PASSED] - All options with label 'Dairy' are selected in object 'category-select' 
+
+06-12-2026T20:07:18 - [MESSAGE][PASSED] - I select the "Dairy" category
+
+06-12-2026T20:07:18 - [TEST_STEP][PASSED] - I insert "2" in the "Quantity" field: I insert "2" in the "Quantity" field
+
+06-12-2026T20:07:18 - [MESSAGE][PASSED] - Object 'quantity-input' is visible
+
+06-12-2026T20:07:18 - [MESSAGE][PASSED] - Text '2' is set on object 'quantity-input'
+
+06-12-2026T20:07:18 - [MESSAGE][PASSED] - I insert "2" in the "Quantity" field
+
+06-12-2026T20:07:18 - [TEST_STEP][PASSED] - I select the "L" unit: I select the "L" unit
+
+06-12-2026T20:07:19 - [MESSAGE][PASSED] - All options with label 'L' are selected in object 'unit-select' 
+
+06-12-2026T20:07:19 - [MESSAGE][PASSED] - I select the "L" unit
+
+06-12-2026T20:07:19 - [TEST_STEP][PASSED] - I set the expiration date to "30/11/2026": I set the expiration date to "30/11/2026"
+
+06-12-2026T20:07:20 - [MESSAGE][PASSED] - Text '30112026' is set on object 'Object Repository/Page_SmartPantry/input_Expiration date'
+
+06-12-2026T20:07:20 - [MESSAGE][PASSED] - I set the expiration date to "30/11/2026"
+
+06-12-2026T20:07:20 - [TEST_STEP][PASSED] - I tap the "Save item" button: I tap the "Save item" button
+
+06-12-2026T20:07:20 - [MESSAGE][PASSED] - Object 'save-item-button' is clickable
+
+06-12-2026T20:07:20 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:07:20 - [MESSAGE][PASSED] - I tap the "Save item" button
+
+06-12-2026T20:07:20 - [TEST_STEP][PASSED] - I see "Milk" in the pantry: I see "Milk" in the pantry
+
+06-12-2026T20:07:21 - [MESSAGE][PASSED] - Object 'pantry-item-Milk' is visible
+
+06-12-2026T20:07:21 - [MESSAGE][PASSED] - I see "Milk" in the pantry
+
+06-12-2026T20:07:21 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:07:21 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:07:21 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:07:21 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Show items expiring within 48 hours in the alert tray: SCENARIO Show items expiring within 48 hours in the alert tray
+
+06-12-2026T20:07:21 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:07:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:07:21 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:07:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:07:22 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:07:23 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:07:23 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:07:23 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:07:23 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:07:24 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:07:24 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:07:25 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:07:25 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:25 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:26 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:26 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:27 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:07:27 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:07:27 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:07:28 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:07:28 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:07:28 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:07:28 - [TEST_STEP][PASSED] - the pantry is empty: the pantry is empty
+
+06-12-2026T20:07:28 - [MESSAGE][PASSED] - Object 'pantry-empty' is visible
+
+06-12-2026T20:07:28 - [MESSAGE][PASSED] - the pantry is empty
+
+06-12-2026T20:07:28 - [TEST_STEP][PASSED] - I add the item "Spinach" expiring tomorrow: I add the item "Spinach" expiring tomorrow
+
+06-12-2026T20:07:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_SmartPantry/button_Add item' is clicked on
+
+06-12-2026T20:07:29 - [MESSAGE][PASSED] - Text 'Spinach' is set on object 'Object Repository/Page_SmartPantry/input_e.g. Pesto sauce'
+
+06-12-2026T20:07:30 - [MESSAGE][PASSED] - All options with value 'Vegetables' are selected in object 'Object Repository/Page_SmartPantry/select_Category' 
+
+06-12-2026T20:07:30 - [MESSAGE][PASSED] - Text '1' is set on object 'Object Repository/Page_SmartPantry/input_0'
+
+06-12-2026T20:07:31 - [MESSAGE][PASSED] - All options with value 'kg' are selected in object 'Object Repository/Page_SmartPantry/select_Unit' 
+
+06-12-2026T20:07:31 - [MESSAGE][PASSED] - Text '07122026' is set on object 'Object Repository/Page_SmartPantry/input_Expiration date'
+
+06-12-2026T20:07:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_SmartPantry/button_Save item' is clicked on
+
+06-12-2026T20:07:31 - [MESSAGE][PASSED] - I add the item "Spinach" expiring tomorrow
+
+06-12-2026T20:07:31 - [TEST_STEP][PASSED] - I see "Spinach" in the expiry alert tray: I see "Spinach" in the expiry alert tray
+
+06-12-2026T20:07:32 - [MESSAGE][PASSED] - Object 'expiring-tray-item-Spinach' is visible
+
+06-12-2026T20:07:32 - [MESSAGE][PASSED] - I see "Spinach" in the expiry alert tray
+
+06-12-2026T20:07:32 - [TEST_STEP][PASSED] - I see "Spinach" highlighted in the pantry: I see "Spinach" highlighted in the pantry
+
+06-12-2026T20:07:32 - [MESSAGE][PASSED] - Attribute 'data-highlighted' of object 'pantry-item-Spinach' is: 'true'
+
+06-12-2026T20:07:32 - [MESSAGE][PASSED] - Actual object 'true' and expected object 'true' are equal
+
+06-12-2026T20:07:32 - [MESSAGE][PASSED] - I see "Spinach" highlighted in the pantry
+
+06-12-2026T20:07:32 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:07:33 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:07:33 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:07:33 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Edit the quantity of a pantry item: SCENARIO Edit the quantity of a pantry item
+
+06-12-2026T20:07:33 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:07:33 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:07:33 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:07:33 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:07:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:07:34 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:07:34 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:07:34 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:07:35 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:07:35 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:07:36 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:07:36 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:07:37 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:37 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:37 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:38 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:38 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:07:38 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:07:39 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:07:39 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:07:39 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:07:39 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:07:39 - [TEST_STEP][PASSED] - the pantry contains the item "Milk" with the quantity "2": the pantry contains the item "Milk" with the quantity "2"
+
+06-12-2026T20:07:39 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:07:40 - [MESSAGE][PASSED] - Text 'Milk' is set on object 'item-name-input'
+
+06-12-2026T20:07:41 - [MESSAGE][PASSED] - All options with label 'Dairy' are selected in object 'category-select' 
+
+06-12-2026T20:07:41 - [MESSAGE][PASSED] - Text '2' is set on object 'quantity-input'
+
+06-12-2026T20:07:42 - [MESSAGE][PASSED] - All options with label 'L' are selected in object 'unit-select' 
+
+06-12-2026T20:07:42 - [MESSAGE][PASSED] - Text '05012027' is set on object 'Object Repository/Page_SmartPantry/input_Expiration date'
+
+06-12-2026T20:07:43 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:07:43 - [MESSAGE][PASSED] - Object 'pantry-item-Milk' is visible
+
+06-12-2026T20:07:43 - [MESSAGE][PASSED] - the pantry contains the item "Milk" with the quantity "2"
+
+06-12-2026T20:07:43 - [TEST_STEP][PASSED] - I tap the item "Milk": I tap the item "Milk"
+
+06-12-2026T20:07:44 - [MESSAGE][PASSED] - Object: 'pantry-item-Milk' is clicked on
+
+06-12-2026T20:07:44 - [MESSAGE][PASSED] - I tap the item "Milk"
+
+06-12-2026T20:07:44 - [TEST_STEP][PASSED] - I insert "1" in the "Quantity" field: I insert "1" in the "Quantity" field
+
+06-12-2026T20:07:44 - [MESSAGE][PASSED] - Object 'quantity-input' is visible
+
+06-12-2026T20:07:45 - [MESSAGE][PASSED] - Text '1' is set on object 'quantity-input'
+
+06-12-2026T20:07:45 - [MESSAGE][PASSED] - I insert "1" in the "Quantity" field
+
+06-12-2026T20:07:45 - [TEST_STEP][PASSED] - I tap the "Save changes" button: I tap the "Save changes" button
+
+06-12-2026T20:07:45 - [MESSAGE][PASSED] - Object 'save-changes-button' is clickable
+
+06-12-2026T20:07:45 - [MESSAGE][PASSED] - Object: 'save-changes-button' is clicked on
+
+06-12-2026T20:07:45 - [MESSAGE][PASSED] - I tap the "Save changes" button
+
+06-12-2026T20:07:45 - [TEST_STEP][PASSED] - I see "Milk" with the quantity "1" in the pantry: I see "Milk" with the quantity "1" in the pantry
+
+06-12-2026T20:07:46 - [MESSAGE][PASSED] - Text of object 'pantry-item-quantity-Milk' is: '1'
+
+06-12-2026T20:07:46 - [MESSAGE][PASSED] - Actual object '1' and expected object '1' are equal
+
+06-12-2026T20:07:46 - [MESSAGE][PASSED] - I see "Milk" with the quantity "1" in the pantry
+
+06-12-2026T20:07:46 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:07:46 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:07:46 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:07:46 - [MESSAGE][PASSED] - Feature file: 'Include/features/DashboardFoodTrackingAndPantryItems.feature' was passed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/ProductInsertionAndLookupFeatureCase" time="66.275" classname="Test Cases/ProductInsertionAndLookupFeatureCase" status="PASSED">
+         <system-out><![CDATA[06-12-2026T20:07:46 - [TEST_CASE][PASSED] - Test Cases/ProductInsertionAndLookupFeatureCase: Test Cases/ProductInsertionAndLookupFeatureCase
+
+06-12-2026T20:07:46 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+06-12-2026T20:07:46 - [TEST_STEP][PASSED] - GLUE = ["stepDefinitions"]: null
+
+06-12-2026T20:07:46 - [TEST_STEP][PASSED] - setWebDriverPreferencesProperty("args", ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"]): null
+
+06-12-2026T20:07:46 - [TEST_STEP][PASSED] - runFeatureFile("Include/features/ProcutInsertionAndLookup.feature"): Feature file: 'Include/features/ProcutInsertionAndLookup.feature' was passed
+
+06-12-2026T20:07:46 - [MESSAGE][INFO] - Starting run keyword runFeatureFile: 'Include/features/ProcutInsertionAndLookup.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587666641'...
+
+06-12-2026T20:07:46 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Auto-fill the item form from a scanned barcode: SCENARIO Auto-fill the item form from a scanned barcode
+
+06-12-2026T20:07:46 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:07:46 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:07:46 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:07:46 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:07:47 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:07:48 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:07:48 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:07:48 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:07:48 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:07:48 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:07:49 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:07:50 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:07:50 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:50 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:51 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:07:51 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:07:51 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:07:52 - [TEST_STEP][PASSED] - camera access is allowed: camera access is allowed
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - Execute JavaScript '
+			const canvas = document.createElement('canvas')
+			canvas.width = 640
+			canvas.height = 360
+			const context = canvas.getContext('2d')
+			window.fakeCamera = { barcode: null }
+			setInterval(() => {
+				context.fillStyle = 'white'
+				context.fillRect(0, 0, canvas.width, canvas.height)
+				const barcode = window.fakeCamera.barcode
+				if (barcode) {
+					context.drawImage(barcode, (canvas.width - barcode.width) / 2, (canvas.height - barcode.height) / 2)
+				}
+			}, 100)
+			navigator.mediaDevices.getUserMedia = () => Promise.resolve(canvas.captureStream(10))' successfully
+
+06-12-2026T20:07:52 - [MESSAGE][PASSED] - camera access is allowed
+
+06-12-2026T20:07:52 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:07:53 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:07:53 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:07:53 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:07:53 - [TEST_STEP][PASSED] - I tap the "Scan barcode" button: I tap the "Scan barcode" button
+
+06-12-2026T20:07:54 - [MESSAGE][PASSED] - Object 'scan-barcode-button' is clickable
+
+06-12-2026T20:07:54 - [MESSAGE][PASSED] - Object: 'scan-barcode-button' is clicked on
+
+06-12-2026T20:07:54 - [MESSAGE][PASSED] - I tap the "Scan barcode" button
+
+06-12-2026T20:07:54 - [TEST_STEP][PASSED] - I scan the barcode "3017620422003": I scan the barcode "3017620422003"
+
+06-12-2026T20:07:55 - [MESSAGE][PASSED] - Object '[data-testid='barcode-scanner-preview']' is visible
+
+06-12-2026T20:07:55 - [MESSAGE][PASSED] - Execute JavaScript '
+			const image = new Image()
+			image.onload = () => { window.fakeCamera.barcode = image }
+			image.src = 'data:image/png;base64,' + arguments[0]' successfully
+
+06-12-2026T20:07:55 - [MESSAGE][PASSED] - I scan the barcode "3017620422003"
+
+06-12-2026T20:07:55 - [TEST_STEP][PASSED] - I see "Nutella" in the "Item name" field: I see "Nutella" in the "Item name" field
+
+06-12-2026T20:07:55 - [MESSAGE][PASSED] - Object '[data-testid='item-name-input']' has attribute 'value' with value 'Nutella'
+
+06-12-2026T20:07:55 - [MESSAGE][PASSED] - I see "Nutella" in the "Item name" field
+
+06-12-2026T20:07:55 - [TEST_STEP][PASSED] - I see "400" in the "Quantity" field: I see "400" in the "Quantity" field
+
+06-12-2026T20:07:56 - [MESSAGE][PASSED] - Object '[data-testid='quantity-input']' has attribute 'value' with value '400'
+
+06-12-2026T20:07:56 - [MESSAGE][PASSED] - I see "400" in the "Quantity" field
+
+06-12-2026T20:07:56 - [TEST_STEP][PASSED] - I see "g" in the "Unit" field: I see "g" in the "Unit" field
+
+06-12-2026T20:07:56 - [MESSAGE][PASSED] - Object '[data-testid='unit-select']' has attribute 'value' with value 'g'
+
+06-12-2026T20:07:56 - [MESSAGE][PASSED] - I see "g" in the "Unit" field
+
+06-12-2026T20:07:56 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:07:56 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:07:56 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:07:56 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Adjust the auto-filled data before saving the item: SCENARIO Adjust the auto-filled data before saving the item
+
+06-12-2026T20:07:56 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:07:56 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:07:56 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:07:56 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:07:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:07:58 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:07:58 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:07:58 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:07:58 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:07:58 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:07:59 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:08:00 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:08:00 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:00 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:01 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:01 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:01 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:08:02 - [TEST_STEP][PASSED] - camera access is allowed: camera access is allowed
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - Execute JavaScript '
+			const canvas = document.createElement('canvas')
+			canvas.width = 640
+			canvas.height = 360
+			const context = canvas.getContext('2d')
+			window.fakeCamera = { barcode: null }
+			setInterval(() => {
+				context.fillStyle = 'white'
+				context.fillRect(0, 0, canvas.width, canvas.height)
+				const barcode = window.fakeCamera.barcode
+				if (barcode) {
+					context.drawImage(barcode, (canvas.width - barcode.width) / 2, (canvas.height - barcode.height) / 2)
+				}
+			}, 100)
+			navigator.mediaDevices.getUserMedia = () => Promise.resolve(canvas.captureStream(10))' successfully
+
+06-12-2026T20:08:02 - [MESSAGE][PASSED] - camera access is allowed
+
+06-12-2026T20:08:02 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:08:03 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:08:03 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:08:03 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:08:03 - [TEST_STEP][PASSED] - I tap the "Scan barcode" button: I tap the "Scan barcode" button
+
+06-12-2026T20:08:03 - [MESSAGE][PASSED] - Object 'scan-barcode-button' is clickable
+
+06-12-2026T20:08:04 - [MESSAGE][PASSED] - Object: 'scan-barcode-button' is clicked on
+
+06-12-2026T20:08:04 - [MESSAGE][PASSED] - I tap the "Scan barcode" button
+
+06-12-2026T20:08:04 - [TEST_STEP][PASSED] - I scan the barcode "3017620422003": I scan the barcode "3017620422003"
+
+06-12-2026T20:08:04 - [MESSAGE][PASSED] - Object '[data-testid='barcode-scanner-preview']' is visible
+
+06-12-2026T20:08:04 - [MESSAGE][PASSED] - Execute JavaScript '
+			const image = new Image()
+			image.onload = () => { window.fakeCamera.barcode = image }
+			image.src = 'data:image/png;base64,' + arguments[0]' successfully
+
+06-12-2026T20:08:04 - [MESSAGE][PASSED] - I scan the barcode "3017620422003"
+
+06-12-2026T20:08:04 - [TEST_STEP][PASSED] - I insert "Chocolate spread" in the "Item name" field: I insert "Chocolate spread" in the "Item name" field
+
+06-12-2026T20:08:06 - [MESSAGE][PASSED] - Object 'item-name-input' is visible
+
+06-12-2026T20:08:06 - [MESSAGE][PASSED] - Text 'Chocolate spread' is set on object 'item-name-input'
+
+06-12-2026T20:08:06 - [MESSAGE][PASSED] - I insert "Chocolate spread" in the "Item name" field
+
+06-12-2026T20:08:06 - [TEST_STEP][PASSED] - I select the "Sweets" category: I select the "Sweets" category
+
+06-12-2026T20:08:07 - [MESSAGE][PASSED] - All options with label 'Sweets' are selected in object 'category-select' 
+
+06-12-2026T20:08:07 - [MESSAGE][PASSED] - I select the "Sweets" category
+
+06-12-2026T20:08:07 - [TEST_STEP][PASSED] - I set the expiration date to "30/11/2026": I set the expiration date to "30/11/2026"
+
+06-12-2026T20:08:07 - [MESSAGE][PASSED] - Text '30112026' is set on object 'Object Repository/Page_SmartPantry/input_Expiration date'
+
+06-12-2026T20:08:07 - [MESSAGE][PASSED] - I set the expiration date to "30/11/2026"
+
+06-12-2026T20:08:07 - [TEST_STEP][PASSED] - I tap the "Save item" button: I tap the "Save item" button
+
+06-12-2026T20:08:07 - [MESSAGE][PASSED] - Object 'save-item-button' is clickable
+
+06-12-2026T20:08:08 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:08:08 - [MESSAGE][PASSED] - I tap the "Save item" button
+
+06-12-2026T20:08:08 - [TEST_STEP][PASSED] - I see "Chocolate spread" in the pantry: I see "Chocolate spread" in the pantry
+
+06-12-2026T20:08:08 - [MESSAGE][PASSED] - Object 'pantry-item-Chocolate spread' is visible
+
+06-12-2026T20:08:08 - [MESSAGE][PASSED] - I see "Chocolate spread" in the pantry
+
+06-12-2026T20:08:08 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:08:09 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:08:09 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:08:09 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Offer the fallback options when camera access is denied: SCENARIO Offer the fallback options when camera access is denied
+
+06-12-2026T20:08:09 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:08:09 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:08:09 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:08:09 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:08:10 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:08:10 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:08:10 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:08:11 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:08:11 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:08:11 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:08:12 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:08:12 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:08:13 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:13 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:13 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:14 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:14 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:08:14 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:08:15 - [TEST_STEP][PASSED] - camera access is denied: camera access is denied
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - Execute JavaScript '
+			navigator.mediaDevices.getUserMedia = () =>
+				Promise.reject(new DOMException('Permission denied', 'NotAllowedError'))' successfully
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - camera access is denied
+
+06-12-2026T20:08:15 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:08:15 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:08:16 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:08:16 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:08:16 - [TEST_STEP][PASSED] - I tap the "Scan barcode" button: I tap the "Scan barcode" button
+
+06-12-2026T20:08:16 - [MESSAGE][PASSED] - Object 'scan-barcode-button' is clickable
+
+06-12-2026T20:08:16 - [MESSAGE][PASSED] - Object: 'scan-barcode-button' is clicked on
+
+06-12-2026T20:08:16 - [MESSAGE][PASSED] - I tap the "Scan barcode" button
+
+06-12-2026T20:08:16 - [TEST_STEP][PASSED] - I see the message "Camera access is not available": I see the message "Camera access is not available"
+
+06-12-2026T20:08:17 - [MESSAGE][PASSED] - Object '[data-testid='barcode-camera-unavailable-message']' is visible
+
+06-12-2026T20:08:17 - [MESSAGE][PASSED] - Text of object '[data-testid='barcode-camera-unavailable-message']' is: 'Camera access is not available'
+
+06-12-2026T20:08:17 - [MESSAGE][PASSED] - Actual object 'Camera access is not available' and expected object 'Camera access is not available' are equal
+
+06-12-2026T20:08:17 - [MESSAGE][PASSED] - I see the message "Camera access is not available"
+
+06-12-2026T20:08:17 - [TEST_STEP][PASSED] - I see the "Upload image" button: I see the "Upload image" button
+
+06-12-2026T20:08:18 - [MESSAGE][PASSED] - Object '[data-testid='barcode-fallback-options'] [data-testid='upload-image-button']' is visible
+
+06-12-2026T20:08:18 - [MESSAGE][PASSED] - I see the "Upload image" button
+
+06-12-2026T20:08:18 - [TEST_STEP][PASSED] - I see the "Enter manually" button: I see the "Enter manually" button
+
+06-12-2026T20:08:18 - [MESSAGE][PASSED] - Object '[data-testid='barcode-fallback-options'] [data-testid='enter-manually-button']' is visible
+
+06-12-2026T20:08:18 - [MESSAGE][PASSED] - I see the "Enter manually" button
+
+06-12-2026T20:08:18 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:08:18 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:08:18 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:08:18 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Offer the fallback options when the barcode is not listed: SCENARIO Offer the fallback options when the barcode is not listed
+
+06-12-2026T20:08:18 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:08:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:08:18 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:08:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:08:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:08:20 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:08:20 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:08:20 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:08:20 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:08:21 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:08:21 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:08:22 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:08:22 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:22 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:23 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:23 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:23 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:08:24 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:08:24 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:08:25 - [TEST_STEP][PASSED] - camera access is allowed: camera access is allowed
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - Execute JavaScript '
+			const canvas = document.createElement('canvas')
+			canvas.width = 640
+			canvas.height = 360
+			const context = canvas.getContext('2d')
+			window.fakeCamera = { barcode: null }
+			setInterval(() => {
+				context.fillStyle = 'white'
+				context.fillRect(0, 0, canvas.width, canvas.height)
+				const barcode = window.fakeCamera.barcode
+				if (barcode) {
+					context.drawImage(barcode, (canvas.width - barcode.width) / 2, (canvas.height - barcode.height) / 2)
+				}
+			}, 100)
+			navigator.mediaDevices.getUserMedia = () => Promise.resolve(canvas.captureStream(10))' successfully
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - camera access is allowed
+
+06-12-2026T20:08:25 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:08:25 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:08:25 - [TEST_STEP][PASSED] - I tap the "Scan barcode" button: I tap the "Scan barcode" button
+
+06-12-2026T20:08:26 - [MESSAGE][PASSED] - Object 'scan-barcode-button' is clickable
+
+06-12-2026T20:08:26 - [MESSAGE][PASSED] - Object: 'scan-barcode-button' is clicked on
+
+06-12-2026T20:08:26 - [MESSAGE][PASSED] - I tap the "Scan barcode" button
+
+06-12-2026T20:08:26 - [TEST_STEP][PASSED] - I scan the barcode "0000000000000": I scan the barcode "0000000000000"
+
+06-12-2026T20:08:26 - [MESSAGE][PASSED] - Object '[data-testid='barcode-scanner-preview']' is visible
+
+06-12-2026T20:08:26 - [MESSAGE][PASSED] - Execute JavaScript '
+			const image = new Image()
+			image.onload = () => { window.fakeCamera.barcode = image }
+			image.src = 'data:image/png;base64,' + arguments[0]' successfully
+
+06-12-2026T20:08:26 - [MESSAGE][PASSED] - I scan the barcode "0000000000000"
+
+06-12-2026T20:08:26 - [TEST_STEP][PASSED] - I see the message "Product not found": I see the message "Product not found"
+
+06-12-2026T20:08:28 - [MESSAGE][PASSED] - Object '[data-testid='barcode-product-not-found-message']' is visible
+
+06-12-2026T20:08:28 - [MESSAGE][PASSED] - Text of object '[data-testid='barcode-product-not-found-message']' is: 'Product not found'
+
+06-12-2026T20:08:28 - [MESSAGE][PASSED] - Actual object 'Product not found' and expected object 'Product not found' are equal
+
+06-12-2026T20:08:28 - [MESSAGE][PASSED] - I see the message "Product not found"
+
+06-12-2026T20:08:28 - [TEST_STEP][PASSED] - I see the "Upload image" button: I see the "Upload image" button
+
+06-12-2026T20:08:28 - [MESSAGE][PASSED] - Object '[data-testid='barcode-fallback-options'] [data-testid='upload-image-button']' is visible
+
+06-12-2026T20:08:28 - [MESSAGE][PASSED] - I see the "Upload image" button
+
+06-12-2026T20:08:28 - [TEST_STEP][PASSED] - I see the "Enter manually" button: I see the "Enter manually" button
+
+06-12-2026T20:08:29 - [MESSAGE][PASSED] - Object '[data-testid='barcode-fallback-options'] [data-testid='enter-manually-button']' is visible
+
+06-12-2026T20:08:29 - [MESSAGE][PASSED] - I see the "Enter manually" button
+
+06-12-2026T20:08:29 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:08:29 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:08:29 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:08:29 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Auto-fill the item form from an uploaded barcode image: SCENARIO Auto-fill the item form from an uploaded barcode image
+
+06-12-2026T20:08:29 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:08:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:08:29 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:08:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:08:30 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:08:30 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:08:30 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:08:30 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:08:31 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:08:31 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:08:32 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:08:32 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:08:33 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:33 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:33 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:34 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:34 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:08:34 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:08:35 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:08:35 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:08:35 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:08:35 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:08:35 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:08:35 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:08:36 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:08:36 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:08:36 - [TEST_STEP][PASSED] - I tap the "Scan barcode" button: I tap the "Scan barcode" button
+
+06-12-2026T20:08:36 - [MESSAGE][PASSED] - Object 'scan-barcode-button' is clickable
+
+06-12-2026T20:08:36 - [MESSAGE][PASSED] - Object: 'scan-barcode-button' is clicked on
+
+06-12-2026T20:08:36 - [MESSAGE][PASSED] - I tap the "Scan barcode" button
+
+06-12-2026T20:08:36 - [TEST_STEP][PASSED] - I tap the "Upload image" button: I tap the "Upload image" button
+
+06-12-2026T20:08:37 - [MESSAGE][PASSED] - Object 'upload-image-button' is clickable
+
+06-12-2026T20:08:38 - [MESSAGE][PASSED] - Object: 'upload-image-button' is clicked on
+
+06-12-2026T20:08:38 - [MESSAGE][PASSED] - I tap the "Upload image" button
+
+06-12-2026T20:08:38 - [TEST_STEP][PASSED] - I upload the image "nutella-barcode.jpg": I upload the image "nutella-barcode.jpg"
+
+06-12-2026T20:08:38 - [MESSAGE][PASSED] - File '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Data Files/images/nutella-barcode.jpg' sent to object: '[data-testid='barcode-image-file-input']'
+
+06-12-2026T20:08:38 - [MESSAGE][PASSED] - I upload the image "nutella-barcode.jpg"
+
+06-12-2026T20:08:38 - [TEST_STEP][PASSED] - I see "Nutella" in the "Item name" field: I see "Nutella" in the "Item name" field
+
+06-12-2026T20:08:39 - [MESSAGE][PASSED] - Object '[data-testid='item-name-input']' has attribute 'value' with value 'Nutella'
+
+06-12-2026T20:08:39 - [MESSAGE][PASSED] - I see "Nutella" in the "Item name" field
+
+06-12-2026T20:08:39 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:08:39 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:08:39 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:08:39 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Enter the item manually after the fallback: SCENARIO Enter the item manually after the fallback
+
+06-12-2026T20:08:39 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:08:39 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:08:39 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:08:39 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:08:40 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:08:40 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:08:40 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:08:41 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:08:41 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:08:41 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:08:42 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:08:43 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:08:43 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:43 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:44 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:44 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:44 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:08:45 - [TEST_STEP][PASSED] - camera access is denied: camera access is denied
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - Execute JavaScript '
+			navigator.mediaDevices.getUserMedia = () =>
+				Promise.reject(new DOMException('Permission denied', 'NotAllowedError'))' successfully
+
+06-12-2026T20:08:45 - [MESSAGE][PASSED] - camera access is denied
+
+06-12-2026T20:08:45 - [TEST_STEP][PASSED] - I tap the "+ Add item" button: I tap the "+ Add item" button
+
+06-12-2026T20:08:46 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:08:46 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:08:46 - [MESSAGE][PASSED] - I tap the "+ Add item" button
+
+06-12-2026T20:08:46 - [TEST_STEP][PASSED] - I tap the "Scan barcode" button: I tap the "Scan barcode" button
+
+06-12-2026T20:08:46 - [MESSAGE][PASSED] - Object 'scan-barcode-button' is clickable
+
+06-12-2026T20:08:47 - [MESSAGE][PASSED] - Object: 'scan-barcode-button' is clicked on
+
+06-12-2026T20:08:47 - [MESSAGE][PASSED] - I tap the "Scan barcode" button
+
+06-12-2026T20:08:47 - [TEST_STEP][PASSED] - I tap the "Enter manually" button: I tap the "Enter manually" button
+
+06-12-2026T20:08:47 - [MESSAGE][PASSED] - Object 'enter-manually-button' is clickable
+
+06-12-2026T20:08:48 - [MESSAGE][PASSED] - Object: 'enter-manually-button' is clicked on
+
+06-12-2026T20:08:48 - [MESSAGE][PASSED] - I tap the "Enter manually" button
+
+06-12-2026T20:08:48 - [TEST_STEP][PASSED] - I insert "Homemade jam" in the "Item name" field: I insert "Homemade jam" in the "Item name" field
+
+06-12-2026T20:08:48 - [MESSAGE][PASSED] - Object 'item-name-input' is visible
+
+06-12-2026T20:08:49 - [MESSAGE][PASSED] - Text 'Homemade jam' is set on object 'item-name-input'
+
+06-12-2026T20:08:49 - [MESSAGE][PASSED] - I insert "Homemade jam" in the "Item name" field
+
+06-12-2026T20:08:49 - [TEST_STEP][PASSED] - I select the "Sweets" category: I select the "Sweets" category
+
+06-12-2026T20:08:49 - [MESSAGE][PASSED] - All options with label 'Sweets' are selected in object 'category-select' 
+
+06-12-2026T20:08:49 - [MESSAGE][PASSED] - I select the "Sweets" category
+
+06-12-2026T20:08:49 - [TEST_STEP][PASSED] - I insert "1" in the "Quantity" field: I insert "1" in the "Quantity" field
+
+06-12-2026T20:08:49 - [MESSAGE][PASSED] - Object 'quantity-input' is visible
+
+06-12-2026T20:08:50 - [MESSAGE][PASSED] - Text '1' is set on object 'quantity-input'
+
+06-12-2026T20:08:50 - [MESSAGE][PASSED] - I insert "1" in the "Quantity" field
+
+06-12-2026T20:08:50 - [TEST_STEP][PASSED] - I select the "Units" unit: I select the "Units" unit
+
+06-12-2026T20:08:50 - [MESSAGE][PASSED] - All options with label 'Units' are selected in object 'unit-select' 
+
+06-12-2026T20:08:50 - [MESSAGE][PASSED] - I select the "Units" unit
+
+06-12-2026T20:08:50 - [TEST_STEP][PASSED] - I set the expiration date to "30/11/2026": I set the expiration date to "30/11/2026"
+
+06-12-2026T20:08:51 - [MESSAGE][PASSED] - Text '30112026' is set on object 'Object Repository/Page_SmartPantry/input_Expiration date'
+
+06-12-2026T20:08:51 - [MESSAGE][PASSED] - I set the expiration date to "30/11/2026"
+
+06-12-2026T20:08:51 - [TEST_STEP][PASSED] - I tap the "Save item" button: I tap the "Save item" button
+
+06-12-2026T20:08:51 - [MESSAGE][PASSED] - Object 'save-item-button' is clickable
+
+06-12-2026T20:08:51 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:08:51 - [MESSAGE][PASSED] - I tap the "Save item" button
+
+06-12-2026T20:08:51 - [TEST_STEP][PASSED] - I see "Homemade jam" in the pantry: I see "Homemade jam" in the pantry
+
+06-12-2026T20:08:52 - [MESSAGE][PASSED] - Object 'pantry-item-Homemade jam' is visible
+
+06-12-2026T20:08:52 - [MESSAGE][PASSED] - I see "Homemade jam" in the pantry
+
+06-12-2026T20:08:52 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:08:52 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:08:52 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:08:52 - [MESSAGE][PASSED] - Feature file: 'Include/features/ProcutInsertionAndLookup.feature' was passed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/GroceryShoppingListFeatureCase" time="151.957" classname="Test Cases/GroceryShoppingListFeatureCase" status="PASSED">
+         <system-out><![CDATA[06-12-2026T20:08:52 - [TEST_CASE][PASSED] - Test Cases/GroceryShoppingListFeatureCase: Test Cases/GroceryShoppingListFeatureCase
+
+06-12-2026T20:08:52 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+06-12-2026T20:08:52 - [TEST_STEP][PASSED] - GLUE = ["stepDefinitions"]: null
+
+06-12-2026T20:08:52 - [TEST_STEP][PASSED] - setWebDriverPreferencesProperty("args", ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"]): null
+
+06-12-2026T20:08:52 - [TEST_STEP][PASSED] - runFeatureFile("Include/features/GroceryShoppingList.feature"): Feature file: 'Include/features/GroceryShoppingList.feature' was passed
+
+06-12-2026T20:08:52 - [MESSAGE][INFO] - Starting run keyword runFeatureFile: 'Include/features/GroceryShoppingList.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587732919'...
+
+06-12-2026T20:08:52 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Open the shopping list from the header: SCENARIO Open the shopping list from the header
+
+06-12-2026T20:08:52 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:08:52 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:08:52 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:08:52 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:08:53 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:08:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:08:54 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:08:54 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:08:54 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:08:55 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:08:55 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:08:56 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:08:56 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:56 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:57 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:08:57 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:08:58 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:08:58 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:08:58 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:08:59 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:08:59 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:08:59 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:08:59 - [TEST_STEP][PASSED] - I tap the shopping list button in the header: I tap the shopping list button in the header
+
+06-12-2026T20:08:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:08:59 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:08:59 - [MESSAGE][PASSED] - I tap the shopping list button in the header
+
+06-12-2026T20:08:59 - [TEST_STEP][PASSED] - I see the shopping list: I see the shopping list
+
+06-12-2026T20:09:00 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:00 - [MESSAGE][PASSED] - I see the shopping list
+
+06-12-2026T20:09:00 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:09:00 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:09:00 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:09:00 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Add an item to the shopping list manually: SCENARIO Add an item to the shopping list manually
+
+06-12-2026T20:09:00 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:09:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:09:00 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:09:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:09:01 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:09:01 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:09:01 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:09:02 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:09:02 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:09:02 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:09:03 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:09:03 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:09:04 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:09:04 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:09:04 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:09:05 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:09:05 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:09:05 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:09:06 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:09:06 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:09:06 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:09:06 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:09:06 - [TEST_STEP][PASSED] - the shopping list is empty: the shopping list is empty
+
+06-12-2026T20:09:06 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:09:07 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:07 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/div_Empty shopping list' is visible
+
+06-12-2026T20:09:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Close shopping list' is clicked on
+
+06-12-2026T20:09:08 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/section_Shopping list' located by 'By.cssSelector: [data-testid='shopping-list-screen']' is not present after '10' second(s)
+
+06-12-2026T20:09:08 - [MESSAGE][PASSED] - the shopping list is empty
+
+06-12-2026T20:09:08 - [TEST_STEP][PASSED] - I tap the shopping list button in the header: I tap the shopping list button in the header
+
+06-12-2026T20:09:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:09:09 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:09 - [MESSAGE][PASSED] - I tap the shopping list button in the header
+
+06-12-2026T20:09:09 - [TEST_STEP][PASSED] - I insert "Eggs" in the "Item name" field: I insert "Eggs" in the "Item name" field
+
+06-12-2026T20:09:09 - [MESSAGE][PASSED] - Object 'item-name-input' is visible
+
+06-12-2026T20:09:09 - [MESSAGE][PASSED] - Text 'Eggs' is set on object 'item-name-input'
+
+06-12-2026T20:09:09 - [MESSAGE][PASSED] - I insert "Eggs" in the "Item name" field
+
+06-12-2026T20:09:09 - [TEST_STEP][PASSED] - I tap the "Add" button: I tap the "Add" button
+
+06-12-2026T20:09:10 - [MESSAGE][PASSED] - Object 'add-button' is clickable
+
+06-12-2026T20:09:10 - [MESSAGE][PASSED] - Object: 'add-button' is clicked on
+
+06-12-2026T20:09:10 - [MESSAGE][PASSED] - I tap the "Add" button
+
+06-12-2026T20:09:10 - [TEST_STEP][PASSED] - I see "Eggs" in the shopping list: I see "Eggs" in the shopping list
+
+06-12-2026T20:09:10 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:09:10 - [MESSAGE][PASSED] - I see "Eggs" in the shopping list
+
+06-12-2026T20:09:10 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:09:11 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:09:11 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:09:11 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Scan a product from the shopping list: SCENARIO Scan a product from the shopping list
+
+06-12-2026T20:09:11 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:09:11 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:09:11 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:09:11 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:09:11 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:09:12 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:09:12 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:09:12 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:09:13 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:09:13 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:09:13 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:09:14 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:09:14 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:09:15 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:09:15 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:09:15 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:09:16 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:09:16 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:09:16 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:09:17 - [TEST_STEP][PASSED] - camera access is allowed: camera access is allowed
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - Execute JavaScript '
+			const canvas = document.createElement('canvas')
+			canvas.width = 640
+			canvas.height = 360
+			const context = canvas.getContext('2d')
+			window.fakeCamera = { barcode: null }
+			setInterval(() => {
+				context.fillStyle = 'white'
+				context.fillRect(0, 0, canvas.width, canvas.height)
+				const barcode = window.fakeCamera.barcode
+				if (barcode) {
+					context.drawImage(barcode, (canvas.width - barcode.width) / 2, (canvas.height - barcode.height) / 2)
+				}
+			}, 100)
+			navigator.mediaDevices.getUserMedia = () => Promise.resolve(canvas.captureStream(10))' successfully
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - camera access is allowed
+
+06-12-2026T20:09:17 - [TEST_STEP][PASSED] - the shopping list contains the item "Nutella": the shopping list contains the item "Nutella"
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:09:17 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:18 - [MESSAGE][PASSED] - Text 'Nutella' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:09:18 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:09:19 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:09:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Close shopping list' is clicked on
+
+06-12-2026T20:09:19 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/section_Shopping list' located by 'By.cssSelector: [data-testid='shopping-list-screen']' is not present after '10' second(s)
+
+06-12-2026T20:09:19 - [MESSAGE][PASSED] - the shopping list contains the item "Nutella"
+
+06-12-2026T20:09:19 - [TEST_STEP][PASSED] - I tap the shopping list button in the header: I tap the shopping list button in the header
+
+06-12-2026T20:09:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:09:20 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:20 - [MESSAGE][PASSED] - I tap the shopping list button in the header
+
+06-12-2026T20:09:20 - [TEST_STEP][PASSED] - I tap the scan button of the item "Nutella": I tap the scan button of the item "Nutella"
+
+06-12-2026T20:09:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Item scan' is clicked on
+
+06-12-2026T20:09:21 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/div_Scanner' is visible
+
+06-12-2026T20:09:21 - [MESSAGE][PASSED] - I tap the scan button of the item "Nutella"
+
+06-12-2026T20:09:21 - [TEST_STEP][PASSED] - I scan the barcode "3017620422003": I scan the barcode "3017620422003"
+
+06-12-2026T20:09:21 - [MESSAGE][PASSED] - Object '[data-testid='barcode-scanner-preview']' is visible
+
+06-12-2026T20:09:21 - [MESSAGE][PASSED] - Execute JavaScript '
+			const image = new Image()
+			image.onload = () => { window.fakeCamera.barcode = image }
+			image.src = 'data:image/png;base64,' + arguments[0]' successfully
+
+06-12-2026T20:09:21 - [MESSAGE][PASSED] - I scan the barcode "3017620422003"
+
+06-12-2026T20:09:21 - [TEST_STEP][PASSED] - I see the scan notification "Nutella scanned": I see the scan notification "Nutella scanned"
+
+06-12-2026T20:09:22 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/p_Scan message' is visible
+
+06-12-2026T20:09:22 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_GroceryShoppingList/p_Scan message' is: 'Nutella scanned'
+
+06-12-2026T20:09:22 - [MESSAGE][PASSED] - Actual object 'Nutella scanned' and expected object 'Nutella scanned' are equal
+
+06-12-2026T20:09:22 - [MESSAGE][PASSED] - I see the scan notification "Nutella scanned"
+
+06-12-2026T20:09:22 - [TEST_STEP][PASSED] - I see the item "Nutella" checked: I see the item "Nutella" checked
+
+06-12-2026T20:09:23 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/input_Item checkbox' is checked
+
+06-12-2026T20:09:23 - [MESSAGE][PASSED] - I see the item "Nutella" checked
+
+06-12-2026T20:09:23 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:09:23 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:09:23 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:09:23 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Move scanned and checked items to the pantry: SCENARIO Move scanned and checked items to the pantry
+
+06-12-2026T20:09:23 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:09:23 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:09:23 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:09:23 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:09:24 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:09:24 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:09:24 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:09:24 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:09:25 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:09:25 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:09:26 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:09:26 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:09:27 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:09:27 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:09:27 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:09:28 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:09:28 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:09:28 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:09:29 - [TEST_STEP][PASSED] - camera access is allowed: camera access is allowed
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - Execute JavaScript '
+			const canvas = document.createElement('canvas')
+			canvas.width = 640
+			canvas.height = 360
+			const context = canvas.getContext('2d')
+			window.fakeCamera = { barcode: null }
+			setInterval(() => {
+				context.fillStyle = 'white'
+				context.fillRect(0, 0, canvas.width, canvas.height)
+				const barcode = window.fakeCamera.barcode
+				if (barcode) {
+					context.drawImage(barcode, (canvas.width - barcode.width) / 2, (canvas.height - barcode.height) / 2)
+				}
+			}, 100)
+			navigator.mediaDevices.getUserMedia = () => Promise.resolve(canvas.captureStream(10))' successfully
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - camera access is allowed
+
+06-12-2026T20:09:29 - [TEST_STEP][PASSED] - the shopping list contains the items "Eggs" and "Nutella": the shopping list contains the items "Eggs" and "Nutella"
+
+06-12-2026T20:09:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:09:30 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:30 - [MESSAGE][PASSED] - Text 'Eggs' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:09:31 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:09:31 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:09:32 - [MESSAGE][PASSED] - Text 'Nutella' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:09:32 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:09:32 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:09:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Close shopping list' is clicked on
+
+06-12-2026T20:09:33 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/section_Shopping list' located by 'By.cssSelector: [data-testid='shopping-list-screen']' is not present after '10' second(s)
+
+06-12-2026T20:09:33 - [MESSAGE][PASSED] - the shopping list contains the items "Eggs" and "Nutella"
+
+06-12-2026T20:09:33 - [TEST_STEP][PASSED] - I tap the shopping list button in the header: I tap the shopping list button in the header
+
+06-12-2026T20:09:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:09:34 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:09:34 - [MESSAGE][PASSED] - I tap the shopping list button in the header
+
+06-12-2026T20:09:34 - [TEST_STEP][PASSED] - I tap the scan button of the item "Nutella": I tap the scan button of the item "Nutella"
+
+06-12-2026T20:09:34 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Item scan' is clicked on
+
+06-12-2026T20:09:35 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/div_Scanner' is visible
+
+06-12-2026T20:09:35 - [MESSAGE][PASSED] - I tap the scan button of the item "Nutella"
+
+06-12-2026T20:09:35 - [TEST_STEP][PASSED] - I scan the barcode "3017620422003": I scan the barcode "3017620422003"
+
+06-12-2026T20:09:35 - [MESSAGE][PASSED] - Object '[data-testid='barcode-scanner-preview']' is visible
+
+06-12-2026T20:09:35 - [MESSAGE][PASSED] - Execute JavaScript '
+			const image = new Image()
+			image.onload = () => { window.fakeCamera.barcode = image }
+			image.src = 'data:image/png;base64,' + arguments[0]' successfully
+
+06-12-2026T20:09:35 - [MESSAGE][PASSED] - I scan the barcode "3017620422003"
+
+06-12-2026T20:09:35 - [TEST_STEP][PASSED] - I check the item "Eggs": I check the item "Eggs"
+
+06-12-2026T20:09:36 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/input_Item checkbox' is checked
+
+06-12-2026T20:09:36 - [MESSAGE][PASSED] - I check the item "Eggs"
+
+06-12-2026T20:09:36 - [TEST_STEP][PASSED] - I tap the "Move to pantry" button: I tap the "Move to pantry" button
+
+06-12-2026T20:09:36 - [MESSAGE][PASSED] - Object 'move-to-pantry-button' is clickable
+
+06-12-2026T20:09:37 - [MESSAGE][PASSED] - Object: 'move-to-pantry-button' is clicked on
+
+06-12-2026T20:09:37 - [MESSAGE][PASSED] - I tap the "Move to pantry" button
+
+06-12-2026T20:09:37 - [TEST_STEP][PASSED] - I see the quantity "400" "g" filled in for "Nutella": I see the quantity "400" "g" filled in for "Nutella"
+
+06-12-2026T20:09:37 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Move to pantry' is visible
+
+06-12-2026T20:09:37 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/input_Quantity' has attribute 'value' with value '400'
+
+06-12-2026T20:09:38 - [MESSAGE][PASSED] - All options with label 'g' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Unit' 
+
+06-12-2026T20:09:38 - [MESSAGE][PASSED] - I see the quantity "400" "g" filled in for "Nutella"
+
+06-12-2026T20:09:38 - [TEST_STEP][PASSED] - I create the category "Spreads" for "Nutella": I create the category "Spreads" for "Nutella"
+
+06-12-2026T20:09:39 - [MESSAGE][PASSED] - All options with label '+ Create new category' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Category' 
+
+06-12-2026T20:09:40 - [MESSAGE][PASSED] - Text 'Spreads' is set on object 'Object Repository/Page_GroceryShoppingList/input_New category'
+
+06-12-2026T20:09:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add category' is clicked on
+
+06-12-2026T20:09:41 - [MESSAGE][PASSED] - All options with label 'Spreads' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Category' 
+
+06-12-2026T20:09:41 - [MESSAGE][PASSED] - I create the category "Spreads" for "Nutella"
+
+06-12-2026T20:09:41 - [TEST_STEP][PASSED] - I set "Nutella" to the expiration date "31/12/2026": I set "Nutella" to the expiration date "31/12/2026"
+
+06-12-2026T20:09:42 - [MESSAGE][PASSED] - Text '31122026' is set on object 'Object Repository/Page_GroceryShoppingList/input_Expiration date'
+
+06-12-2026T20:09:42 - [MESSAGE][PASSED] - I set "Nutella" to the expiration date "31/12/2026"
+
+06-12-2026T20:09:42 - [TEST_STEP][PASSED] - I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026": I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+
+06-12-2026T20:09:42 - [MESSAGE][PASSED] - All options with label 'Dairy' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Category' 
+
+06-12-2026T20:09:43 - [MESSAGE][PASSED] - Text '12' is set on object 'Object Repository/Page_GroceryShoppingList/input_Quantity'
+
+06-12-2026T20:09:43 - [MESSAGE][PASSED] - All options with label 'Units' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Unit' 
+
+06-12-2026T20:09:44 - [MESSAGE][PASSED] - Text '30112026' is set on object 'Object Repository/Page_GroceryShoppingList/input_Expiration date'
+
+06-12-2026T20:09:44 - [MESSAGE][PASSED] - I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+
+06-12-2026T20:09:44 - [TEST_STEP][PASSED] - I tap the "Confirm" button: I tap the "Confirm" button
+
+06-12-2026T20:09:44 - [MESSAGE][PASSED] - Object 'confirm-button' is clickable
+
+06-12-2026T20:09:44 - [MESSAGE][PASSED] - Object: 'confirm-button' is clicked on
+
+06-12-2026T20:09:44 - [MESSAGE][PASSED] - I tap the "Confirm" button
+
+06-12-2026T20:09:44 - [TEST_STEP][PASSED] - I see "Nutella" in the pantry: I see "Nutella" in the pantry
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - Object 'pantry-item-Nutella' is visible
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - I see "Nutella" in the pantry
+
+06-12-2026T20:09:45 - [TEST_STEP][PASSED] - I see "Eggs" in the pantry: I see "Eggs" in the pantry
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - Object 'pantry-item-Eggs' is visible
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - I see "Eggs" in the pantry
+
+06-12-2026T20:09:45 - [TEST_STEP][PASSED] - I see the "Spreads" category in the pantry filters: I see the "Spreads" category in the pantry filters
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - Found web elements by test object Object Repository/Page_GroceryShoppingList/button_Pantry category filter
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - Actual object 'true' and expected object 'true' are equal
+
+06-12-2026T20:09:45 - [MESSAGE][PASSED] - I see the "Spreads" category in the pantry filters
+
+06-12-2026T20:09:45 - [TEST_STEP][PASSED] - I do not see "Nutella" in the shopping list: I do not see "Nutella" in the shopping list
+
+06-12-2026T20:09:46 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/label_Item' located by 'By.cssSelector: [data-testid='shopping-list-item-Nutella']' is not present after '10' second(s)
+
+06-12-2026T20:09:46 - [MESSAGE][PASSED] - I do not see "Nutella" in the shopping list
+
+06-12-2026T20:09:46 - [TEST_STEP][PASSED] - I do not see "Eggs" in the shopping list: I do not see "Eggs" in the shopping list
+
+06-12-2026T20:09:46 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/label_Item' located by 'By.cssSelector: [data-testid='shopping-list-item-Eggs']' is not present after '10' second(s)
+
+06-12-2026T20:09:46 - [MESSAGE][PASSED] - I do not see "Eggs" in the shopping list
+
+06-12-2026T20:09:46 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:09:58 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:09:58 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:09:58 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Transfer the checked items to the pantry: SCENARIO Transfer the checked items to the pantry
+
+06-12-2026T20:09:58 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:09:58 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:09:58 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:09:58 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:09:59 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:09:59 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:09:59 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:09:59 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:10:00 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:10:00 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:10:00 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:10:01 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:10:01 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:10:02 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:10:02 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:10:02 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:10:03 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:10:03 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:10:04 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:10:04 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:10:04 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:10:04 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:10:04 - [TEST_STEP][PASSED] - the shopping list contains the items "Eggs" and "Butter": the shopping list contains the items "Eggs" and "Butter"
+
+06-12-2026T20:10:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:10:05 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:10:05 - [MESSAGE][PASSED] - Text 'Eggs' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:10:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:10:06 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:10:06 - [MESSAGE][PASSED] - Text 'Butter' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:10:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:10:07 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:10:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Close shopping list' is clicked on
+
+06-12-2026T20:10:08 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/section_Shopping list' located by 'By.cssSelector: [data-testid='shopping-list-screen']' is not present after '10' second(s)
+
+06-12-2026T20:10:08 - [MESSAGE][PASSED] - the shopping list contains the items "Eggs" and "Butter"
+
+06-12-2026T20:10:08 - [TEST_STEP][PASSED] - I tap the shopping list button in the header: I tap the shopping list button in the header
+
+06-12-2026T20:10:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:10:09 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:10:09 - [MESSAGE][PASSED] - I tap the shopping list button in the header
+
+06-12-2026T20:10:09 - [TEST_STEP][PASSED] - I check the item "Eggs": I check the item "Eggs"
+
+06-12-2026T20:10:09 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/input_Item checkbox' is checked
+
+06-12-2026T20:10:09 - [MESSAGE][PASSED] - I check the item "Eggs"
+
+06-12-2026T20:10:09 - [TEST_STEP][PASSED] - I check the item "Butter": I check the item "Butter"
+
+06-12-2026T20:10:09 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/input_Item checkbox' is checked
+
+06-12-2026T20:10:09 - [MESSAGE][PASSED] - I check the item "Butter"
+
+06-12-2026T20:10:09 - [TEST_STEP][PASSED] - I tap the "Move to pantry" button: I tap the "Move to pantry" button
+
+06-12-2026T20:10:10 - [MESSAGE][PASSED] - Object 'move-to-pantry-button' is clickable
+
+06-12-2026T20:10:10 - [MESSAGE][PASSED] - Object: 'move-to-pantry-button' is clicked on
+
+06-12-2026T20:10:10 - [MESSAGE][PASSED] - I tap the "Move to pantry" button
+
+06-12-2026T20:10:10 - [TEST_STEP][PASSED] - I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026": I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+
+06-12-2026T20:10:11 - [MESSAGE][PASSED] - All options with label 'Dairy' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Category' 
+
+06-12-2026T20:10:11 - [MESSAGE][PASSED] - Text '12' is set on object 'Object Repository/Page_GroceryShoppingList/input_Quantity'
+
+06-12-2026T20:10:12 - [MESSAGE][PASSED] - All options with label 'Units' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Unit' 
+
+06-12-2026T20:10:12 - [MESSAGE][PASSED] - Text '30112026' is set on object 'Object Repository/Page_GroceryShoppingList/input_Expiration date'
+
+06-12-2026T20:10:12 - [MESSAGE][PASSED] - I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+
+06-12-2026T20:10:12 - [TEST_STEP][PASSED] - I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026": I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026"
+
+06-12-2026T20:10:13 - [MESSAGE][PASSED] - All options with label 'Dairy' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Category' 
+
+06-12-2026T20:10:14 - [MESSAGE][PASSED] - Text '250' is set on object 'Object Repository/Page_GroceryShoppingList/input_Quantity'
+
+06-12-2026T20:10:14 - [MESSAGE][PASSED] - All options with label 'g' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Unit' 
+
+06-12-2026T20:10:15 - [MESSAGE][PASSED] - Text '15122026' is set on object 'Object Repository/Page_GroceryShoppingList/input_Expiration date'
+
+06-12-2026T20:10:15 - [MESSAGE][PASSED] - I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026"
+
+06-12-2026T20:10:15 - [TEST_STEP][PASSED] - I tap the "Confirm" button: I tap the "Confirm" button
+
+06-12-2026T20:10:15 - [MESSAGE][PASSED] - Object 'confirm-button' is clickable
+
+06-12-2026T20:10:15 - [MESSAGE][PASSED] - Object: 'confirm-button' is clicked on
+
+06-12-2026T20:10:15 - [MESSAGE][PASSED] - I tap the "Confirm" button
+
+06-12-2026T20:10:15 - [TEST_STEP][PASSED] - I see "Eggs" in the pantry: I see "Eggs" in the pantry
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - Object 'pantry-item-Eggs' is visible
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - I see "Eggs" in the pantry
+
+06-12-2026T20:10:16 - [TEST_STEP][PASSED] - I see "Butter" in the pantry: I see "Butter" in the pantry
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - Object 'pantry-item-Butter' is visible
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - I see "Butter" in the pantry
+
+06-12-2026T20:10:16 - [TEST_STEP][PASSED] - I do not see "Eggs" in the shopping list: I do not see "Eggs" in the shopping list
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/label_Item' located by 'By.cssSelector: [data-testid='shopping-list-item-Eggs']' is not present after '10' second(s)
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - I do not see "Eggs" in the shopping list
+
+06-12-2026T20:10:16 - [TEST_STEP][PASSED] - I do not see "Butter" in the shopping list: I do not see "Butter" in the shopping list
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/label_Item' located by 'By.cssSelector: [data-testid='shopping-list-item-Butter']' is not present after '10' second(s)
+
+06-12-2026T20:10:16 - [MESSAGE][PASSED] - I do not see "Butter" in the shopping list
+
+06-12-2026T20:10:16 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:10:17 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:10:17 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:10:17 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Keep the unchecked items in the shopping list after the transfer: SCENARIO Keep the unchecked items in the shopping list after the transfer
+
+06-12-2026T20:10:17 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:10:17 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:10:17 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:10:17 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:10:18 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:10:18 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:10:18 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:10:18 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:10:19 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:10:19 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:10:19 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:10:20 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:10:20 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:10:21 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:10:21 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:10:21 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:10:22 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:10:22 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:10:23 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:10:23 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:10:23 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:10:23 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:10:23 - [TEST_STEP][PASSED] - the shopping list contains the items "Eggs" and "Butter": the shopping list contains the items "Eggs" and "Butter"
+
+06-12-2026T20:10:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:10:24 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:10:24 - [MESSAGE][PASSED] - Text 'Eggs' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:10:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:10:25 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:10:25 - [MESSAGE][PASSED] - Text 'Butter' is set on object 'Object Repository/Page_GroceryShoppingList/input_Item name'
+
+06-12-2026T20:10:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Add' is clicked on
+
+06-12-2026T20:10:26 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:10:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Close shopping list' is clicked on
+
+06-12-2026T20:10:27 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_GroceryShoppingList/section_Shopping list' located by 'By.cssSelector: [data-testid='shopping-list-screen']' is not present after '10' second(s)
+
+06-12-2026T20:10:27 - [MESSAGE][PASSED] - the shopping list contains the items "Eggs" and "Butter"
+
+06-12-2026T20:10:27 - [TEST_STEP][PASSED] - I tap the shopping list button in the header: I tap the shopping list button in the header
+
+06-12-2026T20:10:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_GroceryShoppingList/button_Shopping list' is clicked on
+
+06-12-2026T20:10:27 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/section_Shopping list' is visible
+
+06-12-2026T20:10:27 - [MESSAGE][PASSED] - I tap the shopping list button in the header
+
+06-12-2026T20:10:27 - [TEST_STEP][PASSED] - I check the item "Eggs": I check the item "Eggs"
+
+06-12-2026T20:10:28 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/input_Item checkbox' is checked
+
+06-12-2026T20:10:28 - [MESSAGE][PASSED] - I check the item "Eggs"
+
+06-12-2026T20:10:28 - [TEST_STEP][PASSED] - I tap the "Move to pantry" button: I tap the "Move to pantry" button
+
+06-12-2026T20:10:28 - [MESSAGE][PASSED] - Object 'move-to-pantry-button' is clickable
+
+06-12-2026T20:10:28 - [MESSAGE][PASSED] - Object: 'move-to-pantry-button' is clicked on
+
+06-12-2026T20:10:28 - [MESSAGE][PASSED] - I tap the "Move to pantry" button
+
+06-12-2026T20:10:28 - [TEST_STEP][PASSED] - I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026": I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+
+06-12-2026T20:10:29 - [MESSAGE][PASSED] - All options with label 'Dairy' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Category' 
+
+06-12-2026T20:10:30 - [MESSAGE][PASSED] - Text '12' is set on object 'Object Repository/Page_GroceryShoppingList/input_Quantity'
+
+06-12-2026T20:10:30 - [MESSAGE][PASSED] - All options with label 'Units' are selected in object 'Object Repository/Page_GroceryShoppingList/select_Unit' 
+
+06-12-2026T20:10:31 - [MESSAGE][PASSED] - Text '30112026' is set on object 'Object Repository/Page_GroceryShoppingList/input_Expiration date'
+
+06-12-2026T20:10:31 - [MESSAGE][PASSED] - I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+
+06-12-2026T20:10:31 - [TEST_STEP][PASSED] - I tap the "Confirm" button: I tap the "Confirm" button
+
+06-12-2026T20:10:31 - [MESSAGE][PASSED] - Object 'confirm-button' is clickable
+
+06-12-2026T20:10:31 - [MESSAGE][PASSED] - Object: 'confirm-button' is clicked on
+
+06-12-2026T20:10:31 - [MESSAGE][PASSED] - I tap the "Confirm" button
+
+06-12-2026T20:10:31 - [TEST_STEP][PASSED] - I see "Butter" in the shopping list: I see "Butter" in the shopping list
+
+06-12-2026T20:10:32 - [MESSAGE][PASSED] - Object 'Object Repository/Page_GroceryShoppingList/label_Item' is visible
+
+06-12-2026T20:10:32 - [MESSAGE][PASSED] - I see "Butter" in the shopping list
+
+06-12-2026T20:10:32 - [TEST_STEP][PASSED] - I see "Eggs" in the pantry: Object 'pantry-item-Eggs' is visible
+
+06-12-2026T20:10:32 - [MESSAGE][PASSED] - Object 'pantry-item-Eggs' is visible
+
+06-12-2026T20:10:33 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:11:23 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:11:24 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:11:24 - [MESSAGE][PASSED] - Feature file: 'Include/features/GroceryShoppingList.feature' was passed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase" time="90.152" classname="Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase" status="PASSED">
+         <system-out><![CDATA[06-12-2026T20:11:24 - [TEST_CASE][PASSED] - Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase: Feature file: 'Include/features/RecipeDiscoveryandPantryOverlap.feature' was passed
+
+06-12-2026T20:11:24 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+06-12-2026T20:11:24 - [TEST_STEP][PASSED] - GLUE = ["stepDefinitions"]: null
+
+06-12-2026T20:11:24 - [TEST_STEP][PASSED] - setWebDriverPreferencesProperty("args", ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"]): null
+
+06-12-2026T20:11:24 - [TEST_STEP][PASSED] - runFeatureFile("Include/features/RecipeDiscoveryandPantryOverlap.feature"): SCENARIO Prioritize recipes that use expiring ingredients
+
+06-12-2026T20:11:24 - [MESSAGE][INFO] - Starting run keyword runFeatureFile: 'Include/features/RecipeDiscoveryandPantryOverlap.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261206_200619/test_suites/20261206_200619/cucumber_report/1796587884984'...
+
+06-12-2026T20:11:25 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Search recipes using pantry ingredients: SCENARIO Search recipes using pantry ingredients
+
+06-12-2026T20:11:25 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:11:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:11:25 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:11:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:11:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:11:26 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:11:26 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:11:26 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:11:27 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:11:27 - [MESSAGE][PASSED] - Object: 'get-started-button' is clicked on
+
+06-12-2026T20:11:28 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:11:28 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:11:29 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:11:29 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:11:29 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:11:30 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:11:30 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:11:30 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:11:31 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:11:31 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:11:31 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:11:31 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:11:31 - [TEST_STEP][PASSED] - the pantry contains "Fettuccine" and "Parmesan": the pantry contains "Fettuccine" and "Parmesan"
+
+06-12-2026T20:11:31 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:11:32 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:11:32 - [MESSAGE][PASSED] - Text 'Fettuccine' is set on object 'item-name-input'
+
+06-12-2026T20:11:33 - [MESSAGE][PASSED] - All options with value 'Vegetables' are selected in object 'category-select' 
+
+06-12-2026T20:11:34 - [MESSAGE][PASSED] - Text '1' is set on object 'quantity-input'
+
+06-12-2026T20:11:34 - [MESSAGE][PASSED] - All options with value 'units' are selected in object 'unit-select' 
+
+06-12-2026T20:11:35 - [MESSAGE][PASSED] - Text '05012027' is set on object 'expiration-date-input'
+
+06-12-2026T20:11:35 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:11:36 - [MESSAGE][PASSED] - Object 'pantry-item-Fettuccine' is visible
+
+06-12-2026T20:11:36 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:11:36 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:11:37 - [MESSAGE][PASSED] - Text 'Parmesan' is set on object 'item-name-input'
+
+06-12-2026T20:11:37 - [MESSAGE][PASSED] - All options with value 'Vegetables' are selected in object 'category-select' 
+
+06-12-2026T20:11:38 - [MESSAGE][PASSED] - Text '1' is set on object 'quantity-input'
+
+06-12-2026T20:11:38 - [MESSAGE][PASSED] - All options with value 'units' are selected in object 'unit-select' 
+
+06-12-2026T20:11:39 - [MESSAGE][PASSED] - Text '05012027' is set on object 'expiration-date-input'
+
+06-12-2026T20:11:40 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:11:40 - [MESSAGE][PASSED] - Object 'pantry-item-Parmesan' is visible
+
+06-12-2026T20:11:40 - [MESSAGE][PASSED] - the pantry contains "Fettuccine" and "Parmesan"
+
+06-12-2026T20:11:40 - [TEST_STEP][PASSED] - I open the recipe discovery page: I open the recipe discovery page
+
+06-12-2026T20:11:41 - [MESSAGE][PASSED] - Found web elements by test object Object Repository/Page_RecipeDiscovery/a_Recipes nav
+
+06-12-2026T20:11:41 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click()' successfully
+
+06-12-2026T20:11:41 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/div_Recipe discovery' is visible
+
+06-12-2026T20:11:41 - [MESSAGE][PASSED] - I open the recipe discovery page
+
+06-12-2026T20:11:41 - [TEST_STEP][PASSED] - I tap the search recipes button: I tap the search recipes button
+
+06-12-2026T20:11:41 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/button_Search recipes' is clickable
+
+06-12-2026T20:11:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_RecipeDiscovery/button_Search recipes' is clicked on
+
+06-12-2026T20:11:43 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/section_Search results' is visible
+
+06-12-2026T20:11:43 - [MESSAGE][PASSED] - I tap the search recipes button
+
+06-12-2026T20:11:43 - [TEST_STEP][PASSED] - I see a list of matching recipes: I see a list of matching recipes
+
+06-12-2026T20:11:43 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/section_Search results' is visible
+
+06-12-2026T20:11:43 - [MESSAGE][PASSED] - Found web elements by test object recipe-card
+
+06-12-2026T20:11:43 - [MESSAGE][PASSED] - I see a list of matching recipes
+
+06-12-2026T20:11:43 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:11:44 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:11:44 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:11:44 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Show missing ingredients and pantry overlap: SCENARIO Show missing ingredients and pantry overlap
+
+06-12-2026T20:11:44 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:11:44 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:11:44 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:11:44 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:11:45 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:11:45 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:11:45 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:11:46 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:11:48 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:11:51 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:11:51 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:11:52 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:11:52 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:11:52 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:11:53 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:11:53 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:11:53 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:11:54 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:11:54 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:11:54 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:11:54 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:11:54 - [TEST_STEP][PASSED] - the pantry contains "Fettuccine": the pantry contains "Fettuccine"
+
+06-12-2026T20:11:54 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:11:55 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:11:55 - [MESSAGE][PASSED] - Text 'Fettuccine' is set on object 'item-name-input'
+
+06-12-2026T20:11:56 - [MESSAGE][PASSED] - All options with value 'Vegetables' are selected in object 'category-select' 
+
+06-12-2026T20:11:56 - [MESSAGE][PASSED] - Text '1' is set on object 'quantity-input'
+
+06-12-2026T20:11:57 - [MESSAGE][PASSED] - All options with value 'units' are selected in object 'unit-select' 
+
+06-12-2026T20:11:57 - [MESSAGE][PASSED] - Text '05012027' is set on object 'expiration-date-input'
+
+06-12-2026T20:11:58 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:11:58 - [MESSAGE][PASSED] - Object 'pantry-item-Fettuccine' is visible
+
+06-12-2026T20:11:59 - [MESSAGE][PASSED] - the pantry contains "Fettuccine"
+
+06-12-2026T20:11:59 - [TEST_STEP][PASSED] - I search for recipes: I search for recipes
+
+06-12-2026T20:11:59 - [MESSAGE][PASSED] - Found web elements by test object Object Repository/Page_RecipeDiscovery/a_Recipes nav
+
+06-12-2026T20:11:59 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].click()' successfully
+
+06-12-2026T20:11:59 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/div_Recipe discovery' is visible
+
+06-12-2026T20:12:00 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/button_Search recipes' is clickable
+
+06-12-2026T20:12:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_RecipeDiscovery/button_Search recipes' is clicked on
+
+06-12-2026T20:12:01 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/section_Search results' is visible
+
+06-12-2026T20:12:01 - [MESSAGE][PASSED] - I search for recipes
+
+06-12-2026T20:12:01 - [TEST_STEP][PASSED] - I open the recipe "Fettuccine Alfredo": I open the recipe "Fettuccine Alfredo"
+
+06-12-2026T20:12:01 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/button_Recipe card title' is clickable
+
+06-12-2026T20:12:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_RecipeDiscovery/button_Recipe card title' is clicked on
+
+06-12-2026T20:12:02 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/section_Recipe detail' is visible
+
+06-12-2026T20:12:02 - [MESSAGE][PASSED] - I open the recipe "Fettuccine Alfredo"
+
+06-12-2026T20:12:02 - [TEST_STEP][PASSED] - I see the available ingredients: I see the available ingredients
+
+06-12-2026T20:12:02 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/section_Available ingredients' is visible
+
+06-12-2026T20:12:03 - [MESSAGE][PASSED] - Found web elements by test object Object Repository/Page_RecipeDiscovery/section_Available ingredients
+
+06-12-2026T20:12:03 - [MESSAGE][PASSED] - I see the available ingredients
+
+06-12-2026T20:12:03 - [TEST_STEP][PASSED] - I see the missing ingredients: I see the missing ingredients
+
+06-12-2026T20:12:03 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/section_Missing ingredients' is visible
+
+06-12-2026T20:12:03 - [MESSAGE][PASSED] - Found web elements by test object Object Repository/Page_RecipeDiscovery/section_Missing ingredients
+
+06-12-2026T20:12:04 - [MESSAGE][PASSED] - I see the missing ingredients
+
+06-12-2026T20:12:04 - [TEST_STEP][PASSED] - I see the ingredient overlap percentage: I see the ingredient overlap percentage
+
+06-12-2026T20:12:04 - [MESSAGE][PASSED] - Object 'Object Repository/Page_RecipeDiscovery/p_Overlap percentage' is visible
+
+06-12-2026T20:12:04 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_RecipeDiscovery/p_Overlap percentage' is: '17%'
+
+06-12-2026T20:12:04 - [MESSAGE][PASSED] - I see the ingredient overlap percentage
+
+06-12-2026T20:12:04 - [TEST_STEP][PASSED] - I close the AUT: I close the AUT
+
+06-12-2026T20:12:18 - [MESSAGE][PASSED] - Browser is closed
+
+06-12-2026T20:12:18 - [MESSAGE][PASSED] - I close the AUT
+
+06-12-2026T20:12:18 - [TEST_CASE][PASSED] - Start Test Case : SCENARIO Prioritize recipes that use expiring ingredients: I close the AUT
+
+06-12-2026T20:12:18 - [TEST_STEP][PASSED] - I have completed the onboarding: I have completed the onboarding
+
+06-12-2026T20:12:18 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+06-12-2026T20:12:18 - [MESSAGE][INFO] - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+
+06-12-2026T20:12:18 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-12-2026T20:12:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+06-12-2026T20:12:20 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/' successfully
+
+06-12-2026T20:12:20 - [MESSAGE][PASSED] - Execute JavaScript 'window.localStorage.clear()' successfully
+
+06-12-2026T20:12:20 - [MESSAGE][PASSED] - Refresh successfully
+
+06-12-2026T20:12:21 - [MESSAGE][PASSED] - Object 'get-started-button' is clickable
+
+06-12-2026T20:12:26 - [MESSAGE][PASSED] - Object 'profile-name-input' is visible
+
+06-12-2026T20:12:27 - [MESSAGE][PASSED] - Text 'Family' is set on object 'profile-name-input'
+
+06-12-2026T20:12:27 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:12:27 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:12:28 - [MESSAGE][PASSED] - Object 'next-button' is clickable
+
+06-12-2026T20:12:28 - [MESSAGE][PASSED] - Object: 'next-button' is clicked on
+
+06-12-2026T20:12:29 - [MESSAGE][PASSED] - Object 'finish-setup-button' is clickable
+
+06-12-2026T20:12:29 - [MESSAGE][PASSED] - Object: 'finish-setup-button' is clicked on
+
+06-12-2026T20:12:29 - [MESSAGE][PASSED] - Object 'pantry-title' is visible
+
+06-12-2026T20:12:30 - [MESSAGE][PASSED] - Text of object 'pantry-title' is: 'My Pantry'
+
+06-12-2026T20:12:30 - [MESSAGE][PASSED] - Actual object 'My Pantry' and expected object 'My Pantry' are equal
+
+06-12-2026T20:12:30 - [MESSAGE][PASSED] - I have completed the onboarding
+
+06-12-2026T20:12:30 - [TEST_STEP][PASSED] - the pantry contains "Milk" expiring within 48 hours: Object 'pantry-item-Milk' is visible
+
+06-12-2026T20:12:30 - [MESSAGE][PASSED] - Object 'add-item-button' is clickable
+
+06-12-2026T20:12:30 - [MESSAGE][PASSED] - Object: 'add-item-button' is clicked on
+
+06-12-2026T20:12:31 - [MESSAGE][PASSED] - Text 'Milk' is set on object 'item-name-input'
+
+06-12-2026T20:12:31 - [MESSAGE][PASSED] - All options with value 'Vegetables' are selected in object 'category-select' 
+
+06-12-2026T20:12:32 - [MESSAGE][PASSED] - Text '1' is set on object 'quantity-input'
+
+06-12-2026T20:12:32 - [MESSAGE][PASSED] - All options with value 'units' are selected in object 'unit-select' 
+
+06-12-2026T20:12:33 - [MESSAGE][PASSED] - Text '07122026' is set on object 'expiration-date-input'
+
+06-12-2026T20:12:33 - [MESSAGE][PASSED] - Object: 'save-item-button' is clicked on
+
+06-12-2026T20:12:34 - [MESSAGE][PASSED] - Object 'pantry-item-Milk' is visible
+
+06-12-2026T20:12:34 - [TEST_STEP][PASSED] - I search for recipes: null
+
+06-12-2026T20:12:54 - [MESSAGE][PASSED] - SCENARIO Prioritize recipes that use expiring ingredients]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[06-12-2026T20:06:22 - [TEST_SUITE][PASSED] - test_suites: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

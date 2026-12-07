@@ -69,4 +69,11 @@
       <testCaseId>Test Cases/US7MealCompletionandPantryDepletionFeatureCase</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
+   <testCaseLink>
+      <guid>91716639-fbcf-4207-9e7a-90b4a2509ad2</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/US10SettingsAndDataPortabilityFeatureCase</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
 </TestSuiteEntity>
