@@ -93,6 +93,8 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 
 	@When("I open the recipe {string}")
 	def openRecipe(String recipeName) {
+		// Typing the name keeps the recipe on the first page, whatever the order of the results.
+		WebUI.setText(object('input_Recipes search'), recipeName)
 		WebUI.waitForElementClickable(object('button_Recipe card title', recipeName), TIMEOUT)
 		WebUI.click(object('button_Recipe card title', recipeName))
 		WebUI.waitForElementVisible(object('section_Recipe detail', recipeName), TIMEOUT)
