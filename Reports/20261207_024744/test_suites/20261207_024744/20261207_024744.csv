@@ -1,0 +1,38 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+test_suites,Chrome 158.0.8127.108,OnboardingProfileCreation and DashboardFoodTracking,,07-12-2026 02:47:50,07-12-2026 03:00:24,"12m - 34,131s",PASSED
+,,,,,,,
+Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase,Chrome 158.0.8127.108,,,07-12-2026 02:47:50,07-12-2026 02:48:41,"50,688s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:47:50,07-12-2026 02:47:50,"0,056s",PASSED
+"runFeatureFile(""Include/features/OnboardingProfileCreationAndSwitching.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:47:50,07-12-2026 02:48:41,"50,560s",PASSED
+,,,,,,,
+Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase,Chrome 158.0.8127.108,,,07-12-2026 02:48:41,07-12-2026 02:49:19,"37,921s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:48:41,07-12-2026 02:48:41,"0,002s",PASSED
+"runFeatureFile(""Include/features/DashboardFoodTrackingAndPantryItems.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:48:41,07-12-2026 02:49:19,"37,862s",PASSED
+,,,,,,,
+Test Cases/ProductInsertionAndLookupFeatureCase,Chrome 158.0.8127.108,"Runs every scenario of the feature ""Product insertion and lookup"" (US-08): Include/features/ProcutInsertionAndLookup.feature",,07-12-2026 02:49:19,07-12-2026 02:50:25,"1m - 6,480s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:49:19,07-12-2026 02:49:19,"0,000s",PASSED
+"runFeatureFile(""Include/features/ProcutInsertionAndLookup.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:49:19,07-12-2026 02:50:25,"1m - 6,412s",PASSED
+,,,,,,,
+Test Cases/GroceryShoppingListFeatureCase,Chrome 158.0.8127.108,"Runs every scenario of the feature ""Grocery shopping list"" (US-09): Include/features/GroceryShoppingList.feature",,07-12-2026 02:50:25,07-12-2026 02:51:58,"1m - 32,793s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:50:25,07-12-2026 02:50:25,"0,000s",PASSED
+"runFeatureFile(""Include/features/GroceryShoppingList.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:50:25,07-12-2026 02:51:58,"1m - 32,740s",PASSED
+,,,,,,,
+Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase,Chrome 158.0.8127.108,,,07-12-2026 02:51:58,07-12-2026 02:52:49,"50,734s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:51:58,07-12-2026 02:51:58,"0,001s",PASSED
+"runFeatureFile(""Include/features/RecipeDiscoveryandPantryOverlap.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:51:58,07-12-2026 02:52:49,"50,618s",PASSED
+,,,,,,,
+Test Cases/US8RecipeBookAndCollectionsFeatureCase,Chrome 158.0.8127.108,,,07-12-2026 02:52:49,07-12-2026 02:54:52,"2m - 3,642s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:52:49,07-12-2026 02:52:49,"0,001s",PASSED
+"runFeatureFile(""Include/features/US8RecipeBookandCollections.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:52:49,07-12-2026 02:54:52,"2m - 3,553s",PASSED
+,,,,,,,
+Test Cases/US6CookModeFeatureCase,Chrome 158.0.8127.108,Runs every scenario of the Cook Mode feature (US-32).,,07-12-2026 02:54:52,07-12-2026 02:56:17,"1m - 24,911s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:54:52,07-12-2026 02:54:52,"0,001s",PASSED
+"runFeatureFile(""Include/features/US6CookMode.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:54:52,07-12-2026 02:56:17,"1m - 24,870s",PASSED
+,,,,,,,
+Test Cases/US7MealCompletionandPantryDepletionFeatureCase,Chrome 158.0.8127.108,Runs every scenario of the Meal Completion and Pantry Depletion feature (US-40).,,07-12-2026 02:56:17,07-12-2026 02:58:41,"2m - 24,194s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:56:17,07-12-2026 02:56:17,"0,001s",PASSED
+"runFeatureFile(""Include/features/US7MealCompletionandPantryDepletion.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:56:17,07-12-2026 02:58:41,"2m - 24,147s",PASSED
+,,,,,,,
+Test Cases/US10SettingsAndDataPortabilityFeatureCase,Chrome 158.0.8127.108,US10 / US-56 - Settings & Data Portability,,07-12-2026 02:58:41,07-12-2026 03:00:24,"1m - 42,462s",PASSED
+Start listener action : beforeTestCase,Chrome 158.0.8127.108,,,07-12-2026 02:58:41,07-12-2026 02:58:41,"0,001s",PASSED
+"runFeatureFile(""Include/features/US10SettingsAndDataPortability.feature"")",Chrome 158.0.8127.108,,,07-12-2026 02:58:41,07-12-2026 03:00:24,"1m - 42,398s",PASSED

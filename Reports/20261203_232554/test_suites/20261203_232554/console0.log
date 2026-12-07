@@ -1,0 +1,1049 @@
+2026-12-03 23:25:57.840 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: /Applications/Katalon Studio.app/Contents/Eclipse/configuration/org.eclipse.osgi/164/0/.cp/resources/logback/logback-execution.xml
+2026-12-03 23:25:57.843 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: /Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/config/log.properties
+2026-12-03 23:25:58.652 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/test_suites
+2026-12-03 23:25:58.720 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Leonardo Ferreira
+2026-12-03 23:25:58.721 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = PantryTests
+2026-12-03 23:25:58.721 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = leonardoferreira - leonardos-mbp
+2026-12-03 23:25:58.722 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2026-12-03 23:25:58.723 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.69
+2026-12-03 23:25:58.724 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.6.0
+2026-12-03 23:25:58.793 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:25:58.793 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase
+2026-12-03 23:25:58.861 DEBUG ngProfileCreationAndSwitchingFeatureCase - 1: runFeatureFile("Include/features/OnboardingProfileCreationAndSwitching.feature")
+2026-12-03 23:25:58.919 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/OnboardingProfileCreationAndSwitching.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340358910'...
+2026-12-03 23:25:59.504 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:25:59.505 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Set up the default profile on first launch
+2026-12-03 23:25:59.507 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I start the application for the first time
+2026-12-03 23:25:59.680 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:25:59.684 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:25:59.710 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:26:01.979 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 54b7551b783f895cf0f72e9a96f2dc5b
+2026-12-03 23:26:01.980 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:26:01.981 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:26:01.981 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:26:01.986 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:26:02.514 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I start the application for the first time
+2026-12-03 23:26:02.531 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Get started" button
+2026-12-03 23:26:03.326 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Get started" button
+2026-12-03 23:26:03.332 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Family" in the "Profile name" field
+2026-12-03 23:26:04.607 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Family" in the "Profile name" field
+2026-12-03 23:26:04.610 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the typical servings to 4
+2026-12-03 23:26:08.389 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the typical servings to 4
+2026-12-03 23:26:08.391 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Next" button
+2026-12-03 23:26:08.923 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Next" button
+2026-12-03 23:26:08.925 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Vegetarian" dietary lifestyle
+2026-12-03 23:26:09.896 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Vegetarian" dietary lifestyle
+2026-12-03 23:26:09.898 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Next" button
+2026-12-03 23:26:10.422 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Next" button
+2026-12-03 23:26:10.424 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Peanuts" allergy
+2026-12-03 23:26:11.379 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Peanuts" allergy
+2026-12-03 23:26:11.380 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I add "Mushrooms" to the excluded ingredients
+2026-12-03 23:26:13.178 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I add "Mushrooms" to the excluded ingredients
+2026-12-03 23:26:13.180 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Finish setup" button
+2026-12-03 23:26:13.706 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Finish setup" button
+2026-12-03 23:26:13.708 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the dashboard
+2026-12-03 23:26:14.485 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the dashboard
+2026-12-03 23:26:14.486 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Family" as the active profile
+2026-12-03 23:26:14.939 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Family" as the active profile
+2026-12-03 23:26:14.940 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:26:15.134 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:26:15.136 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Set up the default profile on first launch
+2026-12-03 23:26:15.137 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Set up the default profile on first launch
+2026-12-03 23:26:15.141 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:26:15.141 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Create a new profile from the dashboard
+2026-12-03 23:26:15.142 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding with the profile "Family"
+2026-12-03 23:26:15.143 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:26:15.144 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:26:15.145 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:26:16.298 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6769fd74f0057226b0a4a31f6da615f6
+2026-12-03 23:26:16.299 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:26:16.299 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:26:16.299 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:26:16.300 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:26:21.620 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding with the profile "Family"
+2026-12-03 23:26:21.621 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the profile switcher in the header
+2026-12-03 23:26:22.578 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the profile switcher in the header
+2026-12-03 23:26:22.580 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add new profile" button
+2026-12-03 23:26:23.141 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add new profile" button
+2026-12-03 23:26:23.143 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I complete the setup for the profile "Ana"
+2026-12-03 23:26:26.753 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I complete the setup for the profile "Ana"
+2026-12-03 23:26:26.754 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the profile switcher in the header
+2026-12-03 23:26:27.692 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the profile switcher in the header
+2026-12-03 23:26:27.693 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Ana" in the list of profiles
+2026-12-03 23:26:27.919 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Ana" in the list of profiles
+2026-12-03 23:26:27.921 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:26:28.067 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:26:28.069 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Create a new profile from the dashboard
+2026-12-03 23:26:28.070 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Create a new profile from the dashboard
+2026-12-03 23:26:28.072 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:26:28.072 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Switch the active profile from the header
+2026-12-03 23:26:28.073 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have the profiles "Family" and "Ana"
+2026-12-03 23:26:28.074 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:26:28.074 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:26:28.075 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:26:29.247 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 77a63c207e3255881409c09902bf395c
+2026-12-03 23:26:29.248 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:26:29.249 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:26:29.249 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:26:29.250 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:26:39.516 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have the profiles "Family" and "Ana"
+2026-12-03 23:26:39.517 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have the profile "Family" active
+2026-12-03 23:26:41.620 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have the profile "Family" active
+2026-12-03 23:26:41.621 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the profile switcher in the header
+2026-12-03 23:26:42.551 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the profile switcher in the header
+2026-12-03 23:26:42.552 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I choose the profile "Ana"
+2026-12-03 23:26:43.069 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I choose the profile "Ana"
+2026-12-03 23:26:43.070 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Ana" as the active profile
+2026-12-03 23:26:43.746 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Ana" as the active profile
+2026-12-03 23:26:43.747 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:26:44.034 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:26:44.036 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Switch the active profile from the header
+2026-12-03 23:26:44.037 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Switch the active profile from the header
+
+3 scenarios ([32m3 passed[39m)
+26 steps ([32m26 passed[39m)
+0m 44.710s
+2026-12-03 23:26:44.117 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/OnboardingProfileCreationAndSwitchingFeatureCase
+2026-12-03 23:26:44.123 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:26:44.123 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase
+2026-12-03 23:26:44.143 DEBUG ardFoodTrackingAndPantryItemsFeatureCase - 1: runFeatureFile("Include/features/DashboardFoodTrackingAndPantryItems.feature")
+2026-12-03 23:26:44.144 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/DashboardFoodTrackingAndPantryItems.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340404144'...
+2026-12-03 23:26:44.181 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:26:44.181 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Add an item to the pantry
+2026-12-03 23:26:44.182 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:26:44.187 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:26:44.187 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:26:44.188 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:26:45.331 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 7a6b08c0e9425731e459cff93d37204b
+2026-12-03 23:26:45.331 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:26:45.332 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:26:45.332 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:26:45.332 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:26:50.557 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:26:50.558 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry is empty
+2026-12-03 23:26:50.788 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry is empty
+2026-12-03 23:26:50.789 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:26:51.322 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:26:51.324 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Milk" in the "Item name" field
+2026-12-03 23:26:52.330 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Milk" in the "Item name" field
+2026-12-03 23:26:52.332 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Dairy" category
+2026-12-03 23:26:52.875 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Dairy" category
+2026-12-03 23:26:52.877 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "2" in the "Quantity" field
+2026-12-03 23:26:53.644 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "2" in the "Quantity" field
+2026-12-03 23:26:53.646 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "L" unit
+2026-12-03 23:26:54.151 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "L" unit
+2026-12-03 23:26:54.153 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the expiration date to "30/11/2026"
+2026-12-03 23:26:54.722 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the expiration date to "30/11/2026"
+2026-12-03 23:26:54.723 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save item" button
+2026-12-03 23:26:55.245 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save item" button
+2026-12-03 23:26:55.246 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Milk" in the pantry
+2026-12-03 23:26:55.975 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Milk" in the pantry
+2026-12-03 23:26:55.976 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:26:56.117 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:26:56.118 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Add an item to the pantry
+2026-12-03 23:26:56.119 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Add an item to the pantry
+2026-12-03 23:26:56.121 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:26:56.121 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Show items expiring within 48 hours in the alert tray
+2026-12-03 23:26:56.122 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:26:56.128 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:26:56.129 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:26:56.130 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:26:57.266 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8205b71cb0944174fb16ae3b53f7ad96
+2026-12-03 23:26:57.267 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:26:57.267 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:26:57.267 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:26:57.268 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:27:02.492 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:27:02.493 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry is empty
+2026-12-03 23:27:02.721 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry is empty
+2026-12-03 23:27:02.723 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I add the item "Spinach" expiring tomorrow
+2026-12-03 23:27:06.354 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I add the item "Spinach" expiring tomorrow
+2026-12-03 23:27:06.356 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Spinach" in the expiry alert tray
+2026-12-03 23:27:07.092 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Spinach" in the expiry alert tray
+2026-12-03 23:27:07.093 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Spinach" highlighted in the pantry
+2026-12-03 23:27:07.326 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Spinach" highlighted in the pantry
+2026-12-03 23:27:07.327 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:27:07.468 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:27:07.469 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Show items expiring within 48 hours in the alert tray
+2026-12-03 23:27:07.470 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Show items expiring within 48 hours in the alert tray
+2026-12-03 23:27:07.472 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:27:07.472 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Edit the quantity of a pantry item
+2026-12-03 23:27:07.472 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:27:07.473 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:27:07.474 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:27:07.474 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:27:08.554 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = dfcae4a4cda21de32d805d44f54c0897
+2026-12-03 23:27:08.555 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:27:08.555 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:27:08.555 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:27:08.555 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:27:13.728 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:27:13.729 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains the item "Milk" with the quantity "2"
+2026-12-03 23:27:17.927 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains the item "Milk" with the quantity "2"
+2026-12-03 23:27:17.928 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the item "Milk"
+2026-12-03 23:27:18.208 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the item "Milk"
+2026-12-03 23:27:18.209 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "1" in the "Quantity" field
+2026-12-03 23:27:19.207 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "1" in the "Quantity" field
+2026-12-03 23:27:19.209 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save changes" button
+2026-12-03 23:27:19.721 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save changes" button
+2026-12-03 23:27:19.724 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Milk" with the quantity "1" in the pantry
+2026-12-03 23:27:20.380 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Milk" with the quantity "1" in the pantry
+2026-12-03 23:27:20.381 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:27:20.528 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:27:20.529 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Edit the quantity of a pantry item
+2026-12-03 23:27:20.530 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Edit the quantity of a pantry item
+
+3 scenarios ([32m3 passed[39m)
+24 steps ([32m24 passed[39m)
+0m 36.378s
+2026-12-03 23:27:20.550 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/DashboardFoodTrackingAndPantryItemsFeatureCase
+2026-12-03 23:27:20.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:27:20.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/ProductInsertionAndLookupFeatureCase
+2026-12-03 23:27:20.569 DEBUG t.ProductInsertionAndLookupFeatureCase   - 1: runFeatureFile("Include/features/ProcutInsertionAndLookup.feature")
+2026-12-03 23:27:20.570 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/ProcutInsertionAndLookup.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340440570'...
+2026-12-03 23:27:20.598 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:27:20.598 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Auto-fill the item form from a scanned barcode
+2026-12-03 23:27:20.598 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:27:20.599 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:27:20.599 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:27:20.600 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:27:32.023 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f64c5b8afc63c8d319e60373bd2c4039
+2026-12-03 23:27:32.024 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:27:32.024 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:27:32.024 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:27:32.025 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:27:37.111 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:27:37.113 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-03 23:27:37.128 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-03 23:27:37.129 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:27:37.658 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:27:37.659 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-03 23:27:38.402 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-03 23:27:38.403 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-03 23:27:39.247 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-03 23:27:39.249 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Nutella" in the "Item name" field
+2026-12-03 23:27:40.316 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the "Item name" field
+2026-12-03 23:27:40.317 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "400" in the "Quantity" field
+2026-12-03 23:27:40.541 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "400" in the "Quantity" field
+2026-12-03 23:27:40.542 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "g" in the "Unit" field
+2026-12-03 23:27:40.765 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "g" in the "Unit" field
+2026-12-03 23:27:40.766 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:27:40.910 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:27:40.911 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Auto-fill the item form from a scanned barcode
+2026-12-03 23:27:40.912 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Auto-fill the item form from a scanned barcode
+2026-12-03 23:27:40.914 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:27:40.914 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Adjust the auto-filled data before saving the item
+2026-12-03 23:27:40.914 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:27:40.915 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:27:40.915 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:27:40.916 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:27:41.915 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 65804a02980f44ae520ffbddb32e3afa
+2026-12-03 23:27:41.916 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:27:41.916 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:27:41.916 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:27:41.916 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:27:46.931 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:27:46.932 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-03 23:27:46.938 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-03 23:27:46.939 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:27:47.465 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:27:47.467 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-03 23:27:48.200 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-03 23:27:48.202 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-03 23:27:48.876 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-03 23:27:48.877 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Chocolate spread" in the "Item name" field
+2026-12-03 23:27:50.498 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Chocolate spread" in the "Item name" field
+2026-12-03 23:27:50.499 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Sweets" category
+2026-12-03 23:27:50.998 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Sweets" category
+2026-12-03 23:27:51.000 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the expiration date to "30/11/2026"
+2026-12-03 23:27:51.542 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the expiration date to "30/11/2026"
+2026-12-03 23:27:51.543 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save item" button
+2026-12-03 23:27:52.064 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save item" button
+2026-12-03 23:27:52.065 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Chocolate spread" in the pantry
+2026-12-03 23:27:52.800 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Chocolate spread" in the pantry
+2026-12-03 23:27:52.801 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:27:52.947 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:27:52.948 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Adjust the auto-filled data before saving the item
+2026-12-03 23:27:52.949 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Adjust the auto-filled data before saving the item
+2026-12-03 23:27:52.950 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:27:52.950 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Offer the fallback options when camera access is denied
+2026-12-03 23:27:52.950 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:27:52.950 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:27:52.951 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:27:52.951 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:27:53.977 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a2402adaa6881266977f0317c050509a
+2026-12-03 23:27:53.977 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:27:53.977 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:27:53.977 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:27:53.978 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:27:59.072 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:27:59.073 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is denied
+2026-12-03 23:27:59.079 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is denied
+2026-12-03 23:27:59.080 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:27:59.606 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:27:59.608 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-03 23:28:00.335 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-03 23:28:00.337 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the message "Camera access is not available"
+2026-12-03 23:28:01.115 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the message "Camera access is not available"
+2026-12-03 23:28:01.116 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Upload image" button
+2026-12-03 23:28:01.340 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Upload image" button
+2026-12-03 23:28:01.341 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Enter manually" button
+2026-12-03 23:28:01.564 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Enter manually" button
+2026-12-03 23:28:01.565 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:28:01.708 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:28:01.709 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Offer the fallback options when camera access is denied
+2026-12-03 23:28:01.710 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Offer the fallback options when camera access is denied
+2026-12-03 23:28:01.711 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:28:01.711 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Offer the fallback options when the barcode is not listed
+2026-12-03 23:28:01.711 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:28:01.712 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:28:01.712 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:28:01.713 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:28:02.669 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b3df6d585a62fe698defdd439d8cc9c8
+2026-12-03 23:28:02.669 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:28:02.669 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:28:02.670 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:28:02.670 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:28:07.793 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:28:07.794 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-03 23:28:07.800 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-03 23:28:07.801 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:28:08.326 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:28:08.327 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-03 23:28:09.057 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-03 23:28:09.058 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "0000000000000"
+2026-12-03 23:28:09.726 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "0000000000000"
+2026-12-03 23:28:09.727 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the message "Product not found"
+2026-12-03 23:28:11.213 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the message "Product not found"
+2026-12-03 23:28:11.213 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Upload image" button
+2026-12-03 23:28:11.438 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Upload image" button
+2026-12-03 23:28:11.439 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Enter manually" button
+2026-12-03 23:28:11.664 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Enter manually" button
+2026-12-03 23:28:11.664 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:28:11.806 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:28:11.807 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Offer the fallback options when the barcode is not listed
+2026-12-03 23:28:11.808 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Offer the fallback options when the barcode is not listed
+2026-12-03 23:28:11.809 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:28:11.809 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Auto-fill the item form from an uploaded barcode image
+2026-12-03 23:28:11.809 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:28:11.810 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:28:11.810 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:28:11.811 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:28:12.764 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 65a010d565dbe95af0368ef452755aad
+2026-12-03 23:28:12.764 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:28:12.764 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:28:12.764 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:28:12.765 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:28:17.780 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:28:17.781 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:28:18.308 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:28:18.309 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-03 23:28:19.034 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-03 23:28:19.036 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Upload image" button
+2026-12-03 23:28:20.368 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Upload image" button
+2026-12-03 23:28:20.370 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I upload the image "nutella-barcode.jpg"
+2026-12-03 23:28:20.840 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I upload the image "nutella-barcode.jpg"
+2026-12-03 23:28:20.841 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Nutella" in the "Item name" field
+2026-12-03 23:28:21.374 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the "Item name" field
+2026-12-03 23:28:21.375 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:28:21.535 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:28:21.536 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Auto-fill the item form from an uploaded barcode image
+2026-12-03 23:28:21.536 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Auto-fill the item form from an uploaded barcode image
+2026-12-03 23:28:21.537 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:28:21.537 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Enter the item manually after the fallback
+2026-12-03 23:28:21.538 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:28:21.538 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:28:21.538 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:28:21.539 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:28:22.582 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ea9a2deabcbe84242ead8729aa8e8aa2
+2026-12-03 23:28:22.582 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:28:22.582 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:28:22.582 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:28:22.583 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:28:27.699 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:28:27.700 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is denied
+2026-12-03 23:28:27.705 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is denied
+2026-12-03 23:28:27.706 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "+ Add item" button
+2026-12-03 23:28:28.233 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "+ Add item" button
+2026-12-03 23:28:28.234 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Scan barcode" button
+2026-12-03 23:28:28.970 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Scan barcode" button
+2026-12-03 23:28:28.972 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Enter manually" button
+2026-12-03 23:28:29.888 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Enter manually" button
+2026-12-03 23:28:29.889 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Homemade jam" in the "Item name" field
+2026-12-03 23:28:30.860 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Homemade jam" in the "Item name" field
+2026-12-03 23:28:30.862 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Sweets" category
+2026-12-03 23:28:31.361 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Sweets" category
+2026-12-03 23:28:31.362 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "1" in the "Quantity" field
+2026-12-03 23:28:32.119 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "1" in the "Quantity" field
+2026-12-03 23:28:32.121 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I select the "Units" unit
+2026-12-03 23:28:32.610 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I select the "Units" unit
+2026-12-03 23:28:32.611 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set the expiration date to "30/11/2026"
+2026-12-03 23:28:33.163 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set the expiration date to "30/11/2026"
+2026-12-03 23:28:33.164 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save item" button
+2026-12-03 23:28:33.692 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save item" button
+2026-12-03 23:28:33.693 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Homemade jam" in the pantry
+2026-12-03 23:28:34.427 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Homemade jam" in the pantry
+2026-12-03 23:28:34.427 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:28:34.575 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:28:34.576 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Enter the item manually after the fallback
+2026-12-03 23:28:34.576 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Enter the item manually after the fallback
+
+6 scenarios ([32m6 passed[39m)
+57 steps ([32m57 passed[39m)
+1m 13.998s
+2026-12-03 23:28:34.599 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/ProductInsertionAndLookupFeatureCase
+2026-12-03 23:28:34.601 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:28:34.601 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/GroceryShoppingListFeatureCase
+2026-12-03 23:28:34.618 DEBUG t.GroceryShoppingListFeatureCase         - 1: runFeatureFile("Include/features/GroceryShoppingList.feature")
+2026-12-03 23:28:34.619 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/GroceryShoppingList.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340514619'...
+2026-12-03 23:28:34.647 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:28:34.647 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Open the shopping list from the header
+2026-12-03 23:28:34.647 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:28:34.648 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:28:34.648 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:28:34.648 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:28:35.569 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ed82c740ff59b27df280680f6b3ea9e2
+2026-12-03 23:28:35.570 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:28:35.570 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:28:35.570 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:28:35.571 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:28:40.653 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:28:40.654 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-03 23:28:41.376 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-03 23:28:41.377 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the shopping list
+2026-12-03 23:28:41.607 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the shopping list
+2026-12-03 23:28:41.608 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:28:41.746 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:28:41.747 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Open the shopping list from the header
+2026-12-03 23:28:41.747 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Open the shopping list from the header
+2026-12-03 23:28:41.748 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:28:41.748 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Add an item to the shopping list manually
+2026-12-03 23:28:41.748 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:28:41.749 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:28:41.749 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:28:41.754 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:28:42.681 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a9f8b850553af84188c369ee5f21f1f6
+2026-12-03 23:28:42.681 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:28:42.681 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:28:42.681 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:28:42.681 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:28:47.711 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:28:47.712 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list is empty
+2026-12-03 23:28:49.389 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list is empty
+2026-12-03 23:28:49.390 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-03 23:28:50.091 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-03 23:28:50.092 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I insert "Eggs" in the "Item name" field
+2026-12-03 23:28:50.858 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I insert "Eggs" in the "Item name" field
+2026-12-03 23:28:50.860 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Add" button
+2026-12-03 23:28:51.398 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Add" button
+2026-12-03 23:28:51.399 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the shopping list
+2026-12-03 23:28:51.838 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the shopping list
+2026-12-03 23:28:51.839 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:28:51.976 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:28:51.977 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Add an item to the shopping list manually
+2026-12-03 23:28:51.977 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Add an item to the shopping list manually
+2026-12-03 23:28:51.978 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:28:51.978 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Scan a product from the shopping list
+2026-12-03 23:28:51.979 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:28:51.979 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:28:51.979 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:28:51.980 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:28:52.884 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5475b0b576854eee5ca213cfc940bd37
+2026-12-03 23:28:52.885 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:28:52.885 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:28:52.885 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:28:52.885 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:28:57.997 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:28:57.998 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-03 23:28:58.003 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-03 23:28:58.004 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the item "Nutella"
+2026-12-03 23:29:00.725 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the item "Nutella"
+2026-12-03 23:29:00.726 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-03 23:29:01.427 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-03 23:29:01.428 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the scan button of the item "Nutella"
+2026-12-03 23:29:02.389 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the scan button of the item "Nutella"
+2026-12-03 23:29:02.390 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-03 23:29:02.631 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-03 23:29:02.632 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the scan notification "Nutella scanned"
+2026-12-03 23:29:03.719 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the scan notification "Nutella scanned"
+2026-12-03 23:29:03.719 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the item "Nutella" checked
+2026-12-03 23:29:03.981 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the item "Nutella" checked
+2026-12-03 23:29:03.981 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:29:04.126 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:29:04.127 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Scan a product from the shopping list
+2026-12-03 23:29:04.127 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Scan a product from the shopping list
+2026-12-03 23:29:04.130 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:29:04.130 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Move scanned and checked items to the pantry
+2026-12-03 23:29:04.130 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:29:04.131 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:29:04.131 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:29:04.131 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:29:05.046 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6684e040ed88c19de54f45286d7b3faf
+2026-12-03 23:29:05.046 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:29:05.046 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:29:05.046 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:29:05.047 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:29:10.128 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:29:10.130 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP camera access is allowed
+2026-12-03 23:29:10.136 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ camera access is allowed
+2026-12-03 23:29:10.137 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the items "Eggs" and "Nutella"
+2026-12-03 23:29:14.062 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the items "Eggs" and "Nutella"
+2026-12-03 23:29:14.063 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-03 23:29:14.763 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-03 23:29:14.764 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the scan button of the item "Nutella"
+2026-12-03 23:29:15.726 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the scan button of the item "Nutella"
+2026-12-03 23:29:15.727 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I scan the barcode "3017620422003"
+2026-12-03 23:29:15.964 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I scan the barcode "3017620422003"
+2026-12-03 23:29:15.965 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Eggs"
+2026-12-03 23:29:16.878 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Eggs"
+2026-12-03 23:29:16.879 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Move to pantry" button
+2026-12-03 23:29:17.611 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Move to pantry" button
+2026-12-03 23:29:17.612 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the quantity "400" "g" filled in for "Nutella"
+2026-12-03 23:29:19.280 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the quantity "400" "g" filled in for "Nutella"
+2026-12-03 23:29:19.281 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I create the category "Spreads" for "Nutella"
+2026-12-03 23:29:22.049 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I create the category "Spreads" for "Nutella"
+2026-12-03 23:29:22.050 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Nutella" to the expiration date "31/12/2026"
+2026-12-03 23:29:22.887 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Nutella" to the expiration date "31/12/2026"
+2026-12-03 23:29:22.888 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-03 23:29:24.946 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-03 23:29:24.947 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Confirm" button
+2026-12-03 23:29:25.494 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Confirm" button
+2026-12-03 23:29:25.495 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Nutella" in the pantry
+2026-12-03 23:29:25.925 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the pantry
+2026-12-03 23:29:25.925 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+2026-12-03 23:29:26.151 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-03 23:29:26.152 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Spreads" category in the pantry filters
+2026-12-03 23:29:26.420 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Spreads" category in the pantry filters
+2026-12-03 23:29:25.925 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Nutella" in the pantry
+2026-12-03 23:29:25.925 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+2026-12-03 23:29:26.151 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-03 23:29:26.152 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the "Spreads" category in the pantry filters
+2026-12-03 23:29:26.420 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the "Spreads" category in the pantry filters
+2026-12-03 23:29:26.421 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Nutella" in the shopping list
+2026-12-03 23:29:26.655 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Nutella" in the shopping list
+2026-12-03 23:29:26.655 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Eggs" in the shopping list
+2026-12-03 23:29:26.883 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Eggs" in the shopping list
+2026-12-03 23:29:26.885 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:29:39.618 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:29:39.619 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Move scanned and checked items to the pantry
+2026-12-03 23:29:39.620 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Move scanned and checked items to the pantry
+2026-12-03 23:29:39.622 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:29:39.622 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Transfer the checked items to the pantry
+2026-12-03 23:29:39.623 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:29:39.623 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:29:39.623 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:29:39.624 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:29:40.569 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d8b5bf7f43effd127218da7eca0412f0
+2026-12-03 23:29:40.570 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:29:40.570 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:29:40.570 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:29:40.570 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:29:45.587 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:29:45.588 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the items "Eggs" and "Butter"
+2026-12-03 23:29:49.509 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the items "Eggs" and "Butter"
+2026-12-03 23:29:49.510 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-03 23:29:50.206 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-03 23:29:50.207 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Eggs"
+2026-12-03 23:29:50.481 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Eggs"
+2026-12-03 23:29:50.482 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Butter"
+2026-12-03 23:29:50.960 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Butter"
+2026-12-03 23:29:50.963 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Move to pantry" button
+2026-12-03 23:29:51.701 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Move to pantry" button
+2026-12-03 23:29:51.702 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-03 23:29:53.956 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-03 23:29:53.957 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026"
+2026-12-03 23:29:56.207 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Butter" to the category "Dairy", the quantity "250" "g" and the expiration date "15/12/2026"
+2026-12-03 23:29:56.208 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Confirm" button
+2026-12-03 23:29:56.754 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Confirm" button
+2026-12-03 23:29:56.755 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+2026-12-03 23:29:57.186 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-03 23:29:57.187 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Butter" in the pantry
+2026-12-03 23:29:57.413 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Butter" in the pantry
+2026-12-03 23:29:57.414 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Eggs" in the shopping list
+2026-12-03 23:29:57.636 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Eggs" in the shopping list
+2026-12-03 23:29:57.637 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Butter" in the shopping list
+2026-12-03 23:29:57.860 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Butter" in the shopping list
+2026-12-03 23:29:57.860 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:29:58.168 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:29:58.174 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Transfer the checked items to the pantry
+2026-12-03 23:29:58.175 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Transfer the checked items to the pantry
+2026-12-03 23:29:58.176 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:29:58.176 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Keep the unchecked items in the shopping list after the transfer
+2026-12-03 23:29:58.176 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:29:58.177 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:29:58.177 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:29:58.178 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:29:59.085 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 68277a45673138ce5f299e03c9eff93c
+2026-12-03 23:29:59.086 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:29:59.086 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:29:59.086 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:29:59.086 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:30:04.185 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:30:04.185 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the shopping list contains the items "Eggs" and "Butter"
+2026-12-03 23:30:08.095 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the shopping list contains the items "Eggs" and "Butter"
+2026-12-03 23:30:08.097 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the shopping list button in the header
+2026-12-03 23:30:08.795 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the shopping list button in the header
+2026-12-03 23:30:08.796 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I check the item "Eggs"
+2026-12-03 23:30:09.084 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I check the item "Eggs"
+2026-12-03 23:30:09.085 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Move to pantry" button
+2026-12-03 23:30:09.819 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Move to pantry" button
+2026-12-03 23:30:09.820 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-03 23:30:12.072 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I set "Eggs" to the category "Dairy", the quantity "12" "Units" and the expiration date "30/11/2026"
+2026-12-03 23:30:12.073 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Confirm" button
+2026-12-03 23:30:12.580 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Confirm" button
+2026-12-03 23:30:12.581 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Butter" in the shopping list
+2026-12-03 23:30:13.011 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Butter" in the shopping list
+2026-12-03 23:30:13.011 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see "Eggs" in the pantry
+2026-12-03 23:30:13.236 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see "Eggs" in the pantry
+2026-12-03 23:30:13.237 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:30:13.513 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:30:13.514 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Keep the unchecked items in the shopping list after the transfer
+2026-12-03 23:30:13.514 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Keep the unchecked items in the shopping list after the transfer
+
+6 scenarios ([32m6 passed[39m)
+63 steps ([32m63 passed[39m)
+1m 38.887s
+2026-12-03 23:30:13.561 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/GroceryShoppingListFeatureCase
+2026-12-03 23:30:13.563 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:30:13.563 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase
+2026-12-03 23:30:13.609 DEBUG cipeDiscoveryandPantryOverlapFeatureCase - 1: runFeatureFile("Include/features/RecipeDiscoveryandPantryOverlap.feature")
+2026-12-03 23:30:13.610 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/RecipeDiscoveryandPantryOverlap.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340613609'...
+2026-12-03 23:30:13.632 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:30:13.632 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Search recipes using pantry ingredients
+2026-12-03 23:30:13.632 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:30:13.633 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:30:13.633 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:30:13.634 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:30:14.555 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a998c3181fc4e0699afa7c30a0a36b6a
+2026-12-03 23:30:14.555 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:30:14.555 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:30:14.555 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:30:14.556 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:30:19.535 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:30:19.536 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains "Fettuccine" and "Parmesan"
+2026-12-03 23:30:28.897 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains "Fettuccine" and "Parmesan"
+2026-12-03 23:30:28.898 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I open the recipe discovery page
+2026-12-03 23:30:29.668 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I open the recipe discovery page
+2026-12-03 23:30:29.670 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the search recipes button
+2026-12-03 23:30:31.051 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the search recipes button
+2026-12-03 23:30:31.052 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see a list of matching recipes
+2026-12-03 23:30:31.492 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see a list of matching recipes
+2026-12-03 23:30:31.493 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:30:31.893 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:30:31.895 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Search recipes using pantry ingredients
+2026-12-03 23:30:31.897 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Search recipes using pantry ingredients
+2026-12-03 23:30:31.898 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:30:31.898 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Show missing ingredients and pantry overlap
+2026-12-03 23:30:31.899 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:30:31.899 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:30:31.899 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:30:31.900 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:30:32.958 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4a32efa3deece6befae9775958ba7f66
+2026-12-03 23:30:32.958 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:30:32.958 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:30:32.958 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:30:32.959 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:30:38.100 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:30:38.101 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains "Fettuccine"
+2026-12-03 23:30:42.666 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains "Fettuccine"
+2026-12-03 23:30:42.668 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I search for recipes
+2026-12-03 23:30:44.805 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I search for recipes
+2026-12-03 23:30:44.806 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I open the recipe "Fettuccine Alfredo"
+2026-12-03 23:30:45.851 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I open the recipe "Fettuccine Alfredo"
+2026-12-03 23:30:45.852 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the available ingredients
+2026-12-03 23:30:46.525 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the available ingredients
+2026-12-03 23:30:46.526 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the missing ingredients
+2026-12-03 23:30:47.182 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the missing ingredients
+2026-12-03 23:30:47.183 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the ingredient overlap percentage
+2026-12-03 23:30:47.634 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the ingredient overlap percentage
+2026-12-03 23:30:47.635 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:30:48.116 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:30:48.118 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Show missing ingredients and pantry overlap
+2026-12-03 23:30:48.118 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Show missing ingredients and pantry overlap
+2026-12-03 23:30:48.120 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:30:48.120 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Prioritize recipes that use expiring ingredients
+2026-12-03 23:30:48.120 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:30:48.121 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:30:48.121 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:30:48.122 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:30:49.171 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8a7bfc0688775e83218696d3c1359da0
+2026-12-03 23:30:49.172 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:30:49.172 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:30:49.172 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:30:49.172 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:30:54.244 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:30:54.245 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the pantry contains "Milk" expiring within 48 hours
+2026-12-03 23:30:58.886 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the pantry contains "Milk" expiring within 48 hours
+2026-12-03 23:30:58.887 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I search for recipes
+2026-12-03 23:31:00.995 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I search for recipes
+2026-12-03 23:31:00.995 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP recipes using "Milk" are shown with higher priority
+2026-12-03 23:31:01.313 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ recipes using "Milk" are shown with higher priority
+2026-12-03 23:31:01.314 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:31:01.516 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:31:01.517 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Prioritize recipes that use expiring ingredients
+2026-12-03 23:31:01.518 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Prioritize recipes that use expiring ingredients
+2026-12-03 23:31:01.520 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:31:01.520 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Filter recipes by dietary restrictions
+2026-12-03 23:31:01.521 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the active profile is "Vegan"
+2026-12-03 23:31:01.522 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:31:01.522 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:31:01.523 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:31:02.475 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = accb173ed0129e3aa243e1c0465de932
+2026-12-03 23:31:02.475 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:31:02.475 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:31:02.475 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:31:02.475 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:31:08.660 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the active profile is "Vegan"
+2026-12-03 23:31:08.661 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I search for recipes
+2026-12-03 23:31:10.724 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I search for recipes
+2026-12-03 23:31:10.725 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see recipes containing animal products
+2026-12-03 23:31:11.070 ERROR i.cucumber.core.plugin.CucumberReporter  - ❌ I do not see recipes containing animal products FAILED.
+Reason:
+java.lang.AssertionError: Recipes with animal products are shown: [Acaraje black-eyed pea fritters with shrimp filling, Adana kebab, Air Fryer Egg Rolls, Ají de Aguacate Recipe (Colombian Spicy Avocado Sauce), Alfajores, Algerian Kefta (Meatballs)]. Expression: notVegan.isEmpty()
+	at stepDefinitions.RecipeDiscoveryandPantryOverlapStepDefinition.verifyNoAnimalProducts(RecipeDiscoveryandPantryOverlapStepDefinition.groovy:139)
+	at ✽.I do not see recipes containing animal products(file:///Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/features/RecipeDiscoveryandPantryOverlap.feature:39)
+
+2026-12-03 23:31:11.073 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:31:11.074 WARN  i.cucumber.core.plugin.CucumberReporter  - SKIP I close the AUT
+2026-12-03 23:31:11.074 ERROR i.cucumber.core.plugin.CucumberReporter  - ❌ SCENARIO Filter recipes by dietary restrictions FAILED.
+Reason:
+java.lang.AssertionError: Recipes with animal products are shown: [Acaraje black-eyed pea fritters with shrimp filling, Adana kebab, Air Fryer Egg Rolls, Ají de Aguacate Recipe (Colombian Spicy Avocado Sauce), Alfajores, Algerian Kefta (Meatballs)]. Expression: notVegan.isEmpty()
+	at stepDefinitions.RecipeDiscoveryandPantryOverlapStepDefinition.verifyNoAnimalProducts(RecipeDiscoveryandPantryOverlapStepDefinition.groovy:139)
+	at ✽.I do not see recipes containing animal products(file:///Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/features/RecipeDiscoveryandPantryOverlap.feature:39)
+
+2026-12-03 23:31:11.076 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Filter recipes by dietary restrictions
+
+[31mFailed scenarios:[39m
+  1) Filter recipes by dietary restrictions [90m# file:///Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/features/RecipeDiscoveryandPantryOverlap.feature:35[39m
+       [31mjava.lang.AssertionError: Recipes with animal products are shown: [Acaraje black-eyed pea fritters with shrimp filling, Adana kebab, Air Fryer Egg Rolls, Ají de Aguacate Recipe (Colombian Spicy Avocado Sauce), Alfajores, Algerian Kefta (Meatballs)]. Expression: notVegan.isEmpty()[39m
+       [31m	at stepDefinitions.RecipeDiscoveryandPantryOverlapStepDefinition.verifyNoAnimalProducts(RecipeDiscoveryandPantryOverlapStepDefinition.groovy:139)[39m
+       [31m	at ✽.I do not see recipes containing animal products(file:///Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Include/features/RecipeDiscoveryandPantryOverlap.feature:39)[39m
+
+
+4 scenarios ([32m3 passed[39m, [31m1 failed[39m)
+23 steps ([32m21 passed[39m, [36m1 skipped[39m, [31m1 failed[39m)
+0m 57.459s
+2026-12-03 23:31:11.101 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Feature file 'Include/features/RecipeDiscoveryandPantryOverlap.feature' was failed
+2026-12-03 23:31:11.103 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Keyword runFeatureFile was failed (Root cause: com.kms.katalon.core.exception.StepFailedException: Feature file 'Include/features/RecipeDiscoveryandPantryOverlap.feature' was failed
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:23)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$stepFailed$0.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.logFinalResult(CucumberBuiltinKeywords.groovy:208)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:150)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at RecipeDiscoveryandPantryOverlapFeatureCase.run(RecipeDiscoveryandPantryOverlapFeatureCase:21)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1203_4.run(S1203_4.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+2026-12-03 23:31:11.104 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Feature file 'Include/features/RecipeDiscoveryandPantryOverlap.feature' was failed
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:23)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$stepFailed$0.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.logFinalResult(CucumberBuiltinKeywords.groovy:208)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.executeCucumber(CucumberBuiltinKeywords.groovy:150)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy:318)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$_runFeatureFile_closure3.doCall(CucumberBuiltinKeywords.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:69)
+	at com.kms.katalon.core.keyword.internal.KeywordMain$runKeyword.call(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:316)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile$0.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:263)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords$runFeatureFile.callStatic(Unknown Source)
+	at com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords.runFeatureFile(CucumberBuiltinKeywords.groovy:353)
+	at RecipeDiscoveryandPantryOverlapFeatureCase.run(RecipeDiscoveryandPantryOverlapFeatureCase:21)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1203_4.run(S1203_4.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-03 23:31:11.106 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/RecipeDiscoveryandPantryOverlapFeatureCase
+2026-12-03 23:31:11.108 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:31:11.108 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/US8RecipeBookAndCollectionsFeatureCase
+2026-12-03 23:31:11.137 DEBUG t.US8RecipeBookAndCollectionsFeatureCase - 1: runFeatureFile("Include/features/US8RecipeBookandCollections.feature")
+2026-12-03 23:31:11.138 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/US8RecipeBookandCollections.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340671138'...
+2026-12-03 23:31:11.158 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:31:11.158 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Save a recipe to the recipe book
+2026-12-03 23:31:11.158 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:31:11.158 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-03 23:31:11.326 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:31:11.326 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:31:11.327 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:31:12.253 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 82035d368301b5cdfaea99607fbb6cab
+2026-12-03 23:31:12.253 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:31:12.254 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:31:12.254 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:31:12.254 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:31:17.255 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:31:17.255 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I am viewing the recipe "Fettuccine Alfredo"
+2026-12-03 23:31:24.081 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I am viewing the recipe "Fettuccine Alfredo"
+2026-12-03 23:31:24.082 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the "Save Recipe" button
+2026-12-03 23:31:24.589 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the "Save Recipe" button
+2026-12-03 23:31:24.590 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP "Fettuccine Alfredo" appears in my recipe book
+2026-12-03 23:31:27.069 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ "Fettuccine Alfredo" appears in my recipe book
+2026-12-03 23:31:27.070 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:31:27.365 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:31:27.366 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Save a recipe to the recipe book
+2026-12-03 23:31:27.367 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Save a recipe to the recipe book
+2026-12-03 23:31:27.367 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:31:27.367 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Create a collection
+2026-12-03 23:31:27.368 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I have completed the onboarding
+2026-12-03 23:31:27.368 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:31:27.368 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:31:27.369 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:31:28.442 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2f5b92975c61b6c2aff517985abe9b1f
+2026-12-03 23:31:28.442 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:31:28.442 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:31:28.442 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:31:28.442 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:31:33.503 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I have completed the onboarding
+2026-12-03 23:31:33.504 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I open the recipe book
+2026-12-03 23:31:34.323 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I open the recipe book
+2026-12-03 23:31:34.325 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I create a collection named "Italian Favorites"
+2026-12-03 23:31:36.288 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I create a collection named "Italian Favorites"
+2026-12-03 23:31:36.289 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the collection "Italian Favorites"
+2026-12-03 23:31:36.745 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the collection "Italian Favorites"
+2026-12-03 23:31:36.746 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:31:36.891 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:31:36.892 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Create a collection
+2026-12-03 23:31:36.892 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Create a collection
+2026-12-03 23:31:36.893 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:31:36.893 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Add a recipe to a collection
+2026-12-03 23:31:36.893 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the collection "Italian Favorites" exists
+2026-12-03 23:31:36.894 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:31:36.894 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:31:36.895 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:31:37.822 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9df5f6db050637c05866a4b2b55c33e4
+2026-12-03 23:31:37.822 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:31:37.823 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:31:37.823 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:31:37.823 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:31:45.941 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the collection "Italian Favorites" exists
+2026-12-03 23:31:45.942 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the recipe "Fettuccine Alfredo" is saved
+2026-12-03 23:31:55.884 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the recipe "Fettuccine Alfredo" is saved
+2026-12-03 23:31:55.885 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I add the recipe to the collection
+2026-12-03 23:31:56.973 WARN  k.k.c.w.k.b.WaitForElementPresentKeyword - Object 'Object Repository/Page_RecipeBook/section_Recipe detail' is not present after 1 second(s)
+2026-12-03 23:31:58.945 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I add the recipe to the collection
+2026-12-03 23:31:58.946 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP "Fettuccine Alfredo" appears in "Italian Favorites"
+2026-12-03 23:31:59.863 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ "Fettuccine Alfredo" appears in "Italian Favorites"
+2026-12-03 23:31:59.863 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:32:12.079 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:32:12.080 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Add a recipe to a collection
+2026-12-03 23:32:12.081 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Add a recipe to a collection
+2026-12-03 23:32:12.082 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:32:12.082 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Remove a recipe from a collection
+2026-12-03 23:32:12.082 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the recipe "Fettuccine Alfredo" belongs to the collection "Italian Favorites"
+2026-12-03 23:32:12.083 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:32:12.083 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:32:12.084 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:32:13.028 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9577e2903de7414e278bfd1a2d62b2dc
+2026-12-03 23:32:13.029 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:32:13.029 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:32:13.029 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:32:13.029 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:32:32.048 WARN  k.k.c.w.k.b.WaitForElementPresentKeyword - Object 'Object Repository/Page_RecipeBook/section_Recipe detail' is not present after 1 second(s)
+2026-12-03 23:32:34.867 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the recipe "Fettuccine Alfredo" belongs to the collection "Italian Favorites"
+2026-12-03 23:32:34.869 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I remove the recipe from the collection
+2026-12-03 23:32:35.619 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I remove the recipe from the collection
+2026-12-03 23:32:35.620 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I do not see "Fettuccine Alfredo" in "Italian Favorites"
+2026-12-03 23:32:36.737 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I do not see "Fettuccine Alfredo" in "Italian Favorites"
+2026-12-03 23:32:36.737 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:32:48.315 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:32:48.316 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Remove a recipe from a collection
+2026-12-03 23:32:48.317 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Remove a recipe from a collection
+
+4 scenarios ([32m4 passed[39m)
+19 steps ([32m19 passed[39m)
+1m 37.172s
+2026-12-03 23:32:48.338 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/US8RecipeBookAndCollectionsFeatureCase
+2026-12-03 23:32:48.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-03 23:32:48.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/US6CookModeFeatureCase
+2026-12-03 23:32:48.360 DEBUG testcase.US6CookModeFeatureCase          - 1: runFeatureFile("Include/features/US6CookMode.feature")
+2026-12-03 23:32:48.361 INFO  c.k.k.c.c.k.CucumberBuiltinKeywords      - Starting run keyword runFeatureFile: 'Include/features/US6CookMode.feature' and extract report to folder: '/Users/leonardoferreira/Desktop/Leonardo/Escola/Licenciatura/TAES/tests/Reports/20261203_232554/test_suites/20261203_232554/cucumber_report/1796340768360'...
+2026-12-03 23:32:48.379 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:32:48.379 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Start Cook Mode
+2026-12-03 23:32:48.379 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I am viewing a recipe
+2026-12-03 23:32:48.383 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:32:48.383 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:32:48.384 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:32:49.340 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 528fc6450145da4c9d219047010b29b9
+2026-12-03 23:32:49.341 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:32:49.341 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:32:49.341 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:32:49.341 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:33:16.252 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I am viewing a recipe
+2026-12-03 23:33:16.253 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the Cook Mode button "Start Cooking"
+2026-12-03 23:33:16.792 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the Cook Mode button "Start Cooking"
+2026-12-03 23:33:16.793 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode opens
+2026-12-03 23:33:17.226 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode opens
+2026-12-03 23:33:17.227 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see the first cooking step
+2026-12-03 23:33:18.143 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see the first cooking step
+2026-12-03 23:33:18.144 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:33:24.131 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:33:24.132 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Start Cook Mode
+2026-12-03 23:33:24.132 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Start Cook Mode
+2026-12-03 23:33:24.133 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:33:24.133 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Navigate to the next step
+2026-12-03 23:33:24.134 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode is active on step 1
+2026-12-03 23:33:24.134 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:33:24.134 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:33:24.135 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:33:25.096 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9eb637dc26e3ee87b17914cdb877e871
+2026-12-03 23:33:25.097 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:33:25.097 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:33:25.097 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:33:25.097 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:33:54.173 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode is active on step 1
+2026-12-03 23:33:54.174 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the Cook Mode button "Next Step"
+2026-12-03 23:33:54.676 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the Cook Mode button "Next Step"
+2026-12-03 23:33:54.677 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see step 2 of the recipe
+2026-12-03 23:33:55.785 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see step 2 of the recipe
+2026-12-03 23:33:55.786 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:33:59.831 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:33:59.832 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Navigate to the next step
+2026-12-03 23:33:59.833 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Navigate to the next step
+2026-12-03 23:33:59.834 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:33:59.834 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Return to the previous step
+2026-12-03 23:33:59.834 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode is active on step 2
+2026-12-03 23:33:59.834 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:33:59.834 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:33:59.835 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:34:00.745 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = be5e4f18093e0fd3f8ef4ae5120cbd35
+2026-12-03 23:34:00.745 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:34:00.746 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:34:00.746 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:34:00.746 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:34:31.139 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode is active on step 2
+2026-12-03 23:34:31.140 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the Cook Mode button "Previous Step"
+2026-12-03 23:34:31.643 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the Cook Mode button "Previous Step"
+2026-12-03 23:34:31.644 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I see step 1 of the recipe
+2026-12-03 23:34:32.756 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I see step 1 of the recipe
+2026-12-03 23:34:32.756 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:34:35.225 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:34:35.226 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Return to the previous step
+2026-12-03 23:34:35.227 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Return to the previous step
+2026-12-03 23:34:35.227 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:34:35.227 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Previous Step is not displayed on the first step
+2026-12-03 23:34:35.228 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode is active on step 1
+2026-12-03 23:34:35.228 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:34:35.228 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:34:35.229 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:34:36.173 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8abd5351323098f9b6ae06525c0b561e
+2026-12-03 23:34:36.173 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:34:36.173 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:34:36.173 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:34:36.173 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:35:05.309 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode is active on step 1
+2026-12-03 23:35:05.310 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the "Previous Step" button is not displayed
+2026-12-03 23:35:05.534 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the "Previous Step" button is not displayed
+2026-12-03 23:35:05.535 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:35:11.914 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:35:11.915 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Previous Step is not displayed on the first step
+2026-12-03 23:35:11.916 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Previous Step is not displayed on the first step
+2026-12-03 23:35:11.917 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:35:11.917 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Display only the ingredients relevant to the current step
+2026-12-03 23:35:11.917 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode is active on step 1
+2026-12-03 23:35:11.918 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:35:11.918 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:35:11.919 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:35:12.839 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0a68f336d626b0561768ffd9be509bf6
+2026-12-03 23:35:12.839 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:35:12.839 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:35:12.840 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:35:12.840 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:35:42.407 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode is active on step 1
+2026-12-03 23:35:42.408 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP step 2 requires "Butter" and "Garlic"
+2026-12-03 23:35:42.414 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ step 2 requires "Butter" and "Garlic"
+2026-12-03 23:35:42.415 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I navigate to step 2
+2026-12-03 23:35:44.019 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I navigate to step 2
+2026-12-03 23:35:44.019 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP only "Butter" and "Garlic" are highlighted
+2026-12-03 23:35:44.512 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ only "Butter" and "Garlic" are highlighted
+2026-12-03 23:35:44.512 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:35:48.571 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:35:48.572 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Display only the ingredients relevant to the current step
+2026-12-03 23:35:48.573 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Display only the ingredients relevant to the current step
+2026-12-03 23:35:48.574 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:35:48.574 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Finish Cooking is displayed on the last step
+2026-12-03 23:35:48.575 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode is active on the last step
+2026-12-03 23:35:48.576 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:35:48.576 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:35:48.576 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:35:49.509 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b01c11922c015a000c31fefc9579ec0d
+2026-12-03 23:35:49.510 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:35:49.510 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:35:49.510 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:35:49.510 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:36:21.316 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode is active on the last step
+2026-12-03 23:36:21.317 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the "Next Step" button is not displayed
+2026-12-03 23:36:21.541 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the "Next Step" button is not displayed
+2026-12-03 23:36:21.542 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP the "Finish Cooking" button is displayed
+2026-12-03 23:36:21.775 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ the "Finish Cooking" button is displayed
+2026-12-03 23:36:21.776 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:36:25.063 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:36:25.064 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Finish Cooking is displayed on the last step
+2026-12-03 23:36:25.065 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Finish Cooking is displayed on the last step
+2026-12-03 23:36:25.066 INFO  i.cucumber.core.plugin.CucumberReporter  - --------------------
+2026-12-03 23:36:25.066 INFO  i.cucumber.core.plugin.CucumberReporter  - START SCENARIO Complete the recipe
+2026-12-03 23:36:25.066 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode is active on the last step
+2026-12-03 23:36:25.067 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-03 23:36:25.067 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--use-fake-device-for-media-stream, --use-fake-ui-for-media-stream]']
+2026-12-03 23:36:25.068 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-03 23:36:26.005 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 38dfe3f423d3215cae9ec8752070aa36
+2026-12-03 23:36:26.005 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.89
+2026-12-03 23:36:26.005 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2026-12-03 23:36:26.005 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-03 23:36:26.005 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-03 23:36:57.482 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode is active on the last step
+2026-12-03 23:36:57.483 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I tap the Cook Mode button "Finish Cooking"
+2026-12-03 23:36:57.986 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I tap the Cook Mode button "Finish Cooking"
+2026-12-03 23:36:57.987 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP Cook Mode shows the message "Recipe completed"
+2026-12-03 23:36:58.645 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ Cook Mode shows the message "Recipe completed"
+2026-12-03 23:36:58.645 DEBUG i.cucumber.core.plugin.CucumberReporter  - STEP I close the AUT
+2026-12-03 23:37:00.014 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ I close the AUT
+2026-12-03 23:37:00.015 DEBUG i.cucumber.core.plugin.CucumberReporter  - ✓ SCENARIO Complete the recipe
+2026-12-03 23:37:00.015 INFO  i.cucumber.core.plugin.CucumberReporter  - END SCENARIO Complete the recipe
+
+7 scenarios ([32m7 passed[39m)
+29 steps ([32m29 passed[39m)
+4m 11.648s
+2026-12-03 23:37:00.038 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/US6CookModeFeatureCase
+2026-12-03 23:37:00.067 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-03 23:37:00.067 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/test_suites
+2026-12-03 23:37:00.067 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

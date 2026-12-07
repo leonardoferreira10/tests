@@ -2,13 +2,18 @@ package stepDefinitions
 
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 
+import java.time.Duration
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 
+import org.openqa.selenium.By
 import org.openqa.selenium.WebElement
+import org.openqa.selenium.support.ui.ExpectedConditions
+import org.openqa.selenium.support.ui.WebDriverWait
 
 import com.kms.katalon.core.testobject.ConditionType
 import com.kms.katalon.core.testobject.TestObject
+import com.kms.katalon.core.webui.driver.DriverFactory
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 
 import io.cucumber.java.en.Given
@@ -32,7 +37,7 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 
 	@Given("the pantry contains {string}")
 	def pantryContains(String itemName) {
-		addItem(itemName, LocalDate.now().plusDays(30))
+		addPantryItem(itemName, LocalDate.now().plusDays(30))
 	}
 
 	@Given("the pantry contains {string} and {string}")
@@ -45,7 +50,7 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 	def pantryContainsExpiring(String itemName, Integer hours) {
 		// The app treats "today" and "tomorrow" as expiring (within 48 hours).
 		int days = Math.max(0, Math.min(1, (int) (hours / 24) - 1))
-		addItem(itemName, LocalDate.now().plusDays(days))
+		addPantryItem(itemName, LocalDate.now().plusDays(days))
 	}
 
 	@Given("the active profile is {string}")
@@ -166,15 +171,20 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 	}
 
 	/** Adds an item through the "Add item" form and checks that it appears in the pantry. */
-	private void addItem(String name, LocalDate expirationDate) {
+	void addPantryItem(String name, LocalDate expirationDate, String quantity = '1',
+			String unit = 'units', String category = 'Vegetables') {
 		WebUI.waitForElementClickable(byTestId('add-item-button'), TIMEOUT)
 		WebUI.click(byTestId('add-item-button'))
 		WebUI.setText(byTestId('item-name-input'), name)
-		WebUI.selectOptionByValue(byTestId('category-select'), 'Vegetables', false)
-		WebUI.setText(byTestId('quantity-input'), '1')
-		WebUI.selectOptionByValue(byTestId('unit-select'), 'units', false)
+		WebUI.selectOptionByValue(byTestId('category-select'), category, false)
+		WebUI.setText(byTestId('quantity-input'), quantity)
+		WebUI.selectOptionByValue(byTestId('unit-select'), unit, false)
 		WebUI.setText(byTestId('expiration-date-input'), expirationDate.format(DateTimeFormatter.ofPattern('ddMMyyyy')))
 		WebUI.click(byTestId('save-item-button'))
 		WebUI.waitForElementVisible(byTestId('pantry-item-' + name), TIMEOUT)
+		// The pantry publishes this confirmation after the form's closing transition.
+		new WebDriverWait(DriverFactory.getWebDriver(), Duration.ofSeconds(TIMEOUT))
+				.until(ExpectedConditions.textToBePresentInElementLocated(
+						By.cssSelector("[data-testid='pantry-toast-message']"), "${name} added to pantry"))
 	}
 }

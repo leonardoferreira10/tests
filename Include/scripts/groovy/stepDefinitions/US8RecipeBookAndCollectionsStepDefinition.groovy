@@ -24,6 +24,9 @@ import io.cucumber.java.en.When
  * The scenario remembers the recipe and the collection named in the steps, so steps such as
  * "I add the recipe to the collection" know which ones to use.
  *
+ * After "Save Recipe", the recipe details show a collection picker ("Add to a collection"), so
+ * the recipe can go straight to an existing collection or to a new one created from there.
+ *
  * Shared steps defined in other step definitions:
  *  - US-01: "I tap the {string} button" (used for "Save Recipe"), "I close the AUT"
  *  - US-02: "I have completed the onboarding"
@@ -91,10 +94,7 @@ class US8RecipeBookAndCollectionsStepDefinition {
 	def createCollection(String collection) {
 		collectionName = collection
 		WebUI.click(object('button_New collection'))
-		WebUI.waitForElementVisible(object('section_Create collection'), TIMEOUT)
-		WebUI.setText(object('input_Collection name'), collection)
-		WebUI.click(object('button_Create collection'))
-		WebUI.waitForElementNotPresent(object('section_Create collection'), TIMEOUT)
+		fillCollectionForm(collection)
 	}
 
 	@When("I add the recipe to the collection")
@@ -103,7 +103,26 @@ class US8RecipeBookAndCollectionsStepDefinition {
 		WebUI.click(object('button_Add to collection'))
 		WebUI.waitForElementVisible(object('ul_Collection picker'), TIMEOUT)
 		WebUI.click(object('button_Collection option'))
+		// The choice is only saved when Done is tapped; Done also closes the picker.
+		WebUI.click(object('button_Collection picker done'))
 		WebUI.waitForElementNotPresent(object('ul_Collection picker'), TIMEOUT)
+	}
+
+	@When("I save the recipe to the collection {string}")
+	def saveRecipeToCollection(String collection) {
+		collectionName = collection
+		saveRecipeFromDetail()
+		WebUI.click(object('button_Save collection option'))
+		verifyCollectionChosenWhenSaving()
+	}
+
+	@When("I save the recipe to a new collection named {string}")
+	def saveRecipeToNewCollection(String collection) {
+		collectionName = collection
+		saveRecipeFromDetail()
+		WebUI.click(object('button_Save new collection'))
+		fillCollectionForm(collection)
+		verifyCollectionChosenWhenSaving()
 	}
 
 	@When("I remove the recipe from the collection")
@@ -139,6 +158,25 @@ class US8RecipeBookAndCollectionsStepDefinition {
 	}
 
 	// Helpers ------------------------------------------------------------------
+
+	/** Taps "Save Recipe" in the recipe details and waits for the collection picker. */
+	private void saveRecipeFromDetail() {
+		new OnboardingProfileCreationAndSwitchingStepDefinition().tapButton('Save Recipe')
+		WebUI.waitForElementVisible(object('section_Save collection picker'), TIMEOUT)
+	}
+
+	/** The "Create collection" form is the same in the Recipe Book and in the recipe details. */
+	private void fillCollectionForm(String collection) {
+		WebUI.waitForElementVisible(object('section_Create collection'), TIMEOUT)
+		WebUI.setText(object('input_Collection name'), collection)
+		WebUI.click(object('button_Create collection'))
+		WebUI.waitForElementNotPresent(object('section_Create collection'), TIMEOUT)
+	}
+
+	/** The chosen collection is marked in the picker once the recipe has been added to it. */
+	private void verifyCollectionChosenWhenSaving() {
+		WebUI.verifyElementAttributeValue(object('button_Save collection option'), 'aria-pressed', 'true', TIMEOUT)
+	}
 
 	private void openCollection(String collection) {
 		WebUI.click(object('button_Collection card', null, collection))

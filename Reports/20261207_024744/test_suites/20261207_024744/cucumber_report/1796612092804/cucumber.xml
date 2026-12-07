@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="84.827" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-07T02:54:52.828020700Z">
+<testcase classname="Cook Mode" name="Start Cook Mode" time="6.621">
+<system-out><![CDATA[
+Given I am viewing a recipe.................................................passed
+When I tap the Cook Mode button "Start Cooking".............................passed
+Then Cook Mode opens........................................................passed
+And I see the first cooking step............................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Navigate to the next step" time="9.017">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+Then the "Previous Step" button is not displayed............................passed
+When I tap the Cook Mode button "Next Step".................................passed
+Then I see step 2 of the recipe.............................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Return to the previous step" time="9.947">
+<system-out><![CDATA[
+Given Cook Mode is active on step 2.........................................passed
+When I tap the Cook Mode button "Previous Step".............................passed
+Then I see step 1 of the recipe.............................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Display only the ingredients relevant to the current step" time="9.109">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+And step 2 requires "Butter" and "Garlic"...................................passed
+When I navigate to step 2...................................................passed
+Then only "Butter" and "Garlic" are highlighted.............................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Start, pause and stop the timer of a step" time="12.876">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+And step 1 has a cooking time of 10 minutes.................................passed
+When I tap the Cook Mode button "Start Timer"...............................passed
+Then a 10 minute timer is running on step 1.................................passed
+When I tap the Cook Mode button "Pause Timer"...............................passed
+Then the "Fettuccine" timer is paused.......................................passed
+When I tap the Cook Mode button "Stop Timer"................................passed
+Then the "Fettuccine" timer is not displayed................................passed
+And the "Start Timer" button is displayed...................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Follow several timers while moving between steps" time="26.034">
+<system-out><![CDATA[
+Given Cook Mode is active on step 1.........................................passed
+And step 2 has no cooking time..............................................passed
+And step 3 has a cooking time of 1 minute...................................passed
+And the timer of step 1 is running..........................................passed
+When I navigate to step 2...................................................passed
+Then the "Start Timer" button is not displayed..............................passed
+When I navigate to step 3...................................................passed
+And I tap the Cook Mode button "Start Timer"................................passed
+Then I see the "Fettuccine" and "Parmesan" timers running...................passed
+When I tap the "Fettuccine" timer...........................................passed
+Then I see step 1 of the recipe.............................................passed
+When the "Parmesan" timer reaches zero......................................passed
+Then the "Parmesan" timer shows "Time's up".................................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cook Mode" name="Complete the recipe on the last step" time="11.19">
+<system-out><![CDATA[
+Given Cook Mode is active on the last step..................................passed
+Then the "Next Step" button is not displayed................................passed
+And the "Finish Cooking" button is displayed................................passed
+When I tap the Cook Mode button "Finish Cooking"............................passed
+Then Cook Mode shows the message "Recipe completed".........................passed
+And I close the AUT.........................................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -247,11 +247,6 @@ class US10SettingsAndDataPortabilityStepDefinition {
         assert WebUI.waitForElementVisible(pantryItem(itemName), TIMEOUT)
     }
 
-    @Then('{string} is not displayed in the pantry')
-    void verifyPantryItemAbsent(String itemName) {
-        WebUI.verifyElementNotPresent(pantryItem(itemName), TIMEOUT)
-    }
-
     @Then('I see the import summary with {string} marked as {string} and {string} marked as {string}')
     void verifyImportSummary(String firstItem, String firstStatus, String secondItem, String secondStatus) {
         assert WebUI.waitForElementVisible(object('section_Import summary'), TIMEOUT)

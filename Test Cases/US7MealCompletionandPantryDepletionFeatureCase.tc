@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Runs every scenario of the Meal Completion and Pantry Depletion feature (US-40).</description>
+   <name>US7MealCompletionandPantryDepletionFeatureCase</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e94cfe58-8293-4bcf-8e3a-5ad9fc01efb4</testCaseGuid>
+</TestCaseEntity>
