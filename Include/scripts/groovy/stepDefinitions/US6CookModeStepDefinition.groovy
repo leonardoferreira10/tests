@@ -130,13 +130,12 @@ class US6CookModeStepDefinition {
 	@Then('only {string} and {string} are highlighted')
 	def verifyHighlightedIngredients(String first, String second) {
 		WebUI.verifyElementVisible(object('ul_Step ingredients'))
+		// The step list only shows the ingredients of the current step, each one marked as highlighted.
 		List<String> highlighted = WebUI.findWebElements(object('li_Step ingredient'), TIMEOUT)
-				.findAll { WebElement ingredient -> ingredient.isDisplayed() }
-				.findResults { WebElement ingredient ->
-					String text = ingredient.getText().replaceAll(/\s+/, ' ').trim()
-					def highlightedName = text =~ /^(.+?) This step(?: |$)/
-					return highlightedName.find() ? highlightedName.group(1) : null
+				.findAll { WebElement ingredient ->
+					ingredient.isDisplayed() && ingredient.getAttribute('data-highlighted') == 'true'
 				}
+				.collect { WebElement ingredient -> ingredient.getAttribute('data-ingredient-name') }
 		WebUI.verifyEqual(highlighted.sort(), [first, second].sort())
 	}
 
