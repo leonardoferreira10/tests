@@ -19,7 +19,8 @@ import io.cucumber.java.en.When
  * "recipeName" or "collectionName" parameter.
  *
  * The recipes come from TheMealDB (recipe discovery, US-19): the step "I am viewing the recipe"
- * adds one of the recipe's ingredients to the pantry and searches for recipes.
+ * searches for recipes and types the recipe name in the search field, so the recipe is found
+ * whatever the order of the results.
  *
  * The scenario remembers the recipe and the collection named in the steps, so steps such as
  * "I add the recipe to the collection" know which ones to use.
@@ -36,11 +37,6 @@ class US8RecipeBookAndCollectionsStepDefinition {
 	private static final int TIMEOUT = 10
 	private static final int SEARCH_TIMEOUT = 30 // the recipe search calls TheMealDB
 
-	/** Pantry ingredient used to find each recipe in recipe discovery. */
-	private static final Map<String, String> RECIPE_INGREDIENTS = [
-		'Fettuccine Alfredo': 'Fettuccine',
-	]
-
 	private String recipeName
 	private String collectionName
 
@@ -49,10 +45,9 @@ class US8RecipeBookAndCollectionsStepDefinition {
 	@Given("I am viewing the recipe {string}")
 	def viewRecipe(String recipe) {
 		recipeName = recipe
-		WebUI.click(object('a_Nav pantry'))
-		new DashboardFoodTrackingAndPantryItemsStepDefinition().addItemWithQuantity(RECIPE_INGREDIENTS[recipe], '1')
 		WebUI.click(object('a_Nav recipes'))
 		WebUI.click(object('button_Recipes search'))
+		WebUI.setText(object('input_Recipes search'), recipe)
 		WebUI.waitForElementClickable(object('button_Recipe card title'), SEARCH_TIMEOUT)
 		WebUI.click(object('button_Recipe card title'))
 		WebUI.waitForElementVisible(object('section_Recipe detail'), TIMEOUT)
