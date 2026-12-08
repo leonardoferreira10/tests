@@ -22,6 +22,8 @@ import io.cucumber.java.en.When
 
 /**
  * US-19: Recipe discovery and pantry overlap.
+ * The search only shows the recipes that fit the active profile (lifestyle, allergies and excluded
+ * ingredients). The pantry does not change the results: it is only compared in each recipe.
  * "I have completed the onboarding" is defined in DashboardFoodTrackingAndPantryItemsStepDefinition
  * and "I close the AUT" in OnboardingProfileCreationAndSwitchingStepDefinition.
  */
@@ -32,6 +34,10 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 	private static final int SEARCH_TIMEOUT = 30
 
 	private final OnboardingProfileCreationAndSwitchingStepDefinition onboarding = new OnboardingProfileCreationAndSwitchingStepDefinition()
+
+	// Recipe names on the first page of the last two searches, to compare them.
+	private List<String> previousResults = []
+	private List<String> lastResults = []
 
 	// Given: set up the context ------------------------------------------------
 
@@ -56,15 +62,22 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 	@Given("the active profile is {string}")
 	def activeProfileIs(String lifestyle) {
 		// Creates a profile named after the dietary lifestyle and selects that lifestyle.
-		onboarding.startApplicationForTheFirstTime()
-		onboarding.tapButton('Get started')
-		onboarding.insertTextInField(lifestyle, 'Profile name')
-		onboarding.tapButton('Next')
-		onboarding.selectDietaryLifestyle(lifestyle)
-		onboarding.tapButton('Next')
-		onboarding.tapButton('Finish setup')
-		onboarding.verifyDashboard()
-		onboarding.verifyActiveProfile(lifestyle)
+		createProfile(lifestyle, lifestyle, null, null)
+	}
+
+	@Given("the active profile is allergic to {string}")
+	def activeProfileIsAllergicTo(String allergy) {
+		createProfile("${allergy} allergy", null, allergy, null)
+	}
+
+	@Given("the active profile excludes {string}")
+	def activeProfileExcludes(String ingredient) {
+		createProfile("No ${ingredient}", null, null, ingredient)
+	}
+
+	@Given("I have searched for recipes")
+	def haveSearchedForRecipes() {
+		searchForRecipes()
 	}
 
 	// When: perform the actions ------------------------------------------------
@@ -83,12 +96,25 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 		WebUI.waitForElementClickable(object('button_Search recipes'), TIMEOUT)
 		WebUI.click(object('button_Search recipes'))
 		WebUI.waitForElementVisible(object('section_Search results'), SEARCH_TIMEOUT)
+		previousResults = lastResults
+		lastResults = recipeCards().collect { it.getAttribute('data-recipe-name') }
 	}
 
 	@When("I search for recipes")
 	def searchForRecipes() {
 		openRecipeDiscoveryPage()
 		tapSearchRecipes()
+	}
+
+	@When("I type {string} in the recipe search field")
+	def typeInRecipeSearch(String text) {
+		WebUI.setText(object('input_Recipes search'), text)
+	}
+
+	@When("I add {string} expiring within {int} hours to the pantry")
+	def addExpiringItemToPantry(String itemName, Integer hours) {
+		openPantry()
+		pantryContainsExpiring(itemName, hours)
 	}
 
 	@When("I open the recipe {string}")
@@ -105,7 +131,7 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 	@Then("I see a list of matching recipes")
 	def verifyMatchingRecipes() {
 		WebUI.verifyElementVisible(object('section_Search results'))
-		assert recipeCards().size() > 0 : 'No recipes were found for the pantry'
+		assert recipeCards().size() > 0 : 'No recipes were found for the active profile'
 	}
 
 	@Then("I see the available ingredients")
@@ -125,17 +151,19 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 		assert percentage ==~ /\d{1,3}%/ : "Unexpected overlap percentage: '${percentage}'"
 	}
 
-	@Then("recipes using {string} are shown with higher priority")
-	def verifyExpiringFirst(String ingredient) {
-		List<Boolean> usesExpiring = recipeCards().collect { card ->
-			String text = card.getText()
-			text.contains('expiring soon') && text.contains(ingredient)
-		}
-		assert !usesExpiring.isEmpty() : 'No recipes were found for the pantry'
-		assert usesExpiring[0] : "The first recipe does not use the expiring '${ingredient}'"
-		int firstWithout = usesExpiring.indexOf(false)
-		assert firstWithout == -1 || !usesExpiring.subList(firstWithout, usesExpiring.size()).contains(true) :
-		"A recipe using '${ingredient}' is shown after a recipe that does not use it"
+	@Then("I do not see any recipe")
+	def verifyNoRecipes() {
+		WebUI.waitForElementVisible(object('p_Recipes empty state'), TIMEOUT)
+		List<String> shown = DriverFactory.getWebDriver().findElements(By.cssSelector("[data-testid='recipe-card']"))
+				.collect { it.getAttribute('data-recipe-name') }
+		assert shown.isEmpty() : "Recipes are shown: ${shown}"
+	}
+
+	@Then("I see the same recipes as before")
+	def verifySameRecipes() {
+		assert !previousResults.isEmpty() : 'No recipes were found in the first search'
+		assert lastResults == previousResults :
+		"The recipes changed: before ${previousResults}, after ${lastResults}"
 	}
 
 	@Then("I do not see recipes containing animal products")
@@ -158,6 +186,36 @@ class RecipeDiscoveryandPantryOverlapStepDefinition {
 		TestObject testObject = new TestObject(testId)
 		testObject.addProperty('css', ConditionType.EQUALS, "[data-testid='${testId}']")
 		return testObject
+	}
+
+	/** Creates a profile through the onboarding with the given lifestyle, allergy or excluded ingredient. */
+	private void createProfile(String name, String lifestyle, String allergy, String excludedIngredient) {
+		onboarding.startApplicationForTheFirstTime()
+		onboarding.tapButton('Get started')
+		onboarding.insertTextInField(name, 'Profile name')
+		onboarding.tapButton('Next')
+		if (lifestyle) {
+			onboarding.selectDietaryLifestyle(lifestyle)
+		}
+		onboarding.tapButton('Next')
+		if (allergy) {
+			onboarding.selectAllergy(allergy)
+		}
+		if (excludedIngredient) {
+			onboarding.addExcludedIngredient(excludedIngredient)
+		}
+		onboarding.tapButton('Finish setup')
+		onboarding.verifyDashboard()
+		onboarding.verifyActiveProfile(name)
+	}
+
+	/** Goes back to the pantry (dashboard), where items are added. */
+	private void openPantry() {
+		// The link exists in the sidebar (desktop) and in the bottom bar (mobile): click the visible one.
+		WebElement link = WebUI.findWebElements(byTestId('nav-pantry'), TIMEOUT).find { it.isDisplayed() }
+		assert link != null : 'The Pantry navigation link is not visible'
+		WebUI.executeJavaScript('arguments[0].click()', [link])
+		WebUI.waitForElementClickable(byTestId('add-item-button'), TIMEOUT)
 	}
 
 	/** All recipe cards in the results, in the order they are shown. */
