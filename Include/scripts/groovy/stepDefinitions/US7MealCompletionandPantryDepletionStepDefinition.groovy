@@ -74,6 +74,21 @@ class US7MealCompletionandPantryDepletionStepDefinition {
 		}
 	}
 
+	@When('I change the amount of {string} used to {string}')
+	def changeAmountUsed(String ingredientName, String amount) {
+		TestObject dialog = findTestObject('Page_MealCompletion/section_Confirmation dialog')
+		if (!isVisible(dialog)) {
+			click(findTestObject('Page_MealCompletion/button_Adjust'))
+			assert WebUI.waitForElementVisible(dialog, TIMEOUT) : 'The Adjust amounts window did not open'
+		}
+		WebUI.setText(findTestObject('Page_MealCompletion/input_Consumed quantity', [ingredientName: ingredientName]), amount)
+		click(findTestObject('Page_MealCompletion/button_Confirm meal completion'))
+		// The window stays open only when an amount is rejected.
+		if (!isVisible(findTestObject('Page_MealCompletion/p_Adjust error'))) {
+			assert WebUI.waitForElementNotPresent(dialog, TIMEOUT) : 'The Adjust amounts window did not close'
+		}
+	}
+
 	@Then('the pantry item {string} has quantity {string}')
 	def verifyPantryQuantity(String itemName, String quantity) {
 		openPantry()
@@ -111,6 +126,21 @@ class US7MealCompletionandPantryDepletionStepDefinition {
 	@Then('I see the {string} option')
 	def verifyOption(String optionName) {
 		WebUI.verifyElementVisible(mealCompletionOption(optionName))
+	}
+
+	@Then('I see that {string} of {string} was estimated as {string}')
+	def verifyEstimatedAmount(String measure, String ingredientName, String amount) {
+		TestObject estimate = findTestObject('Page_MealCompletion/span_Consumed measure', [ingredientName: ingredientName])
+		assert WebUI.waitForElementVisible(estimate, TIMEOUT) : "The conversion for ${ingredientName} is not visible"
+		// Estimated conversions are shown with the approximately-equal sign.
+		WebUI.verifyEqual(WebUI.getText(estimate).replaceAll(/\s+/, ' ').trim(), "${measure} ≈ ${amount}".toString())
+	}
+
+	@Then('I see the error {string}')
+	def verifyAdjustError(String message) {
+		TestObject error = findTestObject('Page_MealCompletion/p_Adjust error')
+		assert WebUI.waitForElementVisible(error, TIMEOUT) : 'The amount error is not visible'
+		WebUI.verifyEqual(WebUI.getText(error).trim(), message)
 	}
 
 	@Then('{string} is displayed in the shopping list')
