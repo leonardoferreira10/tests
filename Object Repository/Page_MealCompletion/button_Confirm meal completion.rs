@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Proposta da v7 para o botão "Confirm" da janela "Adjust amounts".</description>
+   <description>Botão "Confirm" da janela "Adjust amounts", que volta a atualizar a despensa com as quantidades escritas.</description>
    <name>button_Confirm meal completion</name>
    <tag></tag>
    <elementGuidId>c670959c-47eb-478c-93da-2b32c0c3cd66</elementGuidId>

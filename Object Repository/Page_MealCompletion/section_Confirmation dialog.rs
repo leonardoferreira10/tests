@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Proposta da v7 para a janela "Adjust amounts", que permite corrigir as quantidades usadas.</description>
+   <description>Janela "Adjust amounts", aberta pelo botão "Adjust" do resumo, para corrigir as quantidades usadas. Sai da página quando fecha.</description>
    <name>section_Confirmation dialog</name>
    <tag></tag>
    <elementGuidId>1aa3464e-b07c-409d-bf96-197627deb4b3</elementGuidId>

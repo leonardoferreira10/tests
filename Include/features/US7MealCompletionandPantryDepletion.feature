@@ -62,3 +62,14 @@ Feature: Meal Completion and Pantry Depletion
     Then "Garlic" is displayed in the shopping list
     And "Chives" is displayed in the shopping list
     And I close the AUT
+
+  Scenario: Adjust the amount used after cooking
+    Given the pantry contains "Flour" with quantity "1 kg"
+    And Cook Mode is active on the last step of a recipe that uses "1 cup" of "Flour"
+    When I finish cooking the recipe
+    Then I see that "1 cup" of "Flour" was estimated as "0.139 kg"
+    When I change the amount of "Flour" used to "1.5"
+    Then I see the error "You only had 1 kg."
+    When I change the amount of "Flour" used to "0.15"
+    Then the pantry item "Flour" has quantity "0.85 kg"
+    And I close the AUT
